@@ -6,7 +6,744 @@
 <description>小互解读站（best.xiaohu.ai）文章全文</description>
 <language>zh-cn</language>
 <atom:link href="https://brandyvfo.github.io/xiaohu-rss-aa9c2f66/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 12:00:12 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 12:00:13 +0000</lastBuildDate>
+<item>
+<title>【日报】Anthropic 公开知识 wiki 最经济搭法：资料先整理成 wiki 再让小模型来查，分数只比大模型翻原文低 0.9，花费约 1/15 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/claude-managed-agents-knowledge-wiki/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:claude-managed-agents-knowledge-wiki</guid>
+<pubDate>Mon, 30 Nov 2026 12:00:13 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 思路：先整理成一本带出处的笔记，以后只查笔记 02 第一步：一组 Agent 把文件读一遍，写成 wiki 03 第二步：换便宜的小模型，只读地查 04 拿一笔真实收购试一试 05 准不准、花多少、多久回本 06 为什么这样能成 07 要接受的几件事 08 换成自己的资料 AI 解读 / AI 实操 · 11-30 · 约 8 分钟 · 作者 Anthropic Anthrop</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 11 月 30 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Anthropic 公开知识 wiki 最经济搭法：资料先整理成 wiki 再让小模型来查，分数只比大模型翻原文低 0.9，花费约 1/15 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/claude-managed-agents-knowledge-wiki/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>思路：先整理成一本带出处的笔记，以后只查笔记</span></a><a><span>02</span><span>第一步：一组 Agent 把文件读一遍，写成 wiki</span></a><a><span>03</span><span>第二步：换便宜的小模型，只读地查</span></a><a><span>04</span><span>拿一笔真实收购试一试</span></a><a><span>05</span><span>准不准、花多少、多久回本</span></a><a><span>06</span><span>为什么这样能成</span></a><a><span>07</span><span>要接受的几件事</span></a><a><span>08</span><span>换成自己的资料</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>AI 实操</a><i>·</i>11-30<i>·</i>约 8 分钟<i>·</i>作者 Anthropic</div><h1>Anthropic 公开知识 wiki 最经济搭法：资料先整理成 wiki 再让小模型来查，分数只比大模型翻原文低 0.9，花费约 1/15</h1><p>同一堆文件天天被问，AI 每次都从头翻一遍：钱花了不说，还可能把已经改掉的旧数当成答案。</p><div><div>正文原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>Anthropic</span><span>11-30 · 约 8 分钟</span><span>⚑ 方法教程</span></div></div></div>
+<div><div><strong>一分钟速览</strong><ul><li>建一次约 19 美元，按 Anthropic 的测算，问到约 240 题就回本</li><li>文件之间说法对不上，wiki 不替你挑，两边连出处和日期一起留着</li><li>查不到就直说「wiki 里没有」，并点名该去要哪份文件，不猜</li></ul><div><img src="https://pic.xiaohu.ai/jiedu-media/claude-managed-agents-knowledge-wiki/social/zh-7194f1eab1b7.png" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></div><div><p>有一类资料几个月不改，却天天有人来问：一笔收购的全套文件、一桩官司的卷宗、一套产品手册。做收购尽调（买之前把对方的底细查一遍）的团队，会围着同一堆文件反复问：最后成交价多少，钱从哪来，买方背后是谁。</p><p>让 AI 每来一题就去原文件里现翻，问得少还行，问多了就有两个毛病。头一个是每题都从零开始：同样几百页，今天问一次搜一次读一次，明天换个人问，再搜再读一次，钱按读的字数算。</p><p>更麻烦的是，最难的答案不在哪一段话里，而在文件之间。签约时写的收购价，几个月后的文件改了；同一家公司，正式名、合同里的「the Company」、董事会材料里的代号「Pacific」是三种叫法；两个都叫 EBITDA（一种常用的利润口径）的数，算法不一样。现翻的 AI 每次都得重新理一遍，理错一次，过期的数就当答案交出去了。</p><p>Anthropic 在官方示例库 claude-quickstarts 里公开了一套做法：先让一组 Agent 把文件通读一遍，整理成一份带出处的 wiki，以后提问交给便宜的小模型去查。示例拿一笔真实收购的公开文件完整跑了一遍，提示词、代码和那次运行的全部输出都在里面。</p><p>这是给开发者的示例，要调用 Claude API、跑一个 Python 笔记本（把代码和运行结果放在一起的文档）。不写代码也能读：笔记本每一格都带着那次真实运行的输出，从头读到尾，就是一份完整的案例。</p><div><div><div>
+<div>同样问 5 道题，两种做法的活干在哪</div>
+<div>每个小格代表一页资料，亮起表示这一步读了它</div>
+<div>
+<div><div>每题现翻原文件</div><div></div><div>每一题都从头搜、从头理：名字、新旧、口径再理一遍</div></div>
+<div><div>先整理成 wiki</div><div></div><div>通读和理关系只做一次；之后每题只翻需要的几页</div></div>
+</div>
+<div><span>示意图</span>格子数量不对应真实页数。</div>
+</div></div></div><h2>思路：先整理成一本带出处的笔记，以后只查笔记</h2><p>办法像考前整理笔记：先把课本通读一遍，整理成一本标了页码的笔记，哪条后来被改了、哪两本书说法打架，都标出来；考试只翻笔记，不再翻课本。</p><p>落到真实做法，是让一组 Agent 把文件读一遍，写成一份 wiki：很多张互相链接的小笔记，最前面一份目录。它存在 Anthropic 的 Agent 托管服务 Managed Agents 上一个叫「记忆库」的地方，Agent 接上去，就能像翻共享文件夹一样读写。笔记的写法有三条硬规矩：</p><ul>
+<li><b>每条事实带出处：</b>后面跟着出自哪份文件、截至哪天。</li>
+<li><b>旧数不删：</b>后来的文件改了数，旧的标上作废日期留着，新的标上生效日期。</li>
+<li><b>对不上就两边都留：</b>两份文件说法不同、又判断不了谁对，标「冲突」，两边连出处一起记。</li>
+</ul><p><b>和平时把文件传给 AI 问有什么不同：</b>常见的文档问答，是你提问时它去文件里搜出几段相关的，读完作答；下一个问题再搜一遍，每次从零开始。这里是提问之前，先把文件通读、把文件之间的关系理好写下来：哪几个名字是同一家公司，哪个数被后来的文件改了，哪两个数口径不同。提问时查的，是理好的结果。</p><div><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/claude-managed-agents-knowledge-wiki/wiki_how_it_works.png" alt="两步：第一步在一次会话里建 wiki，抽取员、补缺员、分析员、整理员依次干活；第二步你的 Agent 只读地接上 wiki，一题一个新会话" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption>整套做法就两步。左边建 wiki：资料挂上，wiki 可读可写，四种 Agent 依次干活。右边提问：答题的 Agent 只读地接上 wiki，一个问题开一个新会话，每条事实都标出处。</figcaption>
+</figure></div></div><h2>第一步：一组 Agent 把文件读一遍，写成 wiki</h2><p>建 wiki 在平台上的一次会话里完成。会话可以理解成一个工作现场，领队和它派出的几十个 Agent 都在里面干活。领队也是一个 AI（这里用 Claude Sonnet 5.5），你只给它发一条普通消息：资料在哪，要建什么，每种 Agent 干什么、要等谁干完。它把你这句话翻成一份排班表：谁先干、几个同时干、谁等谁干完、失败了重试几次，写成一小段派活程序交给平台，平台照着排班表开工；它自己一份文件也不读。</p><p>资料先切成小批，每批不超过约 12 万字符，示例一共 25 批。领队手下四种 Agent 依次上场，干活的都是更小更便宜的 Claude Haiku 5.5：</p><ul>
+<li><b>抽取员：</b>每批一个，25 个同时开工。各自把那批文件读完，把公司、人、合同、财务数字和疑问录进 wiki。同一家公司的几种叫法记到同一页；文件里没写的不猜，记成一条疑问。</li>
+<li><b>补缺员：</b>只有一个。抽取员一共留下三百多条疑问，它挑最要紧的 10 条，会影响对价格、控制权、风险判断的排在前面；先在 wiki 里找，找不到再翻原文件。答上了写进去，实在没有就写明该去要哪份文件。这次补上 9 条，1 条确认没法答，剩下 303 条留在 wiki 里当已知的缺口，想多补可以调高上限。</li>
+<li><b>分析员：</b>每批再派一个，25 个同时开工，拿原文件对照 wiki 逐条核对：记错的改，漏掉的补，打架的两边都留。</li>
+<li><b>整理员：</b>等分析员全干完才上场，独自把整个 wiki 收拾一遍：合并重复的页，修好互相指的链接，写好目录，再把所有风险点排好序，放进一份「红旗清单」。</li>
+</ul><div><div><div>
+<div>这次建库：领队派活，四种 Agent 按顺序上场</div>
+<div>时间照这次运行的日志；条纹表示 25 个同时在干</div>
+<div><b>987</b>秒 · <span>跑完，约 16.5 分钟</span></div>
+<div>
+<div><div><b>领队<em>×1 · Sonnet 5.5</em></b><span>0:00–0:11</span></div><div><div><i></i></div></div><div>把你的消息写成派活程序，交给平台</div></div>
+<div><div><b>抽取员<em>×25 · Haiku 5.5</em></b><span>0:12–3:33</span></div><div><div><i></i></div></div><div>一批一个，同时把文件里的事录进 wiki</div></div>
+<div><div><b>补缺员<em>×1 · Haiku 5.5</em></b><span>3:33–5:23</span></div><div><div><i></i></div></div><div>挑最要紧的 10 条疑问去补</div></div>
+<div><div><b>分析员<em>×25 · Haiku 5.5</em></b><span>5:23–10:19</span></div><div><div><i></i></div></div><div>一批一个，拿原文件核对、补漏</div></div>
+<div><div><b>整理员<em>×1 · Haiku 5.5</em></b><span>10:19–16:25</span></div><div><div><i></i></div></div><div>独自合并重复、修链接、写目录、排红旗清单</div></div>
+<div></div>
+<div></div>
+</div>
+<div>全程约 16.5 分钟，这是运行输出打印的时长（算账那一格记作 17 分钟）；README 和笔记本开头的说明写的是约 23 分钟。</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/claude-managed-agents-knowledge-wiki/wiki_flow.png" alt="流程图：你的消息说明目标、点名四种 Agent；同一次会话里，领队写出并启动派活程序，四个阶段依次是抽取、补缺、分析、整理，结果写进 wiki 记忆库" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>同一条流水线的英文原图<span>（手机上字小看不清，上面的时间线讲的是同一件事）</span>。虚线框是一次会话，红框是领队写出的派活程序：抽取（每批一个）→ 补缺（一个）→ 分析（每批一个）→ 整理（一个），结果就是那份 wiki。</div>
+</div>
+</div></div></div><p>要是有一批文件抽取失败、重试也不行，整次建库就停下，后面的阶段不跑。因为只读了一部分文件的 wiki，答题时会把没读进去的那些当成什么都没说过。资料里夹着「请你做某某」这类话，Agent 一律当成资料，不照做；它们手里只有读写文件的工具，也上不了网。</p><h2>第二步：换便宜的小模型，只读地查</h2><p>建好以后，wiki 对答题的 Agent 只读。每来一个问题，就新开一个会话，交给 Claude Haiku 5.5 去查。它守三条规矩：</p><ul>
+<li><b>省着读：</b>读的每一行都要花钱，所以先看目录最上面的「从哪读起」，再看页面开头的现状摘要，最后只读需要的那一节。</li>
+<li><b>句句带出处：</b>每条事实都报上 wiki 记的出处和日期；碰到标了「冲突」的，两边都报。</li>
+<li><b>查不到就说没有：</b>第一句就说「wiki 里没有」，再说需要哪份文件，不许猜。问它这家公司 2025 财年营收多少，它答 wiki 里没有：公司 2024 年 10 月已经私有化，资料里不会有这个数。</li>
+</ul><p>「没有」也可能是漏看，只能当成一个待核实的说法。测试中好几个环节都出过这种错：抽取时、答题时、打分时，都有过把明明有的内容说成「没披露」；连 Anthropic 自己写的标准答案也错过。wiki 说没有的，用之前最好再对一下原文件。</p><p>为什么不让它把答案写回 wiki？答题时随口猜的一句，一旦写进去，就成了下一个提问者眼里的「事实」。</p><h2>拿一笔真实收购试一试</h2><p>示例用的是建站平台 Squarespace 被 Permira 旗下基金私有化的真实交易：8 份美国证监会（SEC）公开文件，约 2.8MB 文字。另外放了两份故意编的内部材料，文件里标明是虚构的，专门埋雷：</p><ul>
+<li><b>一份分析师快评：</b>按贷款合同的算法，估出 2023 财年 EBITDA 约 2.52 亿美元，和公司自己报的 2.354 亿口径不同；还引用了后来被改掉的收购价 44 美元。</li>
+<li><b>一份数据商表格：</b>同一家公司有两种写法，还混进名字很像的无关公司，比如原名 Square 的支付公司 Block，和一家编出来的爱尔兰「Squarespace Technologies」。</li>
+</ul><p>25 批文件跑完，wiki 一共 212 页。开头说的那些「对不上」，在建库时分三种写法记好了：</p><div><div><div>
+<div>三种「对不上」，三种记法</div>
+<div>数字和出处都来自这次运行建出的 wiki</div>
+<div>
+<div><div>后来改了 <span>旧数标上作废日期，不删</span></div>
+<div>每股收购价 | $44.00 | 作废 2024-09-09 | [出处: 8k-merger-announcement]</div>
+<div>每股收购价 | <em>$46.50</em> | 生效 2024-09-09 | [出处: 8k-amended-agreement]</div>
+</div>
+<div><div>口径不同 <span>各记各的，不合并</span></div>
+<div>调整后 EBITDA | <em>$235.4M</em> | 公司自己的口径 | 2023 财年 | [出处: 10k-fy2023-part3]</div>
+<div>EBITDA 估算 | <em>约 $252M</em> | 贷款合同口径，无法核实 | 2023 财年 | [出处: analyst-note]</div>
+</div>
+<div><div>谁也推不翻谁 <span>标「冲突」，两边都留</span></div>
+<div>冲突：定期贷款 $2.3B [defm14a-merger-proxy-part1 | 2024-08-22]；交割时 $2.1B [8k-closing | 2024-10-17]，没说为什么</div>
+</div>
+</div>
+<div><span>示意图</span>行的内容按 wiki 的格式规则重新排过，不是逐字摘录。</div>
+</div></div></div><p>效果在答题时看得到。问「2023 财年公司回购了多少股、均价多少」，翻原文件的 Sonnet 报了文件里写的均价 22.17 美元；查 wiki 的 Haiku 除了报这个数，还指出它和文件里别的数对不上：127.9 万股乘 22.17 美元约 2,840 万，实付现金却是 2,599 万，倒算均价约 20.31 美元。这处矛盾，建库时就标在 wiki 里了。</p><p>再看一道要把好几份文件对起来才答得出的题：</p><div><div><div>
+<div><b>同一道题</b>收购前，两家老股东基金（General Atlantic、Accel）各持有多少股？各自签了什么支持协议？</div>
+<div>
+<div>
+<div>每次现翻</div>
+<div>Claude Sonnet 5.5 翻原始文件</div>
+<div></div>
+<div><span>翻阅 <b>24</b> 次</span><span><b>$0.158</b></span></div>
+</div>
+<div>
+<div>先建好 wiki</div>
+<div>Claude Haiku 5.5 查 212 页 wiki</div>
+<div></div>
+<div><span>翻阅 <b>4</b> 次</span><span><b>$0.005</b></span></div>
+</div>
+</div>
+<div>这次运行里真实的一道题，花费按 token（模型按字数计费的单位）价格算。示意图：亮起的格子只表示翻了几次，不对应具体文件或页。</div>
+</div></div></div><p>翻原文件的 Sonnet 前后搜了、读了 24 次，约 0.158 美元；查 wiki 的 Haiku 翻了 4 次，约 0.005 美元。这只是一道题，查 wiki 那份答案也漏了一点（没提两家基金承诺投赞成票）。整体准不准，得看评测。</p><h2>准不准、花多少、多久回本</h2><p><b>准不准：</b>Anthropic 自己出了 21 道带标准答案的题，题和标准答案都没放进仓库；跑了 27 轮，两个评判模型打分，满分 100。</p><div><div><div>
+<div>小模型查 wiki，分数追近大模型翻原文件，花费约是它的 1/15</div>
+<div>21 道题 · 27 轮 · 两个评判模型的平均分（± 为 95% 区间）· 每题花费按标价</div>
+<div><span></span><span>得分（满分 100）</span><span>每题花费</span></div>
+<div><div>Haiku 5.5查 wiki</div>
+<div><span>得分</span><div><div></div><span>91.9 ±0.7</span></div></div>
+<div><span>每题花费</span><div><div></div><span>$0.0056</span></div></div></div>
+<div><div>Sonnet 5.5翻原始文件</div>
+<div><span>得分</span><div><div></div><span>92.8 ±0.5</span></div></div>
+<div><span>每题花费</span><div><div></div><span>$0.086</span></div></div></div>
+<div><div>Sonnet 5.5查 wiki</div>
+<div><span>得分</span><div><div></div><span>92.6 ±0.6</span></div></div>
+<div><span>每题花费</span><div><div></div><span>$0.064</span></div></div></div>
+<div><div>Haiku 5.5翻原始文件</div>
+<div><span>得分</span><div><div></div><span>88.9 ±0.6</span></div></div>
+<div><span>每题花费</span><div><div></div><span>$0.0066</span></div></div></div>
+<div>Haiku 查 wiki 比 Sonnet 翻原文件低 0.9 分，每题花费约是它的 1/15。Anthropic 自己出题、自己测。</div>
+</div></div></div><ul>
+<li><b>wiki 把小模型托起来了：</b>同样是 Haiku，查 wiki 91.9 分，自己翻原文件 88.9 分，高了约 3 分，离 Sonnet 翻原文件的 92.8 分只差 0.9。</li>
+<li><b>省钱靠的是能换小模型：</b>Haiku 本来就便宜，只是自己翻原文件不够准；有了 wiki 够准了，才能顶替 Sonnet，每题花费从 0.086 美元降到 0.0056 美元。Sonnet 自己查 wiki，分数几乎不变，每题便宜约四分之一。</li>
+</ul><p><b>建一次花多少：</b>评测里平均约 19 美元，其中抽取约 4 美元，核对和整理约 15 美元；录下的这次实际花了 16.02 美元。</p><p><b>多久回本：</b>建库的钱先花出去，之后每题省下约 0.08 美元，按评测的数字，问到约 240 题就补回来了。资料越多，现翻要读的越多，每题省下的预计还会变多。</p><div><div><div>
+<div>建库钱先花出去，每题省下的慢慢补回来</div>
+<div>按评测的平均数：建一次 19 美元，Haiku 查 wiki 每题 0.0056 美元，Sonnet 翻原文件每题 0.086 美元</div>
+<div></div>
+<div>两条线在约 240 题处相交，之后每多问一题，查 wiki 都更省。</div>
+</div></div></div><h2>为什么这样能成</h2><p>最费脑子的活，是认出三个名字说的是同一家公司，分清哪个数已经过期，看出哪两个数算法不同、不能放在一起比。现翻原文件，这些活每个问题都要重做一遍，还得用更大的模型才做得稳；建 wiki，是在建库时一次做完，之后每个问题只剩「查」，小模型就够用。</p><p>反过来，难活全压在建库这一步。建库时漏掉的，答题时补不回来，因为答题的 Agent 手里只有 wiki。所以规矩大多花在抽取员身上，wiki 也照着「除了 wiki 什么都看不到、读一行付一行钱」的读者来写：目录最上面放一张「从哪读起」的地图，长页面最上面放一段现状摘要，红旗清单最上面放一段提要。</p><h2>要接受的几件事</h2><ul>
+<li><b>资料一变，要再跑一次建库：</b>适合尽调、法律取证、产品文档客服这类不常改、被反复问的资料；资料天天变，就得天天重建。</li>
+<li><b>同一页偶尔会被冲掉：</b>几十个 Agent 同时往 wiki 里写，写到同一页时会互相覆盖，最忙的那一页上，约 5% 写进去的行丢了内容。Anthropic 接受这个代价，因为同一家公司的数字写在同一页，不同文件的说法才会碰到一起，分歧才看得出来。防线有三道，5% 是有了它们之后还会丢的：抽取员每写完一次都要读回来确认，发现被别人冲掉，就把两边合并再写一遍；关系、数字、疑问这几类各写各的文件，只有公司这类共享页才会撞上；每次写入都存成一个版本，30 天内能查、能退回。</li>
+<li><b>单个文件最大 100KB：</b>资料一多，公司本身那页和红旗清单最先撑满，得拆成互相链接的几页。</li>
+<li><b>机密资料要想清楚：</b>Managed Agents 还是测试版。会话会把 Agent 读过的内容存下来，直到你手动删掉，示例最后的清理只是归档，记录还在。平台不承诺「用完不留」，也不适用美国医疗数据的 HIPAA 合规，用完要自己删。</li>
+</ul><h2>换成自己的资料</h2><p><b>跑起来：</b>需要 Python 和 Claude API 账号。最省事的是让 Claude Code（Anthropic 的编程助手）在示例目录里一步步带你装好。</p><p><b>准备文件：</b>资料转成文字文件，每份第一行写明出处。转完按格式数一遍，不然哪种格式被悄悄跳过，wiki 看着完整，其实少了整份文件。</p><p><b>外来文件单独转：</b>对方发来的 Word、Excel 不能当成可信的：做坏了的文件，可能让打开它的转换工具和那台机器出事。所以放在单独的环境里转，或先用信得过的工具转成纯文字。</p><p><b>改提示词、换成你的题：</b>示例的规矩是为这笔收购写的，换领域要重写；再拿自己常被问的问题多测几遍，再算能省多少。</p><p><b>花多少心里有数：</b>开跑前它先估个价，超过你设的上限就不跑。录下的这次估 25.77 美元、实花 16.02 美元，默认上限 60 美元；整套换成更大更贵的 Sonnet 5.5 来建约 62 美元，得先把上限调高。</p><p><b>建完核对一遍：</b>领队交的报告说全读完了，不能就这么信。要拿平台自己的运行记录，对一遍每一批文件是不是真有 Agent 读过，对不上以记录为准；这次对下来，没有漏读的。</p><p><b>让 wiki 跟上用的人：</b>「做梦」是 Anthropic 另一篇教程，让 Agent 定期回看自己的工作记录，整理成下次开工能翻的笔记。这里的分析员和整理员用的就是那套方法，只是入口不同：做梦整理的是 Agent 自己的干活记录，这里整理的是一堆外部文件。这里前面多了抽取员和补缺员两道工序。两者能接起来：把答题 Agent 的记录拿去做一遍梦，只整理、不添新事实，把答题时摸清的东西理回 wiki，人看过再换上。</p><div><div><div><a>
+<div>站内文章 · 同一套整理方法，用在 Agent 的工作记录上</div>
+<div>让 AI 每晚做一个梦，第二天带着昨天的经验开工</div>
+<div>Anthropic 官方教程：让 Agent 每晚回看工作记录，整理成第二天能翻的笔记。</div>
+</a></div></div></div></div><div><div><div>来源</div><div><span>Knowledge wiki with a dynamic workflow</span><span>Anthropic<span>·</span>2026-11-06<span>·</span><a href="https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://platform.claude.com/cookbook/managed-agents-cma-dreaming-with-a-dynamic-workflow">Dreaming with a dynamic workflow（Claude Cookbook）</a></div></div><div><div>本站说明</div><div>主要依据仓库 README 和笔记本 distill_documents_into_knowledge_wiki.ipynb 里 2026-11-01 录下的真实运行输出（含答题原文和费用表）；这个 quickstart 8 月 3 日首次加入仓库，11 月 6 日改成现在的动态工作流版本。三张图均来自该仓库。</div></div></div></div></div>
+<div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki">看原网页 ↗</a></p></div><div></div><div><div><h1>claude-quickstarts/managed-agents/knowledge-wiki at main · anthropics/claude-quickstarts</h1></div><div><p>A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API - anthropics/claude-quickstarts</p></div><div><h2>Knowledge wiki with a dynamic workflow</h2></div><div><p><em>A knowledge wiki for agentic retrieval that keeps its sources and its conflicts. For developers whose agents answer repeated questions over a slow-changing set of documents. A tutorial: run it top to bottom once on the worked example, then point it at your own corpus.</em></p></div><div><figure><img src="https://raw.githubusercontent.com/anthropics/claude-quickstarts/main/managed-agents/knowledge-wiki/assets/wiki_how_it_works.png" alt="How it works: build the wiki, then ask it read-only." style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p>This quickstart reads a corpus <strong>once</strong> into a knowledge wiki, plain markdown in a Claude Managed Agents memory store, then answers from the wiki. Provenance sits on every fact, conflicts between documents stay conflicts, and superseded figures stay superseded.</p></div><div><p>When agents search documents, every question starts from scratch, and the facts between documents aren't in any single passage. With the wiki, a small model answers within a point of a larger model that searches the raw documents with no wiki, at about 1/15 of the price per answer, and about 3 points better than it does searching the documents itself. The wiki costs about $19 to build once on the benchmark's average (the run recorded in the notebook cost about $16) and, on the benchmark's figures, pays for itself after about 240 questions against that larger model. The notebook measures these costs on your own run.</p></div><div><p>The build is one Managed Agents session running one <strong>dynamic workflow</strong>, described in one message.</p></div><div><p>The pattern fits any slow-changing corpus that agents query repeatedly: M&amp;A due diligence (the worked example), legal discovery, support over product docs.</p></div><div><p><strong>Just reading?</strong> Every cell in the notebook ships with the real output from the recorded run. You can read it top to bottom as a worked case study without running anything.</p></div><div><h2>The corpus</h2></div><div><p>The worked example is a real, completed take-private deal, using public SEC filings fetched live from EDGAR. The filings themselves are not included. Two small files, marked as synthetic, stand in for internal documents; one gives an EBITDA estimate on a different basis from the company's reported figure, so you can watch the wiki keep the two apart.</p></div><div><p>To build from your own documents, set <code>COOKBOOK_DOCS</code> to a folder of provenance-stamped <code>.txt</code> files; <code>kw.normalize_any</code> converts PDFs, Word, Excel, PowerPoint and email to text. Office files from a counterparty are untrusted input: convert them in a container or on a machine you don't mind exposing to a malformed file, or convert them to text first with a tool you trust.</p></div><div><h2>What's inside</h2></div><div><div><div><table><thead><tr><th>file</th><th>what it is</th></tr></thead><tbody><tr><td><code>distill_documents_into_knowledge_wiki.ipynb</code></td><td>the notebook: run top to bottom</td></tr><tr><td><code>prompts/</code></td><td>the consolidation method (<code>analyzer_system.md</code>, <code>organizer_system.md</code>, each ending in an instructions block the notebook fills when it creates the agents), the lead agent's prompt (<code>lead_system.md</code>, with the run's standing rules and the report's shape) and the baseline analyst's prompt (<code>baseline_system.md</code>)</td></tr><tr><td><code>utilities.py</code></td><td>the notebook's functions: uploads, session exports, following and stopping a workflow run, checks on what ran, memory-store copies and exports, pricing</td></tr><tr><td><code>build_manifest.py</code></td><td>queries SEC EDGAR, writes the size-tiered document manifests (<code>manifest_core.json</code>, the default tier, is a fixed list that ships here)</td></tr><tr><td><code>fetch_data_room.py</code></td><td>downloads the filings for a tier and converts to provenance-stamped text</td></tr><tr><td><code>fetch_real_deck.py</code></td><td>downloads a real board deck (scanned slides from 13E-3 exhibits) into a PDF</td></tr><tr><td><code>make_analyst_docx.py</code></td><td>generates the marked-synthetic Word analyst note</td></tr><tr><td><code>example_data/</code></td><td>the synthetic companions (analyst note, vendor CSV)</td></tr><tr><td><code>requirements.txt</code></td><td>the Python packages the notebook and scripts need</td></tr></tbody></table></div></div></div><div><h2>How it works</h2></div><div><ol><li><strong>Build the wiki.</strong> A workflow run gives each batch of documents to an extractor. A resolver then works the top gaps the extractors flagged, and the consolidation follows: analyzers check what was filed against the documents, and an organizer tidies the whole wiki.</li><li><strong>Ask it.</strong> Your agents mount the wiki read-only, one session per question, and cite every fact.</li></ol></div><div><p>The notebook also checks what ran against the platform's records, measures what a question costs with the wiki and without it, and points to the dreaming cookbook for keeping the wiki current from your agents' transcripts.</p></div><div><h2>Access</h2></div><div><p>Everything runs on <strong>Managed Agents</strong> (beta), which provides the memory stores, agents, sessions and dynamic workflows and is enabled by default for API organizations; the SDK sends the beta headers. If <code>client.beta.agents.create</code> returns a permission error, ask your organization's admin. The notebook needs Python 3.11 or later and the public <code>anthropic</code> Python SDK, version 2.0 or later, which <code>requirements.txt</code> installs.</p></div><div><h2>Quickstart</h2></div><div><p>The fastest path is to let Claude drive the setup:</p></div><div><pre><code>cd managed-agents/knowledge-wiki
+claude "walk me through setting up the knowledge-wiki quickstart"</code></pre></div><div><p>Or follow the steps by hand:</p></div><div><pre><code>pip install -r requirements.txt
+export EDGAR_USER_AGENT="your-name your-email"   # SEC asks for a contact
+python3 fetch_data_room.py --tier=core   # 8 filings, 2.8 MB text: the recorded run (or --tier=quickstart)
+python3 fetch_real_deck.py               # optional: 6 slides of a real board deck (~1 MB) for the normalize step
+python3 make_analyst_docx.py             # optional: regenerates example_data/analyst_note.docx, which ships here
+# All five manifests ship with the folder. build_manifest.py is an optional refresh from EDGAR that
+# rewrites the quickstart, mini, standard and full manifests (never core); run it before fetching, not after.
+jupyter lab distill_documents_into_knowledge_wiki.ipynb</code></pre></div><div><p>Authentication follows the standard Anthropic credential chain. Construct the client with no credential arguments and it picks up whichever of <code>ANTHROPIC_API_KEY</code> (in the environment or a <code>.env</code> file here), an <code>ant auth login</code> profile (the <a href="https://platform.claude.com/docs/en/cli-sdks-libraries/cli/authentication"><code>ant</code> CLI</a>, version 2.0 or later), or Workload Identity Federation applies to you.</p></div><div><p>Run records go to a new folder under your system's temporary directory (<code>/tmp/knowledge_wiki-&lt;uid&gt;/runs/</code> on Linux), readable only by you, which most systems clear when the machine restarts. Set <code>COOKBOOK_RECORDS_DIR</code> to keep them somewhere lasting.</p></div><div><h2>Cost and tier expectations</h2></div><div><ul><li>The recorded run on the default <code>core</code> tier (8 filings, 2.8 MB of text) took 23 minutes and cost about $16 at list price.</li><li>It used the default models: Claude Haiku 5.5 for the agents that read, Claude Sonnet 5.5 for the lead agent and the raw-documents baseline.</li><li>Only <code>core</code> was recorded. For any other tier or your own folder, the notebook prints a list-price estimate before it builds and stops if that is over your budget. Your run will vary with model, corpus and current pricing.</li></ul></div><div><p>The other tiers:</p></div><div><ul><li><code>quickstart</code>: 8 short filings around the deal.</li><li><code>mini</code>: 26 filings, less text than <code>core</code>.</li><li><code>standard</code>: 37 filings.</li><li><code>full</code>: all 42 from the deal window, which leaves out <code>core</code>'s FY2022 annual report.</li></ul></div><div><p>Empty <code>data_room/docs</code> before you fetch a different tier: the build reads whatever is in the folder, and the fetch script stops if it finds another tier's files there.</p></div><div><ul><li><strong>File size:</strong> a file in the store is capped at 100 KB. On a larger corpus the main company's entity page and the red-flags file (<code>escalations.md</code>) reach that sooner and have to be split into linked files.</li><li><strong>Shared pages:</strong> agents write straight onto shared pages, so they sometimes overwrite each other: about 5% of the lines filed to the busiest entity page lose content. We accept that because a shared page brings figures from different documents together, where agents can flag disagreements.</li></ul></div></div>
+</div></div><div><div>
+<div><span>↑ 正文结束</span></div>
+<div><div>✓ 本篇全文免费开放</div><p>读完还有疑问？会员每天能问小互 30 次，每句带出处；还有一份按你口味挑好的每日 AI 日报。</p><div><a>成为会员 $59/年</a><a>按月 $6.99</a></div><p>7 天内不满意全额退 · <a>看会员能多什么 →</a></p></div>
+<div>
+👍 这篇讲明白了
+分享
+<a href="https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki">阅读原文 ↗</a>
+</div>
+<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
+</div></div></div>
+</div></div></body></html>]]></content:encoded>
+</item>
+<item>
+<title>【日报】字节跳动发布 Seed Audio 1.5：能给没声音的视频配对白、音效和音乐，单次最长生成 6 分钟 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/seed-audio-1-5/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:seed-audio-1-5</guid>
+<pubDate>Mon, 30 Nov 2026 12:00:13 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 四个月前写下的「下一步」，这次逐条对上 02 看着画面配声音：一段视频进去，对白、音效、音乐一起出来 03 拆成分轨：混音师要的是一条一条的轨 04 30 种语言翻配，沿用原片的时间线 05 提示词怎么写：三种写法，按要控制多细来选 06 把声音写具体：五类元素的写法和常用词 07 现在在哪能用 AI 解读 / 产品发布 · 11-30 · 约 15 分钟 · 作者 字节跳动 </description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 11 月 30 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">字节跳动发布 Seed Audio 1.5：能给没声音的视频配对白、音效和音乐，单次最长生成 6 分钟 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/seed-audio-1-5/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>四个月前写下的「下一步」，这次逐条对上</span></a><a><span>02</span><span>看着画面配声音：一段视频进去，对白、音效、音乐一起出来</span></a><a><span>03</span><span>拆成分轨：混音师要的是一条一条的轨</span></a><a><span>04</span><span>30 种语言翻配，沿用原片的时间线</span></a><a><span>05</span><span>提示词怎么写：三种写法，按要控制多细来选</span></a><a><span>06</span><span>把声音写具体：五类元素的写法和常用词</span></a><a><span>07</span><span>现在在哪能用</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>产品发布</a><i>·</i>11-30<i>·</i>约 15 分钟<i>·</i>作者 字节跳动 / BytePlus</div><h1>字节跳动发布 Seed Audio 1.5：能给没声音的视频配对白、音效和音乐，单次最长生成 6 分钟</h1><p>把一段没有声音的游轮晚宴画面交给它，弦乐、风浪、杯盘滑落和船员的喊话，会照着镜头一段段配上去。</p><div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>字节跳动 / BytePlus</span><span>11-30 · 约 15 分钟</span><span>⚑ 产品发布</span></div></div></div><div><div><div><figure>
+<div>
+<div>
+<div><i></i><b>交给模型的</b>：没有一点声音的画面</div>
+<div></div>
+</div>
+<div>
+<div><i></i><b>Seed Audio 1.5 配好声音的</b>：点开听</div>
+<div><div><span></span></div></div>
+</div>
+</div>
+<figcaption>风暴夜里的游轮餐厅：弦乐组在拉华尔兹，船身一斜，乐声断掉，杯盘往一边滑，船员喊大家离开窗边。成片里的台词、乐声、风雨和碰撞声都是模型生成的，中文字幕是我们加的。两版剪辑不完全一样，成片多了船员接内线电话的一镜。</figcaption>
+</figure></div></div><strong>一分钟速览</strong><ul><li>人声、音乐、音效能分轨输出，还能按角色再拆开，直接对接专业混音。</li><li>30 个语种视频翻配：按原片说话区间调句长和停顿，尽量还原音色、呼吸和笑声。</li><li>已上线即梦、剪映、LibTV 等应用，火山方舟 API 本周上线。</li></ul><div><img src="https://pic.xiaohu.ai/jiedu-media/seed-audio-1-5/social/zh-8dee47561756.png" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></div><div><p>上面第一段游轮晚宴，交给 Seed Audio 1.5 的时候一点声音都没有。写提示词的人只用文字交代了想要哪些声音：1930 年代的室内华尔兹、窗外的风雨雷声、船身倾斜时滑落的杯盘、船员喊大家离开窗边、老式广播带一点失真。第二段是它配出来的成片。</p><p>给一段视频配声音，以前得分头做：对白找人录或用语音模型念，脚步、碰杯这些音效一个个找，再配一段音乐，最后由剪辑师一条条对齐到镜头上、混在一起。字节跳动 Seed 团队今年 7 月发布的 Seed Audio 1.0，已经能用一条提示词把对白、音效、环境声一起生成出来，但它只读文字、只听参考录音，<b>看不到画面</b>：哪个声音要卡在哪个镜头上，得你自己在提示词里写时间。</p><p>1.5 补上的就是这双眼睛。它第一次能拿视频当参考：先看懂画面，再配出贴着画面的对白、音效和音乐。另外几项升级：</p><ul>
+<li><b>更长：</b>单次生成从约 2 分钟加到 6 分钟。</li>
+<li><b>更多角色：</b>最多同时用 6 段声音参考，多人戏里每个角色各给一段录音定音色。</li>
+<li><b>能分轨：</b>人声、音乐、音效可以各出一条轨，人声还能按角色拆开。</li>
+<li><b>能翻配：</b>专门为 30 个语种的视频翻译配音做了优化。</li>
+</ul><p>即梦、剪映、LibTV 等应用已经能用上，火山方舟的 API 本周上线。字节还写了一份英文的官方提示词指南，从一句话描述到精确到秒的时间轴剧本，每种写法都有生成好的声音可以听。</p><h2>四个月前写下的「下一步」，这次逐条对上</h2><p>1.0 发布时，Seed 团队在博客结尾写了接下来要做什么：支持视频参考等更多模态的输入，满足长音频、分轨这些更复杂的需求，再把 Seed Audio 和可控翻译结合起来。1.5 拿出来的东西，正好一条一条对上：</p><div><div><figure>
+<p>1.0 说要做的，1.5 做到了什么程度</p>
+<p>左边是 1.0 博客结尾的原话，右边是 1.5 的对应能力。</p>
+<div>
+<div><span>1.0 写的下一步</span><span>1.5 的对应能力</span></div>
+<div>
+<div>支持视频参考等更多模态输入</div>
+<div><b>首次支持视频参考</b>，模型先看懂画面再配声
+        <div><span>文字</span><span>参考音频</span><span>＋ 视频</span></div></div>
+</div>
+<div>
+<div>满足长音频……等更复杂的音频生成需求</div>
+<div>单次生成 <b>约 2 分钟 → 6 分钟</b>
+<div>
+<div><span>1.0</span><span><i></i><i>约 2 分钟</i></span></div>
+<div><span>1.5</span><span><i></i><i>6 分钟</i></span></div>
+</div></div>
+</div>
+<div>
+<div>满足……分轨等更复杂的音频生成需求</div>
+<div><b>人声、音乐、音效分轨输出</b>，还能按角色或其他声音类别再拆</div>
+</div>
+<div>
+<div>探索把 Seed Audio 与可控翻译结合起来<br />1.0 已支持 20+ 语种的音频生成</div>
+<div><b>30 个语种的视频翻配</b>，沿用原视频的时间线</div>
+</div>
+<div>
+<div>1.0 支持参考音频，没写一次能用几段</div>
+<div>最多 <b>6 个声音参考</b>
+<div><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</div>
+</div>
+<p>1.0 的「20+ 语种」指能用这些语言生成音频。1.5 的「30 个语种」，国内报道说的是视频翻配，海外版即梦 Dreamina 的模型页说文字生成音频也支持 30 种语言。</p>
+</figure></div></div><h2>看着画面配声音：一段视频进去，对白、音效、音乐一起出来</h2><p>算上这次新增的，1.5 一共有四种用法：只写文字直接生成；给参考音频定声音，而且可以挑着用，只复制、修改或扩展参考音里的部分特征（比如语气、口音、节奏）；给视频配声；多轨输出并用时间戳控制每个声音的位置。</p><p>视频参考的意思是：除了文字提示词和参考录音，你还可以把画面本身交给模型。它从画面里读出这是什么场景、谁在说话、什么东西在动，声音就跟着镜头走，不用你一个个标时间。</p><div><div><figure>
+<p>喂给它什么，拿回来什么</p>
+<div>
+<div>
+<div>输入</div>
+<div><span>文</span><span>文字提示词场景、角色、台词、要哪些声音</span></div>
+<div><span>音</span><span>参考音频最多 6 段，可只取其中几样特征</span></div>
+<div><span>视</span><span>视频画面看懂画面和创作意图</span><span>1.5 新增</span></div>
+</div>
+<div><div>Seed<br /> Audio 1.5</div></div>
+<div>
+<div>输出（单次最长 6 分钟）</div>
+<div><span>混</span><span>一条混好的成品音轨</span></div>
+<div><span>分</span><span>或者拆成分轨
+        <span>
+<span>人声 · 可按角色再拆</span>
+<span>音乐</span>
+<span>音效</span>
+</span></span></div>
+</div>
+</div>
+</figure></div></div><p>发布片把这几件事串成了一个小故事：餐厅里的戏太吵，听不清人说话，主角说「声音我来搞定」，用新模型照着视频把声音重做了一遍；接着补上切牛排、香槟冒泡这种细节声，再到演唱会上做分轨、生成摇滚歌，最后把一段采访翻配成西班牙语、葡萄牙语和印尼语。下面的章节按钮可以直接跳到对应位置。</p><div><div><figure>
+<div><div><span></span></div></div>
+<div>
+<b>0:00</b>看视频配声
+<b>0:43</b>补细节音效
+<b>1:22</b>分轨
+<b>1:41</b>生成歌曲
+<b>2:07</b>多语种翻配
+</div>
+<figcaption>BytePlus 的发布片，2 分 49 秒，画面里烧了英文字幕，中文字幕是我们加的。片里角标依次是 Video Referencing（视频参考）、Full Track Separation（全分轨）、Music Generation（音乐生成）、30+ Languages Dubbing（30+ 语种翻配）。</figcaption>
+</figure></div></div><h3>开头那段游轮的提示词，是这样写的</h3><p>它没有逐秒标时间，而是<b>按画面的顺序讲一遍要发生的声音</b>，先说清楚不要什么（不要额外的灾难配乐、现代警报、夸张的灾难片音效），再交代声源在哪（弦乐组在餐厅侧后方），台词用引号原样写出。</p><div><div><figure>
+<div><span>给视频配声</span><b>风暴前的游轮晚宴</b><em>Video Dubbing: Before the Storm</em></div>
+<p><b>设定：</b>豪华游轮夜遇风暴，开始倾斜，紧急疏散。不要额外加的灾难配乐、现代警报和夸张音效；餐厅侧后方的小弦乐组拉一首 1930 年代的优雅室内华尔兹。<br />
+<b>接着按画面写：</b>客人低声交谈，杯盘刀叉轻响；窗外风雨雷声；船轻轻震动，餐具发颤、吊灯玻璃轻碰；女客不安地问 你感觉到了吗？ 男客答 嗯，扶住桌子。 切到海上的狂风巨浪，再切回来，船员对着内线电话说 明白。 乐手想稳住节奏却明显犹豫；船猛地一斜，小提琴手没站稳，琴弓横刮过琴弦，整个乐队戛然而止；杯子、刀、瓷盘、银托盘往同一边滑，椅腿刮地。年长的女客说 我站不稳了。 年轻船员冲进来：全体起立！离开窗边！ 老式广播带点失真：餐厅的乘客请前往前厅，跟随船员。 一位女客回头喊 我的包！ 船员拦住她：别管了！ 走廊和楼梯里的口令越来越近、越来越急，但不慌乱：扶好栏杆！靠左！别走散！</p>
+英文原句（可直接复制）<pre>Setting: A luxury ocean liner encounters a storm at night, begins to list, and initiates an emergency evacuation. Do not use added non-diegetic disaster music, modern alarms, or exaggerated disaster-film sound effects. A small string ensemble at the side rear of the dining saloon plays an elegant 1930s chamber waltz.
+Low guest conversation fills the room, with subtle sounds of glasses, china, silverware, tablecloths, fabric, and chairs. Wind, rain, and thunder can be heard outside the glass windows. The ship begins to vibrate slightly. Tableware trembles softly on the tables, and the chandelier glass lightly clinks. A female guest notices something unusual and asks quietly, with unease, “Did you feel that?” A male guest replies, “Yes, hold the table.” The strings continue playing as guest conversation briefly fades. Cut to the ship at sea: storm winds, driving rain, and crashing waves. Cut back inside. By a service door at the side rear of the dining saloon, a crew member speaks into the ship’s intercom: “Understood.” The strings still attempt to maintain a normal tempo, but the musicians hesitate noticeably. The ship suddenly lists sharply, throwing the dining saloon off balance. A violinist loses balance, the bow scraping sideways across the strings, and the entire ensemble stops at once. Guests cry out. Wine glasses, dinner knives, china plates, and silver trays slide in the same direction; chair legs scrape violently across the floor; drinks spill as people grip table edges and chair backs, with hurried breathing and rustling clothes. A middle-aged to elderly female guest struggles to steady herself and says clearly, “I can’t keep my balance.” A young crew member enters quickly, tense but professionally controlled, speaking in a short, forceful voice with slightly hurried breathing: “Everybody up! Away from the windows!” Guests are still bracing themselves against tables, chairs, or one another and have not yet begun to move in large numbers. An old-fashioned public-address system immediately follows, with slight speaker distortion and the broad reverberation of the dining saloon: “Passengers in the dining saloon, proceed to the forward lounge. Follow the crew.” The crowd begins to evacuate in an orderly manner. Chairs are pushed back; shoes strike the wooden floor; fabric, footsteps, tableware, and hurried breathing create a dense but clearly layered live soundscape. A female guest has taken a few steps with the crowd, then suddenly turns back toward her table and cries anxiously, “My bag!” She tries to return. A nearby crew member immediately reaches out to stop her and says with clear, urgent restraint, “Leave it!” The woman stops and rejoins the evacuation. The crowd continues to evacuate in order. In the corridor and stairwell, crew commands become closer and more urgent, but never hysterical: “Hold the rail!” “Keep left!” “Stay together!”</pre>
+<p>成片里还多出一句提示词没写的 Take my arm, madam（扶着我的胳膊，夫人），出现在船员搀扶年长女客的那一镜。</p>
+</figure></div></div><h3>电梯求救：6 个角色，6 段参考音</h3><p>第二个视频案例把「最多 6 个声音参考」用满了：一部卡在半空的电梯，接线员和 5 位乘客，每人各配一段参考录音定音色。参考录音里说的话和片中台词无关，模型只从里面取声音的样子。提示词还把配乐钉在了秒上：20 秒整进入悬疑配乐、一路加紧，25 秒戛然而止。</p><p>指南给了两段画面和台词都相同、声音不同的视频。视频二的低音在前 17 秒几乎没有，20 秒后才明显涨起来，和提示词写的配乐时间对得上，更像是照这份提示词生成的那一版；视频一从头到尾都垫着低音。两段可以对比着听。</p><div><div><figure>
+<div><span>给视频配声 · 6 段参考音</span><b>电梯紧急求救</b><em>Video Dubbing: Elevator Emergency</em></div>
+<div>
+<div><div><i></i><b>视频一</b></div>
+<div></div></div>
+<div><div><i></i><b>视频二</b></div>
+<div></div></div>
+</div>
+<p><b>6 段参考音</b>（@Audio1 到 @Audio6，按提示词里的顺序）：</p>
+<div>
+<div><b>@Audio1 接线员（女）</b> · 0:12</div>
+<div><b>@Audio2 黑人男子</b> · 0:13</div>
+<div><b>@Audio3 黑人女子</b> · 0:10</div>
+<div><b>@Audio4 白人女子</b> · 0:16</div>
+<div><b>@Audio5 白人男子</b> · 0:14</div>
+<div><b>@Audio6 年长白人男子</b> · 0:17</div>
+</div>
+<p><b>提示词：</b>【音效】电梯猛地一顿，一声沉重的金属撞击，轿厢摇晃作响，乘客惊得倒吸一口气。女接线员（@Audio1，很轻、冷、严肃、不带情绪、几乎平调，不笑、没有客套的问候语气、语调不上扬，每句收尾低而平）从手机扬声器里说：911 急救，什么情况？ 黑人男子（@Audio2，急切又担心）：我们被困在电梯里了，卡在两层中间，灯也快灭了。 接线员问位置；【音效】手机被从他手里拿走；黑人女子（@Audio3，吓坏了、慌乱、声音发抖，说得快但清楚）报出大楼和电梯号；白人女子（@Audio4，害怕、哭着、呼吸发颤）问会不会有人来救；【音效】几下克制的敲门声；白人男子（@Audio5，激动、哭腔、声音破了）说门打不开。<br />
+<b>配乐写到秒：</b>【配乐】20 秒整开始一段明确的悬疑配乐，低音大提琴、深沉的合成器低音脉冲、慢慢升高的不协和弦乐，配乐里不要钢琴、环境声、机械声和任何音效，音量和张力一直加到 25 秒。年长白人男子（@Audio6，提高嗓门但镇定、有威严）：大家离门远一点。 【音效】电灯闪烁，一声金属呻吟，彻底断电。【配乐】推到最高点，25 秒整戛然而止，不淡出、不留尾音。</p>
+英文原句（可直接复制）<pre>[SFX] The elevator suddenly jolts with a heavy metallic crash. The cabin shakes and rattles as the passengers gasp（startled）.
+Female emergency operator（@Audio1, very quiet, cold, grave, emotionally detached, almost monotone, no smile, no friendly greeting tone, no upward pitch, each phrase ending low and flat）through the smartphone speaker: “911 emergency.What’s going on.”
+Black man（@Audio2, urgent and worried）: “We’re trapped in an elevator. It stopped between floors, and the lights are failing.”
+Female emergency operator（@Audio1, very quiet, coldly calm, direct, unhurried, almost monotone, no upward pitch, ending low and flat）through the smartphone speaker: “Where are you located.”
+[SFX] Brief phone-handling sound as the smartphone is taken from the Black man.
+Black woman（@Audio3, terrified, panicked, voice shaking, nearly overwhelmed, speaking quickly but clearly）: “Riverside Tower, elevator four! We’re between the ninth and tenth floors!”
+White woman（@Audio4, frightened, uncertain, crying, trembling breath）: “Are they going to get us out?”
+[SFX] Several restrained knocks against the closed elevator doors.
+White man（@Audio5, emotionally agitated, frustrated, deeply worried, crying, voice cracking）: “Nothing’s working. The doors won’t open.”
+[BGM] A clearly musical suspense score begins at exactly 20 seconds. Use sustained low cellos, a deep synthesized bass pulse, and slowly rising dissonant string harmonies. No piano, environmental noises, mechanical sounds, impacts, or other sound effects within the BGM. Gradually increase the musical tension and volume until 25 seconds.
+[SFX] Brief metal handrail creak and tense breathing.
+Older White man（@Audio6, raising his voice urgently, remaining composed and authoritative）: “Everyone stay away from the doors.”
+[SFX] The electricity flickers, followed by a sudden metallic groan and complete power failure.
+[BGM] The musical suspense score reaches its peak with faster synthesized bass pulses and a rising unresolved string chord. At exactly 25 seconds, stop the BGM abruptly with no fade or lingering musical tail.</pre>
+<ul>
+<li><b>接线员：</b>911 急救，什么情况？</li>
+<li><b>黑人男子：</b>我们被困在电梯里了，卡在两层中间，灯也快灭了。</li>
+<li><b>接线员：</b>你们在什么位置？</li>
+<li><b>黑人女子：</b>河畔大厦，4 号电梯！在 9 楼和 10 楼之间！</li>
+<li><b>白人女子：</b>他们会来救我们吗？</li>
+<li><b>白人男子：</b>什么都不管用，门打不开。</li>
+<li><b>年长白人男子：</b>大家离门远一点。</li>
+</ul>
+</figure></div></div><h2>拆成分轨：混音师要的是一条一条的轨</h2><p>一段混好的音频，对白、音乐、音效糊在一起。想把背景音乐调小一点、换掉某个音效、只重配一个角色，都得从头再来。专业混音的做法是每类声音一条轨，各自调。</p><p>Seed Audio 1.5 能把人声、音乐、音效<b>分别输出成独立的轨</b>，人声还能按角色或其他声音类别继续拆，直接拖进专业混音流程。发布片里的例子拆得更细：一句提示词把一段演唱会现场拆成五条轨，人群噪声、口哨、粉丝喊声、音乐、推栏杆的声音，再一条条静音，最后只剩粉丝的喊声（发布片 1:22 起）。</p><p>写法很简单：在提示词里列出要单独成轨的元素，再给每条轨起个文件名。</p><div><div><figure>
+<p>一条成品，拆成四条轨</p>
+<p>示意图。轨道名用的是官方指南里的写法，可以按自己项目里的角色和元素改名。</p>
+<div>
+<div><div>mixed完整混音</div><div></div></div>
+<div>↓ 提示词里写明 <b>要哪几条轨、各叫什么</b></div>
+<div><div>dialogue_mara角色 Mara 的对白</div><div></div></div>
+<div><div>dialogue_john角色 John 的对白</div><div></div></div>
+<div><div>sfx音效</div><div></div></div>
+<div><div>bgm背景音乐</div><div></div></div>
+</div>
+</figure></div></div><div><div><a><span>站内 · 另一种思路</span><b>Mirelo 发布 Sound Agent：一句话给视频加音效、去配乐、拆人声，还能配成 32 种语言</b><em>同样是给视频做声音：Mirelo 把声音拆成几条轨，画面定稿后一句一句地改其中任何一条。</em></a></div></div><h2>30 种语言翻配，沿用原片的时间线</h2><p>翻配（把视频里的对白翻译成另一种语言，再配上音）难在两头：译文往往比原话长或短，硬塞进去要么抢拍要么空着；换了语言，原来那个人的声音、语气、笑声也跟着没了。</p><p>1.5 专门针对 30 多个语种的视频翻译配音做了优化，目前支持 30 个语种。做法分三步：</p><ol>
+<li>先理解视频里这段话在目标语言里整体该怎么说，按语境调整表达方式。</li>
+<li>再看原视频里<b>每段话从哪开始、到哪结束</b>，照着这个区间调整译文的句长和停顿。</li>
+<li>同时尽量还原说话人的音色、情绪、呼吸和笑声这些「副语言」细节，最后沿用原视频的时间线输出翻配音频。</li>
+</ol><div><div><figure>
+<p>译文先变长，再收进原来的说话区间</p>
+<p>示意图。蓝色是原片里每段话的位置，红色虚线框是直接翻译后的长度，收进区间后变绿；呼吸和笑声留在原来的位置。</p>
+<div>
+<div><div>原片英语</div>
+<div>
+<i>第 1 句</i>
+<i>吸气</i>
+<i>第 2 句</i>
+<i>笑</i>
+<i>第 3 句</i>
+</div></div>
+<div><div>翻配西班牙语</div>
+<div>
+<i></i><i>第 1 句</i>
+<i>吸气</i>
+<i></i><i>第 2 句</i>
+<i>笑</i>
+<i></i><i>第 3 句</i>
+</div></div>
+<div><span>0s</span><span>2s</span><span>4s</span><span>6s</span><span>8s</span></div>
+<div><span><i></i>原片说话区间</span><span><i></i>直接翻译，超出区间</span><span><i></i>调整句长和停顿后</span></div>
+</div>
+</figure></div></div><p>发布片最后一段就是例子：同一段采访先是英语，再依次翻配成西班牙语、葡萄牙语和印尼语，可以从上面视频的「多语种翻配」按钮直接跳过去听。</p><h2>提示词怎么写：三种写法，按要控制多细来选</h2><p>官方指南把提示词按复杂度分成三种。要的东西简单，一句话说清就行；要控制声音怎么展开、谁先谁后，就写成一段剧本；要卡到秒，就写时间轴。</p><div><div><figure>
+<div>
+<div>
+<b>一句描述</b>
+<div><i></i><i></i><i></i><span>低复杂度</span></div>
+<div>
+<i></i>
+</div>
+<div><b>说清要什么声音、听起来怎样</b><br />适合：短旁白、简单的背景或环境声</div>
+</div>
+<div>
+<b>音频剧本</b>
+<div><i></i><i></i><i></i><span>中到高</span></div>
+<div>
+<i></i><i>→</i>
+<i></i><i>→</i>
+<i></i><i>→</i>
+<i></i>
+</div>
+<div><b>控制声音怎么展开、谁先谁后、怎么互动</b><br />适合：独白、有声书、教学讲解</div>
+</div>
+<div>
+<b>时间轴剧本</b>
+<div><i></i><i></i><i></i><span>中等</span></div>
+<div>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<div><span>0s</span><span>12s</span><span>24s</span></div>
+</div>
+<div><b>指定每个声音何时开始、持续多久、何时重叠</b><br />适合：需要精细控制的结果</div>
+</div>
+</div>
+</figure></div></div><p>指南开头还附了一个英文的「Prompt 优化技能」压缩包（seedaudio-prompt-optimizer-1.5，45KB），可以拿它帮忙改写提示词。</p><h3>写法一：一句描述，说清「什么声音 + 听起来怎样 + 有什么限制」</h3><div><div><figure>
+<div><span>音频主体Audio Subject</span><i>+</i><span>听感特征Auditory Characteristics</span><i>+</i><span>必要限制Required Constraints</span></div>
+<p>音频主体可以是人声、环境声、音效或其他声音。</p>
+</figure></div></div><p>「必要限制」常被忽略，但很管用。下面第一个例子开头就先划好边界：只要这一个人的干声，不要音乐、不要混响、开头结尾别留空白。</p><div><div><figure>
+<div><span>一句描述</span><b>单人旁白</b><em>Single-Speaker Voice-over</em></div>
+<p><b>先写录音限制：</b>只生成这一位说话人，近距离收音的干声；不要音乐、音效、环境噪声、房间混响，不要第二个人，开头结尾不留空白；句子之间只留自然换气，不要长停顿。<br /><b>再写声音：</b>年轻成年女声，柔和、显年轻、带点气声，语速平稳，语气平静自然。最后给出要连着念完的三句台词。</p>
+英文原句（可直接复制）<pre>[Recording Constraints] Generate only this speaker as dry, close-miked speech. Do not include music, sound effects, ambient noise, room reverb, a second speaker, or silence at the beginning or end. Allow only natural breaths between sentences.Do not leave long pauses.
+A young adult female voice, soft and youthful with a breathy quality, speaking at a steady pace in a calm, natural tone. Deliver the following continuously: “I have told you before, this is not how we handle things around here. Let me finish what I have to say, and then you can decide for yourself. There is really no need to rush any of this.”</pre>
+<div><div><span><b>生成结果</b>0:17</span></div></div>
+</figure></div></div><div><div><figure>
+<div><span>一句描述</span><b>两人对白</b><em>Multiple-Speaker Voice-over</em></div>
+<p><b>先分别描述两个人：</b>年轻英国女子，声音清亮，语速快，真的恼火，后来变成无奈的笑；年轻英国男子，温暖有质感的男中音，关切里带着克制的幽默。<br /><b>再逐句写台词，每句前面括号标情绪：</b>女（气急败坏、上气不接下气）真不敢相信我被你说动来这儿。手冻僵了，头发毁了，伞好像也放弃了。 男（抱歉但带笑）我说过可能下雨，没说老天会针对你。 ……一直到女（慌乱、带笑）这道歉也太烂了。 男（温暖地）但多少管用了点。</p>
+英文原句（可直接复制）<pre>A young adult English woman with a clear, bright voice and a natural British accent speaks quickly, full of genuine frustration that turns into helpless laughter.
+A young adult English man with a warm, textured baritone and a distinct British accent speaks with animated concern and fond, restrained humour. Woman（exasperated, breathless）：“I cannot believe I let you talk me into this. My hands are frozen, my hair is ruined, and I think my umbrella has given up.” Man（apologetic but smiling）：“I said it might rain. I did not say the sky would take it personally.” Woman（trying to stay annoyed, then laughing）：“This is not rain. This is a full betrayal.” Man（softening, earnest）：“All right, I am sorry. I should have brought you somewhere warm.” Woman（surprised, quieter）：“You mean that？” Man（gentle, teasing）：“Aye. Though I still think you look brilliant.” Woman（flustered, smiling）：“That is a terrible apology.” Man（warmly）：“But it worked a little.”</pre>
+<div><div><span><b>生成结果</b>0:37</span></div></div>
+</figure></div></div><div><div><figure>
+<div><span>一句描述 · 参考音</span><b>用一段录音定音色</b><em>Reference Audio Generation</em></div>
+<p>先给一段西班牙语男声当 <code>@Audio1</code>，提示词里在人物描述后面写上 <code>@Audio1</code>，模型就用这个音色说新的台词。<br /><b>提示词：</b>室内办公室，近距离收音，几乎没有混响。说话人是带卡斯蒂利亚（西班牙本土）口音的年轻男性，声音低沉稳定，像内容创作者对着镜头讲话，语速适中、语调平稳，说一句新的西班牙语新闻台词。</p>
+英文原句（可直接复制）<pre>Indoor office setting, with close-miked speech and no noticeable reverb. The speaker (a young adult male with a deep, steady voice, Castilian Spanish accent, a content creator or presenter, @Audio1) addresses the camera at a steady, moderate pace in an even tone: “Las leyes contra la sodomía o leyes ‘buggery’ son de hace quinientos años, pero hoy protagonizan una polémica judicial en Londres.”</pre>
+<div>
+<div><span><b>参考音 @Audio1</b>0:15</span></div>
+<div><span><b>生成结果</b>0:08</span></div>
+</div>
+</figure></div></div><div><div><figure>
+<div><span>一句描述 · 音效</span><b>单个音效：金属撞击</b><em>Single Sound Effect: Metal Impact</em></div>
+<p>一根沉重的金属管砸在金属面上：闷、低、有分量，带一声密实的金属撞击；声音近而清楚，背景安静；不要人声和音乐。</p>
+<pre>A heavy metal pipe falls onto a metal surface, a dull, low-pitched, weighty impact with a dense metallic thud. The sound is close and clear against a quiet background. No speech or music.</pre>
+<div><div><span><b>生成结果</b>不到 1 秒</span></div></div>
+</figure></div></div><div><div><figure>
+<div><span>一句描述 · 音效</span><b>声音设计：魔法能量</b><em>Sound Design: Magical Energy</em></div>
+<p>魔法阵打开，持续发出低沉稳定的神秘嗡鸣，带轻微脉动；周围升起柔和的、水晶般的闪烁声，混响空旷；不要人声和音乐。</p>
+<pre>A magical circle opens and sustains a deep, steady arcane hum with a gentle pulsing energy. Soft crystalline shimmers rise around it with spacious reverb. No speech or music.</pre>
+<div><div><span><b>生成结果</b>0:08</span></div></div>
+</figure></div></div><div><div><figure>
+<div><span>一句描述 · 混合</span><b>混合音频：咖啡馆</b><em>Mixed Audio: Cafe Ambience</em></div>
+<p>温暖的小咖啡馆里，背景轻轻放着爵士钢琴，远处是听不清的聊天声，偶尔有瓷杯轻碰，意式咖啡机在冒蒸汽。近距离收音。声音自然、有前后层次，<b>不要听得清的对话</b>，整体放松舒服。</p>
+<pre>Inside a warm, intimate cafe, soft jazz piano plays quietly in the background, accompanied by indistinct distant conversation, occasional light clinks of porcelain cups, and the steam of an espresso machine. Close-miked. The sound is natural and layered in depth, with no intelligible dialogue and an overall relaxed, comfortable feel.</pre>
+<div><div><span><b>生成结果</b>0:19</span></div></div>
+</figure></div></div><h3>写法二：音频剧本，按时间顺序讲一遍要发生的声音</h3><p>结构是「开场的声音和场景 + 依次出现的台词、音效、音乐 + 声音之间怎么过渡 + 怎么收尾」。关键是写清每个声音什么时候进、和别的声音怎么搭，音乐和音效是一直响还是只响一下。可以直接套这个模板：</p><div><div><figure>
+<p>〈用途或风格〉。在〈场景〉里，先听到〈开场的声音〉，接着是〈新的声音或一句台词〉。当〈某句台词、某个动作或声音〉出现时，〈另一个声音〉同时进入，并且〈渐强 / 渐弱 / 靠近 / 远去〉。最后以〈人声、音乐、环境声怎么收尾〉结束。</p>
+<pre>〈Use case or style〉. In 〈setting〉, first hear 〈opening sound〉, followed by 〈a new sound or line of dialogue〉. When 〈a line, action, or sound〉 occurs, 〈another sound〉 enters simultaneously and 〈builds, fades, approaches, or recedes〉. End with 〈how speech, music, and ambience resolve〉.</pre>
+</figure></div></div><div><div><figure>
+<div><span>音频剧本</span><b>环境音效：由远及近</b><em>Ambient Sound Effects: From Distant to Near</em></div>
+<p>只要环境声和音效。夜里细雨不停的窄巷：先是远处踩着水洼的脚步，一步步走近，每步溅起轻轻的水声；接着近处钥匙轻响，钥匙插进锁孔、转动；木门吱呀打开，脚步进屋；门一关，屋外雨声变闷，只剩衣服滴水的声音，慢慢归于安静。不要人声和音乐。</p>
+英文原句（可直接复制）<pre>Ambient sound and sound effects only. A narrow alley at night under steady, fine rain. First, footsteps splash through puddles in the distance, gradually drawing closer, each step producing a light splash. Then, keys gently clink nearby, followed by the sound of a key entering the lock and turning. A wooden door creaks open and the footsteps move indoors. Once the door closes, the outdoor rain becomes muffled, leaving only the nearby sound of water dripping from clothes before gradually fading into silence. No speech or music.</pre>
+<div><div><span><b>生成结果</b>0:13</span></div></div>
+</figure></div></div><div><div><figure>
+<div><span>音频剧本 · 配乐</span><b>背景音乐：一层层叠上去</b><em>Background Music: Gradually Building Layers</em></div>
+<p>只要器乐。温暖舒缓，钢琴独奏起头，用稀疏轻柔的音引出旋律；弦乐在钢琴下面慢慢铺进来；中段加入轻打击乐，节奏更清楚，旋律更开阔明亮；快结束时打击乐先退，弦乐渐弱，钢琴落在一个稳定的和弦上，余音自然散去。不要人声。时长 15 秒。</p>
+英文原句（可直接复制）<pre>Instrumental music only. A warm, soothing piece begins with solo piano, introducing the melody through sparse, gentle notes. Soft sustained strings gradually enter beneath the piano. In the middle section, light percussion joins, making the rhythm clearer and the melody more open and bright. Near the end, the percussion drops out first, the strings gradually soften, and the piano resolves on a stable chord, allowing the resonance to fade naturally. No speech. Duration: 15 seconds.</pre>
+<div><div><span><b>生成结果</b>0:15</span></div></div>
+</figure></div></div><div><div><figure>
+<div><span>音频剧本 · 歌曲</span><b>生成一首完整的歌</b><em>Music Generation</em></div>
+<p>像填一张制作单：<b>曲风</b>（现代 Lo-fi Hip-Hop，放松的 boom-bap 鼓点，92 BPM，4/4 拍）、<b>人声</b>（男声说唱，中音、流畅、咬字自然、不激进，带轻量即兴和和声）、<b>乐器</b>（温暖的采样钢琴循环、轻柔底鼓军鼓、黑胶底噪、闷低音、极简合成器铺底）、<b>情绪</b>（平静、反思、带希望的深夜感，不要大的 drop）、<b>结构</b>（前奏 4 小节 → 主歌 1 → 副歌 → 主歌 2 → 副歌 → 桥段 → 副歌 → 尾奏 4 小节淡出），最后附上完整歌词。</p>
+英文原句和歌词（可直接复制）<pre>Genre: Modern Lo-fi Hip-Hop, chill boom-bap beat, 92 BPM, 4/4. Vocal: Male rap, smooth mid-tone flow, natural pronunciation, not aggressive. Light ad-libs, subtle backing vocal hooks. Instrument: Warm sampled piano loop, soft kick &amp; snare, gentle vinyl crackle, low muted bassline, minimal synth pad. Mood: Calm, reflective, hopeful, late-night vibe. No loud drops. Structure: Intro (4 bars) → Verse 1 → Hook → Verse 2 → Hook → Bridge → Hook → Outro (4 bars fade out)
+Lyrics
+[Intro] Yeah Look Uh
+[Verse 1] Woke up to the sound of the city glow Got a whole lot of dreams that I still gotta grow Days moving fast but I take it slow Keep my head up even when the wind blow I seen the lows, I seen the empty road Carry all my weight but I won’t let it show No need for the rush, no need for the show Just stay true to the person that I already know
+[Hook] We ride through the night, follow the light Every wrong turn teaches me to fight Keep my mind right, keep my vision bright One step at a time, gonna make it right
+[Verse 2] People talk noise, but I block the sound Focus on the path where my passion’s found Some days feel heavy, some days unbound Fall down, get up, stand back on the ground Ain’t chasing gold or the crowd’s applause Building up my soul, healing all the scars Life ain’t perfect, that’s just how it goes I keep pushing forward, that’s the way I roll
+[Hook] We ride through the night, follow the light Every wrong turn teaches me to fight Keep my mind right, keep my vision bright One step at a time, gonna make it right
+[Bridge] Dark days don’t last, but strong people do Trust in what I got, I know my truth No need to hurry, I’m making my move This story’s mine, I write every clue
+[Hook] We ride through the night, follow the light Every wrong turn teaches me to fight Keep my mind right, keep my vision bright One step at a time, gonna make it right
+[Outro] Yeah One step at a time Uh Make it right</pre>
+<div><div><span><b>《One Step at a Time》</b>2:37</span></div></div>
+</figure></div></div><div><div><figure>
+<div><span>音频剧本</span><b>动作戏：台词、音效、音乐交织</b><em>Action Scene</em></div>
+<p>电影感。空旷石厅里，先是缓慢的脚步，伴着轻微的盔甲碰撞和远处滴水；脚步突然停下，年轻女子压低声音：等等，有东西过来了。 话音一落，远处一声低吼，接着沉重的撞击声越来越近；低音弦乐进入并逐渐加强；然后是拔剑的金属摩擦声，中年男子急喊 退后！ 喊声刚落，一声猛烈撞击，音乐转成激烈的管弦乐；撞击的余响混着碎石掉落，音乐很快退去，只剩人物急促的呼吸和大厅回声，自然消散。</p>
+英文原句（可直接复制）<pre>Cinematic drama. In a vast stone hall, slow footsteps are heard first, accompanied by faint armor clinks and distant dripping water. The footsteps suddenly stop. A young woman says in a low voice, “Wait, something is coming.” As soon as she finishes, a deep roar sounds in the distance, followed by heavy impacts that draw closer. Low strings enter and gradually build. Next comes the metallic scrape of a sword being drawn, and a middle-aged man urgently shouts, “Get back!” The instant his shout ends, a violent impact erupts and the music shifts into intense orchestral scoring. The impact’s reverberation is mixed with falling rubble; the music then quickly fades, leaving only the characters’ hurried breathing and the hall’s echo before naturally dissipating.</pre>
+<div><div><span><b>生成结果</b>0:12</span></div></div>
+</figure></div></div><div><div><figure>
+<div><span>音频剧本 · 参考音</span><b>咖啡广告旁白</b><em>Single-Speaker Commercial Voice-over</em></div>
+<p>优雅的咖啡广告。温暖精致的原声伴奏：轻柔的鼓刷、圆润的低音提琴、柔和的爵士吉他和弦，营造清晨咖啡馆的平静氛围；<b>音乐一直压在人声下面</b>，最后一句之后自然淡出。女声（<code>@Audio1</code>，自然的美式口音，温暖的中低音区，丝绒般亲密，从容自信的广告腔）念三句广告词。最后几个字轻声、带一点笑意，吉他、贝斯、鼓刷交叉淡出，不慌不忙地衰减。</p>
+英文原句（可直接复制）<pre>Elegant coffee commercial. A warm, refined acoustic BGM begins with soft brushed drums, mellow upright bass, and gentle jazz guitar chords, creating a calm early-morning cafe atmosphere; the music remains understated beneath the voice and naturally fades out after the final line. Woman（@Audio1, natural American English accent, warm low-mid register, velvety and intimate tone, poised and quietly confident advertising delivery）：“Some mornings deserve more than just coffee. Our small-batch roasted beans bring out a smooth, chocolatey richness in every cup, with a finish that lingers beautifully. Take a moment, brew something exceptional.” The final words are delivered softly with a subtle smile as the guitar chord, bass, and brushed drums crossfade into a gentle, unhurried decay.</pre>
+<div>
+<div><span><b>参考音 @Audio1</b>0:09</span></div>
+<div><span><b>生成结果</b>0:15</span></div>
+</div>
+</figure></div></div><div><div><figure>
+<div><span>音频剧本 · 2 段参考音</span><b>两人吵架：地下车库</b><em>Two-Person Dialogue with Reference Audio</em></div>
+<p>用<b>【BGM】【SFX】标签</b>把配乐、音效和台词分开写。配乐：低沉的大提琴脉冲加稀疏钢琴，悬疑感，一直压在对白下面。音效：深夜空荡的地下车库，通风机持续嗡嗡、日光灯电流声、零星滴水在水泥墙间回响。Emma 用 <code>@Audio1</code>、Ryan 用 <code>@Audio2</code>，每句台词前标情绪（愤怒地喊住、恼火地顶回去、强硬指控、气急否认……）。中间穿插动作声：急促脚步追上去、钥匙晃响、车门拉开、汽车警报在车库里回荡、远处保安的脚步<b>在接下来几句对白下面一直听得见</b>，越走越近；配乐随着争吵越来越紧。Ryan 交出 U 盘时写到「放在金属车顶上，轻轻一声咔嗒」；最后他崩溃地喊 你以为这事到我这儿就完了？他们会来找你的！ 配乐停在一个没解决的大提琴和弦上，和车库的声音一起慢慢淡出，混响完整衰减、不硬切。</p>
+英文原句（可直接复制）<pre>【BGM】Low cello pulses and sparse piano notes establish a tense suspense score，continuing beneath all dialogue without covering the voices
+【SFX】A deserted parking garage at night，with continuous ventilation hum，buzzing fluorescent lights，and scattered water drips echoing against concrete
+Emma（@Audio1，angry，sharply calling out）：Ryan！Stop！
+Ryan（@Audio2，irritated，snapping at her）：What do you want？
+Emma（@Audio1，accusing him directly，strong and forceful）：The USB drive. You took it from my desk.
+Ryan（@Audio2，angry denial，raised voice）：I didn’t take anything！
+Emma（@Audio1，challenging his lie，clipped and emphatic）：You were the last person in my office
+Ryan（@Audio2，defensive and furious）：That doesn’t mean I stole your damn drive！
+【SFX】Ryan walks quickly toward his car. A sustained sequence of hard，hurried footsteps echoes across the garage. Emma follows with firm，quicker steps that catch up to him. Keys rattle in Ryan’s hand
+【BGM】The low cello pulses continue，growing more insistent beneath the argument
+Emma（@Audio1，loud，commanding）：Don’t walk away from me！
+Ryan（@Audio2，angry，barking the words）：Get out of my way！
+Emma（@Audio1，confrontational，stressing the accusation）：That drive has the footage of you breaking into the safe
+Ryan（@Audio2，shouting defensively，a first crack of fear）：You don’t know what you saw！
+Emma（@Audio1，firm，pressing him immediately）：Then explain it！
+【SFX】Ryan pulls his car door open. Emma presses her key fob. Her car alarm erupts nearby，its repeating blasts echoing through the garage beneath their raised voices
+Ryan（@Audio2，angry shout，startled by the alarm）：Turn that off！
+Emma（@Audio1，raising her voice over the alarm，unyielding）：Give me the drive！
+【SFX】A distant security door opens and swings shut. A guard’s steady footsteps begin far down the garage. Keep the footsteps continuously audible beneath the following exchange，gradually growing clearer and louder as the guard approaches
+Ryan（@Audio2，anger faltering，frightened urgency entering his voice）：Please，just turn it off. Someone’s coming
+Emma（@Audio1，stern，directly confronting him）：Give it back，or explain to security why you took it
+Ryan（@Audio2，frightened，speaking quickly，voice beginning to shake）：All right！I have it. They told me to take it！
+Emma（@Audio1，sharp interrogation，immediate response）：Who told you？
+Ryan（@Audio2，scared，struggling to get the words out）：I can’t tell you
+【SFX】Emma switches off the alarm. Its last echo decays naturally. Ventilation，dripping water，and the same approaching footsteps remain audible. Ryan takes a shaky breath
+【BGM】The cello continues beneath the silence，joined by a tense repeating piano note
+Emma（@Audio1，angry，demanding an answer at full speaking volume）：You broke into that safe for them，didn’t you？
+Ryan（@Audio2，distressed，voice cracking，rushing his explanation）：I didn’t have a choice！They said if I got the footage back，they’d leave me alone
+Emma（@Audio1，forceful，refusing to back down）：Give me the drive. Now
+Ryan（@Audio2，panicking，pleading openly）：Please. Let me take it. If I go back without it...
+Emma（@Audio1，cutting him off，sharp and commanding）：Hand it over！
+【SFX】Ryan’s breathing turns ragged. Fabric rustles as he pulls the USB drive from his pocket and sets it against the metal car roof with a small，distinct click. Emma picks it up. The guard’s footsteps continue steadily closer throughout the pause
+【BGM】The cello pulse tightens and the piano grows more dissonant，remaining beneath the voices
+Ryan（@Audio2，breaking down，shouting in terror，voice cracking on the warning）：You think this ends with me？！They’ll come looking for you！
+【SFX】Only Ryan’s strained breathing is heard. The approaching footsteps continue through the silence，each heel strike becoming clearer，with its echo decaying naturally.
+【BGM】The suspense score swells into an unresolved cello chord with a deep bass pulse and a piercing piano note. Hold the unresolved tension after the final question，then gradually fade the music and continuing garage sounds together，allowing all reverberation to decay fully without an abrupt cutoff.</pre>
+<div>
+<div><span><b>参考音 Emma</b>0:16</span></div>
+<div><span><b>参考音 Ryan</b>0:10</span></div>
+<div><span><b>生成结果</b>1:44</span></div>
+</div>
+</figure></div></div><p>开头的游轮晚宴和电梯求救，也属于这种按顺序讲的剧本写法，只是多交了一段视频。</p><h3>写法三：时间轴剧本，把每个声音钉在秒上</h3><p>1.5 加强了时间控制：音效和背景音乐在什么时候进、持续多久、怎么和对白配合，都能指定。指南里有两种写法。</p><ul>
+<li><b>格式一：</b>在提示词里用 <code>[开始时间:结束时间]</code> 标出整段时长、每句台词的时间和音效音乐的转场。</li>
+<li><b>格式二：</b>给整段音频按时间段逐行写，每一行都带时间戳。</li>
+</ul><div><div><figure>
+<pre>[0.0s:49.5s] Energetic, rhythmic electronic music plays throughout.
+[0.0s:1.2s] A crisp splash is heard at the opening. A young boy with a clear, youthful voice and an innocent manner speaks at a steady, relaxed pace, with a light, cheerful tone: [1.9s:4.9s] "BYD is the big ship that I saw at the pier." … [13.4s:15.4s] The music shifts to a more intense, fast-paced, futuristic melody, interspersed with simulated camera shutter sounds.</pre>
+<figcaption>格式一的写法：0 到 49.5 秒全程铺电子乐；开头 1.2 秒一声清脆的水花；1.9 到 4.9 秒小男孩说一句台词；13.4 秒起音乐转成更激烈的未来感旋律，夹着模拟的快门声。</figcaption>
+</figure></div></div><p>格式二有一个可以直接套的模板：先写总体要求，再定角色，最后在时间轴下面一行一个时间段，背景、音乐、音效、台词、停顿、结尾各占一行。</p><div><div><figure>
+<div><span>时间轴剧本 · 模板</span><b>格式二：整段按时间戳写</b></div>
+<p><b>[总体要求]</b>〈用途、整体风格、目标时长〉。只念台词，角色名、时间码和说明都不要念出来。<br />
+<b>[角色]</b>角色 A：〈听感年龄、性别、音色、说话习惯〉；角色 B：同上。<br />
+<b>[时间轴]</b>00:00–〈结束时间〉[背景]〈场景、持续的环境声、空间声学、距离和音量〉<br />
+  00:00–〈时间〉[音乐]〈风格、情绪、乐器、速度，怎么进、怎么出〉<br />
+  〈起止时间〉[音效]〈声源、声音特点、远近、怎么变化〉<br />
+  〈起止时间〉角色 A（〈这句的情绪、语速、停顿或重音〉）：「〈台词〉」<br />
+  〈起止时间〉[停顿]〈谁停下来，哪些背景声继续〉<br />
+  〈起止时间〉角色 B（〈这句的情绪和表达〉）：「〈台词〉」<br />
+  〈起止时间〉[音效]〈和台词重叠、或衔接进出台词的音效〉<br />
+  〈起止时间〉[音乐]〈音乐怎么进、涨、变、收小或停〉<br />
+  〈起止时间〉[结尾]〈最后留下哪些声音，每层声音怎么收尾〉<br />
+  时间段按需要加，用不上的角色和声音类别直接删掉。</p>
+英文原句（可直接复制）<pre>[General Requirements]
+〈Purpose, overall style, target duration〉. Speak only the dialogue. Do not read character names, timecodes, or instructions aloud.
+[Speakers]
+Character A: 〈Perceived age, vocal gender, timbre, typical speech characteristics〉.
+Character B: 〈Perceived age, vocal gender, timbre, typical speech characteristics〉.
+[Timeline]
+00:00–〈End time〉 [Background] 〈Setting, continuous ambient sounds, spatial acoustics, distance, and volume〉.
+00:00–〈Time〉 [Music] 〈Style, mood, instruments, tempo, and how the music enters or exits〉.
+〈Start–end time〉 [Sound Effect] 〈Sound source, acoustic qualities, distance, and changes over time〉.
+〈Start–end time〉 Character A (〈Emotion, pace, pauses, or emphasis for this line〉): "〈Dialogue〉"
+〈Start–end time〉 [Pause] 〈Who stops speaking and which background sounds continue〉.
+〈Start–end time〉 Character B (〈Emotion and delivery for this line〉): "〈Dialogue〉"
+〈Start–end time〉 [Sound Effect] 〈Sound effects that overlap with or transition into or out of the dialogue〉.
+〈Start–end time〉 [Music] 〈How the music enters, builds, changes, softens, or stops〉.
+〈Start–end time〉 [Ending] 〈Which sounds remain at the end and how each audio layer concludes〉.
+Add time segments as needed. Omit any characters or sound categories that do not apply.</pre>
+</figure></div></div><p>下面两个例子都是先定角色、再按时间段逐行写。播放时，图里的色块会跟着声音亮起来：</p><div><div><figure>
+<p>灯塔独白：24 秒里控制停顿和情绪的变化</p>
+<p>Mara，30 岁女性，低沉的烟嗓女低音，亲密带气声，略沙哑；表达克制，从平静的回忆慢慢转成安静的恐惧。</p>
+<div><span>点播放，跟着时间轴听。「实际出声」那一行的灰色斜纹，是提示词里写的「沉默停顿」。</span></div>
+<div>
+<div><div>背景灯塔夜景</div><div><i></i></div></div>
+<div><div>音乐大提琴低鸣</div><div><i></i></div></div>
+<div><div>提示词写的时间</div><div>
+<i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+</div></div>
+<div><div>Mara实际出声</div><div>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+</div></div>
+<div><i></i></div>
+</div>
+<div><span>0s</span><span>6s</span><span>12s</span><span>18s</span><span>24s</span></div>
+英文原句（可直接复制）<pre>[Speakers]
+Mara: 30 years old, female, low smoky alto, intimate and breathy, slightly husky texture, restrained delivery that gradually shifts from calm recollection to quiet fear.
+[Timeline]
+00:00-00:24 [Background] An abandoned coastal lighthouse at night. Distant waves break below the cliffs. Soft wind moves through a cracked window. The voice is close-miked with subtle natural reverb and an extremely quiet noise floor.
+00:00-00:24 [Music] Sparse low cello drones with faint glass harmonics. The music is tense and atmospheric, slowly increasing in intensity while remaining quiet and unobtrusive.
+00:00-00:04 Mara (quiet, reflective, breathy voice, very slow pacing): I used to think the lighthouse was warning ships away from the rocks.
+00:04-00:07 Mara (faintly amused, nostalgic, gentle downward intonation, unhurried delivery): That was the story Dad told me.
+00:07-00:12 Mara (slower, more intimate, restrained emotion, carefully measured pauses): But every night, just before midnight, the light turned toward our house.
+00:12-00:14 Mara (silent pause, holding back unease):
+00:14-00:18 Mara (uneasy but carefully controlled, slightly trembling voice, slow pacing): I never told anyone what I saw in the window.
+00:18-00:21 Mara (shaken, whispering, breath catching, leaving space between words): It looked exactly like me.
+00:21-00:23 Mara (silent pause, growing fear, no dialogue):
+00:23-00:24 Mara (quietly terrified, barely audible, fragile broken tone): And tonight... it waved back.</pre>
+<figcaption>上一行空心框是提示词给每句写的时间段（虚线框是写明的沉默停顿），下一行是成品里实际出声的位置。前三句几乎卡在写好的时间上；后三句比写的早开口 1 到 3 秒，最后一句提示词只留了 23–24 秒这 1 秒，成品提前到 20 秒开始说，整段仍在 24 秒内收住。红色是情绪从回忆转向恐惧的三句。</figcaption>
+</figure></div></div><div><div><figure>
+<p>三人有声书：77 秒里谁在什么时候开口</p>
+<p>妈妈 Aden，30 多岁，温暖耐心、会讲故事；Lily，8 岁女孩，好奇、甜、念得很认真；Leo，14 岁男孩，若有所思、稳重、声音略低。背景是温馨的客厅，配柔和的慢板钢琴和轻弦乐。</p>
+<div><span>点播放，跟着时间轴听。台词里还夹着 &lt;soft throat clearing&gt;（轻清嗓子）、&lt;soft paper rustling&gt;（翻纸声）这样的声音动作标签。</span></div>
+<div>
+<div><div>妈妈 Aden30 多岁</div><div>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+</div></div>
+<div><div>Lily8 岁</div><div>
+<i></i>
+<i></i>
+<i></i>
+</div></div>
+<div><div>Leo14 岁</div><div>
+<i></i>
+</div></div>
+<div><i></i></div>
+</div>
+<div><span>0s</span><span>20s</span><span>40s</span><span>60s</span><span>77s</span></div>
+英文原句（可直接复制）<pre>Audio Book/Audio Drama
+[Speakers]
+Mommy Aden: 30s female, warm, patient, soothing storyteller voice
+Lily: 8 female, curious, sweet, reading carefully
+Leo: 14 male, thoughtful, steady, slightly deeper voice
+[Timeline]
+00:00-01:17 [Background] Cozy living room, warm acoustics, extremely quiet noise floor, close-miked.
+00:00-01:17 [Music] Soft, slow-tempo piano with gentle ambient strings, calm and reflective.
+00:00-00:03 Mommy Aden (gentle, settling in): &lt;soft throat clearing&gt; Right, so...
+00:03-00:33 Mommy Aden (calm, storytelling rhythm): We've kind of talked about this already. Satan, who was Lucifer in heaven, was one of the angels. And he used to sing very, very beautifully. But he wanted people to worship him. He got so proud, and because of that pride, he wanted to be like God. He even tried to take over. And what happened? God said, "Get out of here," and cast him out of heaven.
+00:34-00:35 Lily (quietly absorbing): Okay.
+00:36-00:44 Leo (thoughtful, steady): And you know what, Mom? The Bible actually says that pride comes before a fall. That's exactly what happened to him.
+00:44-00:46 &lt;soft paper rustling&gt;
+00:46-00:51 Lily (reading, slightly hesitant): So, this next question is for you, Mommy Aden.
+00:52-00:53 Mommy Aden (warm, encouraging): Okay.
+00:54-00:56 Lily (careful pronunciation): It's from... Tefi?
+00:57-01:03 Lily (curious, finding her rhythm): Did God create demons? If so, why?
+01:04-01:13 Mommy Aden (deliberate, tender): Hmm. God did not create demons, sweetie. &lt;soft breath&gt; God created angels.</pre>
+<figcaption>色块按成品里实际出声的时间画，相邻几句合成一块。提示词给每句都写了时间段（比如 Leo 是 36–44 秒），成品里多数句子的开口时间和写的差不到 1 秒；Leo 说完后 44–46 秒是写好的翻纸声空当。</figcaption>
+</figure></div></div><div><div><a><span>站内 · 同一家的另一份指南</span><b>字节官方 Seedance 2.5 提示词指南：从一句话公式到 30 秒长片，模板全可直接抄</b><em>同样是字节 Seed 团队的官方写法：素材编号派活、长片分阶段描述，思路和这份音频指南一脉相承。</em></a></div></div><h2>把声音写具体：五类元素的写法和常用词</h2><p>上面所有例子，拆开看都是这几类元素拼起来的：角色的音色、台词和呼吸笑声、环境声和音效、背景音乐，以及要不要分轨。每一类都有推荐的写法顺序和一张英文常用词表，中文附在旁边。</p><h3>角色音色：年龄、音区、质感、特点、情绪、语速，六样写全</h3><div><div><figure>
+<p>把词表里的词填进音色模板</p>
+<p>同一个模板，换几个词就是另一个人。</p>
+<div>A <span>young adult female</span> voice in a <span>mid-to-high pitched</span> register, with a <span>light</span> tone and <span>breathy</span> quality. Convey <span>curious</span>, speaking at <span>slightly brisk</span> pace. Dialogue: “〈content〉”</div>
+<div>
+<div><i></i>听感年龄和性别<b>年轻成年女声</b></div>
+<div><i></i>音区<b>中高音</b></div>
+<div><i></i>音质<b>轻盈</b></div>
+<div><i></i>发声特点<b>带气声</b></div>
+<div><i></i>情绪<b>好奇</b></div>
+<div><i></i>语速和停顿<b>略快</b></div>
+</div>
+<div><span>组合 1</span><span>组合 2</span><span>组合 3</span></div>
+</figure></div></div><div><div><figure>
+<p>音色常用词</p>
+<div>
+<div><b>年龄和性别</b><div><span><i>child’s voice</i><em>童声</em></span><span><i>young adult voice</i><em>青年</em></span><span><i>middle-aged voice</i><em>中年</em></span><span><i>elderly voice</i><em>老年</em></span><span><i>male voice</i><em>男声</em></span><span><i>female voice</i><em>女声</em></span><span><i>androgynous voice</i><em>中性嗓音</em></span></div></div>
+<div><b>音区</b><div><span><i>deep, low-pitched</i><em>低沉</em></span><span><i>mid-to-low pitched</i><em>中低</em></span><span><i>mid-range voice</i><em>中音</em></span><span><i>mid-to-high pitched</i><em>中高</em></span><span><i>high pitched, piercing</i><em>高亢尖利</em></span></div></div>
+<div><b>音质</b><div><span><i>deep and full-bodied</i><em>浑厚饱满</em></span><span><i>resonant</i><em>有共鸣</em></span><span><i>rich</i><em>丰润</em></span><span><i>light</i><em>轻盈</em></span><span><i>smooth</i><em>顺滑</em></span><span><i>slightly husky</i><em>微哑</em></span><span><i>raspy</i><em>沙哑</em></span><span><i>gritty</i><em>粗粝</em></span></div></div>
+<div><b>发声特点</b><div><span><i>breathy</i><em>带气声</em></span><span><i>slightly nasal</i><em>略带鼻音</em></span><span><i>light vocal fry</i><em>轻微气泡音</em></span><span><i>a subtle vocal tremor</i><em>轻微颤音</em></span><span><i>crisp articulation</i><em>咬字清脆</em></span><span><i>relaxed articulation</i><em>咬字松弛</em></span></div></div>
+<div><b>情绪</b><div><span><i>calm</i><em>平静</em></span><span><i>gentle</i><em>温柔</em></span><span><i>curious</i><em>好奇</em></span><span><i>hesitant</i><em>犹豫</em></span><span><i>delighted</i><em>欣喜</em></span><span><i>sad</i><em>悲伤</em></span><span><i>tense</i><em>紧张</em></span><span><i>angry</i><em>愤怒</em></span><span><i>resolute</i><em>坚定</em></span><span><i>restrained</i><em>克制</em></span><span><i>offhand</i><em>随口</em></span></div></div>
+<div><b>语速和停顿</b><div><span><i>slow</i><em>慢</em></span><span><i>unhurried</i><em>不紧不慢</em></span><span><i>normal pace</i><em>正常</em></span><span><i>slightly brisk</i><em>略快</em></span><span><i>hurried</i><em>急促</em></span><span><i>natural pauses</i><em>自然停顿</em></span><span><i>gradually speed up</i><em>逐渐加快</em></span><span><i>gradually slow down</i><em>逐渐放慢</em></span><span><i>slow down for key lines</i><em>关键句放慢</em></span><span><i>slow down at sentence endings</i><em>句尾放慢</em></span></div></div>
+</div>
+</figure></div></div><p>五个常见角色的现成写法：</p><div><div><figure>
+<div>
+<div><b>沉稳男声旁白（有声书）</b>30 到 40 岁，扎实的男中音，温暖有质感，平静、让人沉浸，慢而有分寸<code>30s-40s, grounded baritone, warm textured, calm and immersive, slow measured pace</code></div>
+<div><b>反派 / 魔修</b>低沉沙哑，略粗粝，冷而带嘲讽，敌意压着不外露<code>low hoarse, slightly gritty, cold and mocking, restrained hostility</code></div>
+<div><b>治愈系播音（广告 / 早间内容）</b>25 岁上下，清新干净的暖声，让人安心，语速适中平稳<code>mid-20s, fresh clean warm tone, reassuring, moderate steady pace</code></div>
+<div><b>高冷女主</b>冷而清脆，低气声，情绪克制<code>cold crisp tone, low breathy, restrained emotion</code></div>
+<div><b>温和导师 / 冥想引导</b>慢而稳，柔和温暖，真诚平和<code>slow grounded pace, soft warm, sincere and peaceful</code></div>
+</div>
+</figure></div></div><p>三条提醒：</p><ul>
+<li>别用 pleasant（好听）、sophisticated（高级）这类空词，模型拿它们没办法。</li>
+<li>每个角色都写上年龄段、声音的分量、情绪和语速。</li>
+<li>戏剧台词一定要加情绪或表演标签，比如 tense（紧张）、weary（疲惫）、mocking（嘲讽）、breathless（喘不上气）、steady（沉稳）。</li>
+</ul><h3>台词和呼吸笑声：分清哪些要念、哪些是表演</h3><p>写法顺序是「台词原文 + 发声动作和时机 + 哪些内容要念出来」。重点是把<b>要说的话</b>和<b>表演说明</b>分开，叹气、轻笑、吸气这些动作也写进去，并说明发生在说话前、说话中还是说完之后。</p><div><div><figure>
+<p>台词和非语言发声常用词</p>
+<div>
+<div><b>台词</b><div><span><i>Says, “…”</i><em>说</em></span><span><i>Asks, “…”</i><em>问</em></span><span><i>Narration: “…”</i><em>旁白</em></span></div></div>
+<div><b>呼吸</b><div><span><i>A soft inhale</i><em>轻轻吸气</em></span><span><i>A slow exhale</i><em>慢慢呼气</em></span><span><i>A deep breath</i><em>深吸一口气</em></span><span><i>Rapid panting</i><em>急促喘气</em></span></div></div>
+<div><b>笑</b><div><span><i>A soft chuckle</i><em>轻笑</em></span><span><i>An involuntary laugh</i><em>忍不住笑出来</em></span><span><i>hearty laughter</i><em>开怀大笑</em></span></div></div>
+<div><b>叹气和哭</b><div><span><i>A soft sigh</i><em>轻叹</em></span><span><i>Sobbing</i><em>抽泣</em></span><span><i>muffled crying</i><em>压着的哭声</em></span></div></div>
+<div><b>其他发声</b><div><span><i>Soft throat clearing</i><em>轻清嗓子</em></span><span><i>A gasp of surprise</i><em>惊得倒吸气</em></span><span><i>A grunt of effort</i><em>使劲时的闷哼</em></span><span><i>A muffled groan of pain</i><em>吃痛的闷哼</em></span></div></div>
+<div><b>时机</b><div><span><i>before speaking</i><em>说话前</em></span><span><i>during speech</i><em>说话中</em></span><span><i>during a pause</i><em>停顿时</em></span><span><i>after the line</i><em>说完后</em></span></div></div>
+<div><b>念什么</b><div><span><i>Speak only the quoted dialogue</i><em>只念引号里的台词</em></span><span><i>Read both narration and dialogue</i><em>旁白和台词都念</em></span><span><i>Do not read speaker labels or directions aloud</i><em>角色名和表演说明别念出来</em></span></div></div>
+</div>
+</figure></div></div><p>简单旁白只写音色、表达方式和台词就够；要细的表演，再加重音、情绪变化和声音动作；多人场景先把每个角色的声音定好，再给每句台词加表演说明。</p><div><div><a><span>站内 · 同类做法</span><b>Elevenlab 发布两款新语音模型：Eleven v4 和 Eleven v4 Turbo  能根据文本内容“按剧情表演”声音</b><em>ElevenLabs 也把情绪、停顿、笑声和音效写进脚本里控制表演，可以对照着看两家的写法。</em></a></div></div><h3>环境声和音效：先定空间，再写声源、质感、远近和时机</h3><p>官方原话是：场景描述决定沉浸感，这是 Seed Audio 和普通文字转语音最不一样的地方。写法顺序是「场景和声学空间 + 声源和动作 + 声音质感 + 距离和音量 + 时机和变化」，不必每样都写。持续的背景声重点写环境和它怎么一直响着；具体音效重点写动作和触发时机。</p><div><div><figure>
+<p>两类声音，写法不同</p>
+<div>
+<div>
+<b>环境声 Ambience</b>
+<p>持续或反复出现的背景声，用来交代场景、氛围和距离感。</p>
+<div><span>quiet room tone 安静的房间底噪</span><span>soft wind ambience 轻风</span><span>steady rainfall 持续的雨</span><span>indistinct crowd murmur 听不清的人声</span><span>distant street traffic 远处车流</span><span>sparse bird calls in the distance 远处零星鸟叫</span><span>distant rumbling thunder 远处闷雷</span><span>distant ocean waves 远处海浪</span></div>
+</div>
+<div>
+<b>音效 SFX</b>
+<p>由具体动作或事件发出的声音，写清质感、时机和变化。</p>
+<div><span>soft footsteps crunching through snow 踩雪的轻脚步</span><span>subtle clothing rustle 轻微衣物摩擦</span><span>water droplets hitting the floor 水滴落地</span><span>two light metallic clinks 两声轻轻的金属碰撞</span><span>a sudden crackle as a log is added to the fire 添柴时火突然噼啪一声</span><span>gentle paper rustling 轻轻翻纸</span><span>the sound of a lock turning 锁转动的声音</span></div>
+</div>
+</div>
+<div>
+<div><b>场景和声学</b><div><span><i>a small enclosed room</i><em>狭小封闭的房间</em></span><span><i>an open outdoor space</i><em>开阔户外</em></span><span><i>a vast hall</i><em>空旷大厅</em></span><span><i>subtle reverb</i><em>轻微混响</em></span><span><i>long reverberation</i><em>长混响</em></span></div></div>
+<div><b>声源和动作</b><div><span><i>steady rain</i><em>持续的雨</em></span><span><i>distant traffic</i><em>远处车流</em></span><span><i>crowd murmur</i><em>人群低语</em></span><span><i>approaching footsteps</i><em>走近的脚步</em></span><span><i>clothing rustle</i><em>衣物摩擦</em></span><span><i>metallic clinks</i><em>金属轻碰</em></span><span><i>paper rustling</i><em>翻纸</em></span></div></div>
+<div><b>质感</b><div><span><i>crisp</i><em>清脆</em></span><span><i>dull</i><em>发闷</em></span><span><i>sharp</i><em>尖</em></span><span><i>soft</i><em>柔</em></span><span><i>heavy and resonant</i><em>沉重有回响</em></span><span><i>faint and scattered</i><em>零星微弱</em></span><span><i>gritty</i><em>粗粝</em></span></div></div>
+<div><b>距离和音量</b><div><span><i>close and clear</i><em>近而清楚</em></span><span><i>distant and indistinct</i><em>远而模糊</em></span><span><i>faint</i><em>微弱</em></span><span><i>prominent</i><em>突出</em></span><span><i>muffled through a wall</i><em>隔着墙发闷</em></span><span><i>approaching from a distance</i><em>由远及近</em></span></div></div>
+<div><b>时机和变化</b><div><span><i>throughout the scene</i><em>贯穿全场</em></span><span><i>occasional</i><em>偶尔</em></span><span><i>two consecutive sounds</i><em>连着两声</em></span><span><i>during speech</i><em>说话时</em></span><span><i>immediately after the line</i><em>台词一落</em></span><span><i>gradually intensifying</i><em>逐渐增强</em></span><span><i>slowly fading out</i><em>慢慢淡出</em></span></div></div>
+</div>
+</figure></div></div><p><b>搭配的分寸：</b>每个场景放 3 到 5 个音效，太多会乱；其中至少 1 个环境声、2 个动作或事件音效。打斗或戏剧场面再加一点氛围，比如 echo（回声）、tense air（紧张的空气感）、spiritual hum（灵性的嗡鸣）。</p><h3>背景音乐：写清用途、情绪、乐器，以及什么时候让开</h3><div><div><figure>
+<div><span>用途和风格</span><i>+</i><span>情绪</span><i>+</i><span>乐器和编配</span><i>+</i><span>速度和节奏</span><i>+</i><span>怎么进、怎么发展</span><i>+</i><span>音量平衡和结尾</span></div>
+<div>
+<div><b>用途和风格</b><div><span><i>dialogue underscore</i><em>对白垫乐</em></span><span><i>opening theme</i><em>片头曲</em></span><span><i>cinematic orchestral</i><em>电影管弦</em></span><span><i>acoustic folk</i><em>原声民谣</em></span><span><i>light jazz</i><em>轻爵士</em></span><span><i>ambient electronic</i><em>氛围电子</em></span></div></div>
+<div><b>情绪</b><div><span><i>warm and soothing</i><em>温暖舒缓</em></span><span><i>light and upbeat</i><em>轻快</em></span><span><i>melancholic and nostalgic</i><em>忧郁怀旧</em></span><span><i>mysterious and unsettling</i><em>神秘不安</em></span><span><i>grand and triumphant</i><em>宏大凯旋</em></span></div></div>
+<div><b>乐器和编配</b><div><span><i>piano lead</i><em>钢琴主奏</em></span><span><i>a string bed</i><em>弦乐铺底</em></span><span><i>brass accents</i><em>铜管点缀</em></span><span><i>light percussion</i><em>轻打击乐</em></span><span><i>sustained synth pads</i><em>持续合成器铺底</em></span><span><i>instrumental only</i><em>纯器乐</em></span></div></div>
+<div><b>速度和节奏</b><div><span><i>slow</i><em>慢</em></span><span><i>moderate</i><em>中速</em></span><span><i>fast</i><em>快</em></span><span><i>a steady pulse</i><em>稳定的律动</em></span><span><i>free rhythm</i><em>自由节奏</em></span><span><i>around 72 BPM</i><em>约每分钟 72 拍</em></span><span><i>4/4 time</i><em>4/4 拍</em></span></div></div>
+<div><b>进入和发展</b><div><span><i>enter at the opening</i><em>一开始就进</em></span><span><i>enter after the dialogue</i><em>对白之后进</em></span><span><i>build in layers</i><em>逐层叠加</em></span><span><i>gradually swell</i><em>慢慢涨起来</em></span><span><i>rise to a climax</i><em>推到高潮</em></span></div></div>
+<div><b>音量和结尾</b><div><span><i>below the voice</i><em>压在人声下</em></span><span><i>a soft underscore</i><em>轻柔垫底</em></span><span><i>soften during dialogue</i><em>对白时收小</em></span><span><i>stop abruptly</i><em>戛然而止</em></span><span><i>resolve naturally</i><em>自然收束</em></span><span><i>slowly fade out</i><em>慢慢淡出</em></span></div></div>
+</div>
+</figure></div></div><p>几种场景的现成搭配：悬疑有声书用低音弦乐加微弱木笛，慢而悬疑；早间广告和治愈内容用温暖的原声吉他，明亮干净放松，柔和的 lo-fi 质感；修仙、打斗用低沉的电影弦乐加稀疏鼓点，张力往上走；游戏酒馆这类轻松场景用欢快的小提琴加轻打击乐；冥想和教育内容用极简空灵的铺底，慢、平静开阔、不要重节奏。</p><p>四条硬要求，写剧情和广告时尤其要记住：</p><ul>
+<li>所有剧情和广告的提示词，都要写明音乐<b>音量低、让位给人声</b>，保证每句话都清楚突出。</li>
+<li>纯旁白内容不要用强鼓点。</li>
+<li>15 秒的广告用单一乐器，别上复杂编配。</li>
+<li>背景音乐只支持<b>纯器乐</b>。</li>
+</ul><h3>多人分轨：列出要拆的轨，再给每条轨起名</h3><p>回到前面分轨那张图，写法就两步：先列出所有需要单独成轨的元素，比如每个角色的对白、音效、背景音乐，或者完整混音；再给每条轨指定文件名，比如 <code>mixed</code>、<code>dialogue_mara</code>、<code>dialogue_john</code>、<code>sfx</code>、<code>bgm</code>，名字可以按项目里的角色和元素自己定。</p><h2>现在在哪能用</h2><ul>
+<li><b>国内应用：</b>即梦、剪映、LibTV、TapNow、芒果灵创、北影研究院、跳跃视界已经上线 Seed Audio 1.5。</li>
+<li><b>海外：</b>海外版即梦 Dreamina 已经有 Seed Audio 1.5 的模型介绍页。</li>
+<li><b>API：</b>本周上线火山方舟；海外的 BytePlus 什么时候开放 API 没有说。</li>
+<li><b>海外发布：</b>BytePlus（字节跳动面向海外的企业云）在 X 上发布了这次的视频参考生成功能，用的就是上面那支发布片。</li>
+</ul><p>Dreamina 模型页上给的示例提示词更短，一段话里同时塞进几个角色的台词、一串音效和配乐，适合先试手：</p><div><div><figure>
+<div><span>Dreamina 示例</span><b>一段话写完台词、音效和音乐</b></div>
+<div>
+<div>
+<div><b>科幻飞船对白</b> · 约 4 秒片段</div>
+<div></div>
+<p>紧张的科幻飞船场景，船长、工程师、领航员三人。船长：还有多久撞上？ 工程师：三分钟。 领航员：我们在掉电。 加上警报、按键哔声、机械震动、无线电杂音、粗重呼吸、引擎轰鸣、氛围低鸣，以及越来越紧的管弦乐。</p>
+英文原句<pre>Generate a tense sci-fi spaceship scene with a captain, engineer, and navigation officer. The captain says, "How long until impact?" The engineer replies, "Three minutes." The officer warns, "We're losing power." Add alarms, button beeps, mechanical vibrations, radio static, heavy breathing, engine rumble, atmospheric drones, and escalating orchestral tension.</pre>
+</div>
+<div>
+<div><b>汽车广告三人声</b> · 约 4 秒片段</div>
+<div></div>
+<p>时髦的汽车广告，三个声音。孩子：这真是我们的新车吗？ 女人：感觉像来自未来。 男人自信地说：为每一段旅程而造。 加上有活力的电子乐、快门声、引擎加速、轮胎滚动、风声、城市环境声，收尾要有电影感。</p>
+英文原句<pre>Create a stylish automotive advertisement featuring three voices. A child says, "Is that really our new car?" A woman replies, "It feels like the future." A man confidently says, "Built for every journey." Add energetic electronic music, camera-shutter clicks, engine acceleration, tire movement, wind, city ambience, and a polished cinematic finish.</pre>
+</div>
+</div>
+<p>两段都是模型页上循环播放的约 4 秒片段，不是完整成品。</p>
+</figure></div></div></div><div><div><div>来源</div><div><span>Introducing video reference generation with Seed Audio 1.5</span><span>BytePlus<span>·</span>2026-11-30<span>·</span><a href="https://x.com/BytePlusGlobal/status/2127297773590712359">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://bytedance.larkoffice.com/wiki/PFdrwqjmQiQBdZkBJRRc3imwnLe">Seed Audio 1.5 Prompt Guide（字节跳动官方提示词指南）</a><span>·</span><a href="https://dreamina.capcut.com/ai-model/seedaudio-1-5">Dreamina：Seedaudio 1.5 模型页</a><span>·</span><a href="https://www.ithome.com/1/034/440.htm">IT之家：字节火山引擎发布音频创作模型 Seed Audio 1.5：支持视频参考、音频分轨</a><span>·</span><a href="https://www.jiemian.com/article/15390804.html">界面新闻：火山引擎推出音频创作模型Seed Audio 1.5</a><span>·</span><a href="https://seed.bytedance.com/zh/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model">从“会说”走向“会创作”｜ Seed Audio 1.0 音频创作模型发布</a></div></div><div><div>本站说明</div><div>火山引擎的新闻稿原文未找到，国内发布信息取自 IT之家、界面新闻转述的官方说法。示例音频和视频来自官方提示词指南和 Dreamina 模型页，发布片来自 BytePlus。发布片和游轮成片的中文字幕由本站添加。</div></div></div></div></div>
+</div><div><div>
+<div><span>↑ 正文结束</span></div>
+<div><div>✓ 本篇全文免费开放</div><p>读完还有疑问？会员每天能问小互 30 次，每句带出处；还有一份按你口味挑好的每日 AI 日报。</p><div><a>成为会员 $59/年</a><a>按月 $6.99</a></div><p>7 天内不满意全额退 · <a>看会员能多什么 →</a></p></div>
+<div>
+👍 这篇讲明白了
+分享
+<a href="https://x.com/BytePlusGlobal/status/2127297773590712359">阅读原文 ↗</a>
+</div>
+<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
+</div></div></div>
+</div></div></body></html>]]></content:encoded>
+</item>
 <item>
 <title>【日报】Ampixa Labs 开源 talkinghead：一张照片加一段语音，MacBook Pro 上实时生成对口型视频，模型只有 169 MB · XiaoHu.AI</title>
 <link>https://xiaohu.ai/article/ampixa-talkinghead/</link>
@@ -85246,224 +85983,6 @@ export default defineConfig(({ mode }) =&gt; ({
 <p>开发者可在 Claude Platform 使用模型 ID <code>claude-sonnet-5-5</code>，也可通过 AWS、Google Cloud 和 Microsoft Azure 使用；Anthropic 称它支持零数据保留。已经把 Sonnet 的 thinking 关闭的团队，迁移到 5.5 时还需按官方迁移指南改用 <code>between_tools</code> 设置。下一款面向高吞吐、成本敏感应用的 Haiku 5.5，发布页说将在随后加入家族；这里还没有可据以选型的实测数据。</p>
 <p>Sonnet 5.5 的价值不是每个榜单都赢，而是让更多日常编码和办公任务不必动用 Opus，也能较快做出可交付的结果。最值得验证的不是单个分数，而是你自己的工作究竟少等了多久、少返工了几轮、少花了多少钱。</p>
 </div><div><div><div>来源</div><div><span>Introducing Claude Sonnet 5.5</span><span>Anthropic<span>·</span><a href="https://www.anthropic.com/claude-sonnet-5-5">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://x.com/claudeai/status/2104633115620823187">Claude Sonnet 5.5 官方主题帖</a><span>·</span><a href="https://x.com/ClaudeDevs/status/2104641318555353400">Sonnet 5.5 开发者主题帖</a></div></div><div><div>本站说明</div><div>图像、视频与数据来自 Anthropic 发布页及其官方账号；客户测试按原出处标注。</div></div></div></div></div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】Manus 发布 Manus 2.0、视频编辑器Alchemy、Game Dev和个人Agent： Cue</title>
-<link>https://best.xiaohu.ai/article/manus-2-0-cascade-studio-cue/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:manus-2-0-cascade-studio-cue</guid>
-<pubDate>Tue, 29 Sep 2026 12:01:36 +0000</pubDate>
-<description>Manus 2.0 发布 Cascade、云电脑、事件自动化、Studio、视频编辑器、Game Dev、Computer Use 与 Cue，把一次性 Agent 任务变成能持续运行和继续修改的项目。</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 9 月 29 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Manus 发布 Manus 2.0、视频编辑器Alchemy、Game Dev和个人Agent： Cue</h1>
-<div style="margin-bottom:16px;"><a href="https://best.xiaohu.ai/article/manus-2-0-cascade-studio-cue/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><div><h1>Manus 发布 Manus 2.0、视频编辑器Alchemy、Game Dev和个人Agent： Cue</h1><p>Manus 2.0 发布 Cascade、云电脑、事件自动化、Studio、视频编辑器、Game Dev、Computer Use 与 Cue，把一次性 Agent 任务变成能持续运行和继续修改的项目。</p><strong>一分钟速览</strong><ul><li>Manus 2.0 的核心不是多了几个创作入口，而是把一次性 Agent 任务改造成能持续运行、被事件触发并由人接手修改的项目。</li><li>Cascade、自动化和云电脑分别解决工具负担、何时开工和在哪里长期运行，三者合在一起才构成全天候 Agent。</li><li>12 个 Alchemy 示例说明高质量成片靠的是搜索、代码、生成、配音、剪辑和导出的混合工具链，短提示词本身并不能保证复现展示片。</li><li>真正决定这套系统是否好用的，是长流程能否稳定运行、权限是否好控制、失败能否恢复，以及持续使用的成本是否可预期。</li></ul><div><p>Manus 发布了 Manus 2.0：它不只升级了负责调度 Agent 的底层框架，还同时推出云电脑、事件自动化、Manus Studio、视频编辑器、Alchemy、Game Dev、Computer Use，以及独立的个人 Agent 应用 Cue。</p>
-<p>这些功能共同解决一个很实际的问题：过去的 Agent 擅长“一次生成”，却不擅长把工作持续做下去。视频生成后很难只换一个片段，自动化会随着本机关闭而中断，任务也无法在邮件、日历或业务数据发生变化时自己开始。Manus 2.0 想把一次性任务变成一个<strong>能持续运行、可以继续编辑、也能随时由人接手的项目</strong>。</p>
-<figure>
-<img />
-<figcaption>Manus 2.0 同时更新了 Agent 底座、运行环境、创作工作台和个人 Agent 应用。</figcaption>
-</figure>
-<h2>Manus 2.0 发布了哪些主要功能</h2>
-<ul>
-<li><strong>Cascade</strong>：新版 Agent 框架，根据任务按需加载工具，并把互不依赖的步骤并行执行。</li>
-<li><strong>云电脑</strong>：为项目提供一台持续在线的计算机，可运行自动化、应用、游戏服务器和渲染任务。</li>
-<li><strong>事件自动化</strong>：除了定时执行，还能在收到邮件、出现弃购、竞品调价或日历事件发生时启动任务。</li>
-<li><strong>Manus Studio</strong>：把文档、表格、幻灯片、网站、代码、游戏和视频放进同一个项目空间。</li>
-<li><strong>视频编辑器与 Alchemy</strong>：先生成初剪，再直接修改时间线、素材、文字和音频；Alchemy 会组合视频生成与代码生成完成更复杂的作品。</li>
-<li><strong>Game Dev</strong>：从可玩模板开始制作游戏，管理素材和代码，随后发布成网页或连接云电脑运行多人服务器。</li>
-<li><strong>Computer Use</strong>：在授权范围内远程操作本地电脑中的文件、浏览器和应用。</li>
-<li><strong>Cue</strong>：让不同个人 Agent 拥有自己的邮箱、电话、电脑、支付额度、自动化和记忆。</li>
-</ul>
-<p>下面这段官方总览视频把这些能力串在了一起：从生成视频和多人游戏，到云电脑、事件自动化、远程控制，再到 Cue 的邮箱、电话和协作。</p>
-<p></p>
-<h2>Cascade：需要什么工具，再加载什么工具</h2>
-<p>Cascade 是 Manus 新版自研 Agent 框架。它不是一个新的大模型，而是负责给模型准备工具、保存项目上下文、安排执行步骤和处理结果的那一层。</p>
-<p>旧式 Agent 往往在任务开始前就把大量工具说明塞进上下文，无论这次任务是否用得上。Cascade 让项目先保持轻量：需要剪视频时才加载视频能力，需要写代码时才加载开发环境；搜索素材和生成配音如果互不依赖，也可以同时执行。</p>
-<figure>
-<img />
-<figcaption>在 Manus 展示的同一项内部测试配置中，Cascade 的 Token 消耗减少 23.2%，完成时间缩短 28.2%，系统成本降低 32%。</figcaption>
-</figure>
-<p>这三个数字指向同一件事：减少不必要的上下文和等待，让 Agent 用更少资源完成任务。它们来自 Manus 自己的一项测试配置，适合用来理解 Cascade 的优化方向，不等于每种任务都会固定提升三成。</p>
-<h2>云电脑与事件自动化：人下线了，项目还在运行</h2>
-<p>Agent 要持续工作，需要一台不会随着笔记本合盖而消失的机器。Manus 的云电脑给每个项目提供独立运行环境，可以长期保存文件、服务和进程。</p>
-<figure>
-<img />
-<figcaption>云电脑可用于运行自动化、构建 Mac 与 iOS 应用、托管游戏服务器、3D 渲染、Windows 软件，以及网站或应用托管。</figcaption>
-</figure>
-<p>事件自动化负责决定任务何时开始。它不再局限于“每天九点运行”，还可以监听已经连接的服务：收到新邮件、Shopify 出现弃购、广告数据变化、日历事件开始或竞品价格发生变化，都能触发后续任务。</p>
-<figure>
-<img />
-<figcaption>事件发生后，Manus 可以继续完成生成周报、起草挽回邮件或更新销售资料等后续步骤。</figcaption>
-</figure>
-<p>把两者放在一起就容易理解：事件自动化负责叫醒任务，云电脑负责让任务有地方持续运行，Cascade 再为它调来所需工具。</p>
-<h2>Manus Studio：AI 交付的不只是文件，而是可继续修改的项目</h2>
-<p>Manus Studio 是新版的统一创作空间。网站、应用、自动化归入 Build，文档、幻灯片和媒体归入 Create，也可以直接从本地文件开始。</p>
-<figure>
-<img />
-<figcaption>不同类型的产物被放进同一个 Studio，而不是散落在彼此独立的聊天任务里。</figcaption>
-</figure>
-<p>它最重要的变化不是工具数量，而是交付形式。AI 做完第一轮后，项目仍保留素材、代码、时间线和上下文。人可以进入项目修改细节，再让 Manus 接着处理修改后的版本。</p>
-<h2>视频编辑器：初剪交给 AI，细节留在时间线上改</h2>
-<p>过去的一键视频生成很像自动售货机：提示词进去，成片出来。只想替换一张产品图、换一首音乐或缩短一个镜头，也可能要整条重做。</p>
-<p>Manus 视频编辑器把片段、图片、文字、贴纸、动态图形和音频拆成独立素材，再放进时间线。这样既可以让 Agent 修改，也可以由人直接拖动和替换。</p>
-<figure>
-<img />
-<figcaption>生成的成片会回到可编辑时间线，素材、文字与音频不再被锁死在一个最终文件里。</figcaption>
-</figure>
-<p></p>
-<p>官方演示中，用户先用三个海岸片段生成 15 秒视频，随后直接拖动结尾片段，把总时长缩短为 13 秒。整个过程不需要重新描述或重新生成前面的内容。</p>
-<h2>Alchemy：根据目标组合代码、素材、生成模型和剪辑</h2>
-<p>Alchemy 是视频编辑器里的高质量创作模式。用户先提出作品目标，系统再选择视频生成、代码渲染、素材搜索、配音和剪辑等能力，最后把结果放回时间线。</p>
-<figure>
-<img />
-<figcaption>官方界面中的“Made with Alchemy”区域展示了产品广告、故事片、知识解读、软件演示和教程等多种作品。</figcaption>
-</figure>
-<p>Manus Alchemy 展示了 12 个创建视频的示例：每条一个视频，附完整 Prompt。这些 Prompt 也可以交给 Opus 5.5 或 Sonnet 5.5，放在能执行代码、渲染导出、调用工具的 Agent 环境里使用。</p>
-<div><table>
-<thead>
-<tr>
-<th>制作方式</th>
-<th>代表案例</th>
-<th>需要组合的能力</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>代码直接渲染</td>
-<td>Ball Escape、Equilibrium、Less, but Better</td>
-<td>代码执行、逐帧渲染、字体、音频和 MP4 导出</td>
-</tr>
-<tr>
-<td>搜索素材再剪辑</td>
-<td>AI 新闻、Fat Bear Week、Creative Montage</td>
-<td>联网检索、脚本、素材、TTS 和剪辑</td>
-</tr>
-<tr>
-<td>生成模型与代码合成</td>
-<td>Emberkeep、BEAT RUSH</td>
-<td>视频生成、角色或镜头一致性、代码特效和节拍同步</td>
-</tr>
-<tr>
-<td>交付可继续编辑的项目</td>
-<td>Equilibrium、视频编辑器示例</td>
-<td>成片、源代码、时间线、字幕和压缩版本</td>
-</tr>
-</tbody>
-</table></div>
-<p>下面的案例库保留了 12 段展示视频，并为每条提示词提供中文翻译和英文原文。选择案例后可以查看对应作品并复制提示词。</p>
-<div>
-<div>
-<p>ALCHEMY PROMPT LIBRARY</p>
-<h3>12 条提示词，12 种制作路径</h3>
-<p>选择案例查看原始提示词与展示视频。提示词可复制，但成片还依赖代码、素材、模型、音频与渲染环境。</p>
-</div>
-<div>
-<div></div>
-<div></div>
-<div>
-<div>01 / 12 · 代码动效</div>
-<h4>Motion Design Showreel</h4>
-<p>文字、图形、转场与音效的 15 秒作品集。</p>
-<div>
-<p>中文翻译</p>
-<blockquote>制作一段充满动感的 15 秒动态图形视频，展现你作为动效设计师有多出色。</blockquote>
-<p>English prompt</p>
-<blockquote>Make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are.</blockquote>
-复制中英提示词
-</div>
-</div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】Google 推出一个类似个人 Agent 的实验性产品：CC，一个专门服务于家庭场景的“群组级 AI 助理”</title>
-<link>https://best.xiaohu.ai/article/google-cc-family-agent/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:google-cc-family-agent</guid>
-<pubDate>Tue, 29 Sep 2026 12:01:36 +0000</pubDate>
-<description>它更像一个数字家庭管家：拥有独立 Google 身份，由最多六名成员分别授权，再把分散的通知、日程和表格转成全家可见的安排与待办。</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 9 月 29 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Google 推出一个类似个人 Agent 的实验性产品：CC，一个专门服务于家庭场景的“群组级 AI 助理”</h1>
-<div style="margin-bottom:16px;"><a href="https://best.xiaohu.ai/article/google-cc-family-agent/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><div><h1>Google 推出一个类似个人 Agent 的实验性产品：CC，一个专门服务于家庭场景的“群组级 AI 助理”</h1><p>它更像一个数字家庭管家：拥有独立 Google 身份，由最多六名成员分别授权，再把分散的通知、日程和表格转成全家可见的安排与待办。</p><strong>一分钟速览</strong><ul><li>Google Labs 把 CC 扩展为家庭群组代理，最多六名成员可共同使用一个拥有独立 Google 身份的 CC。</li><li>每位成员决定分享哪些发送者、邮件、图片、文件和日历；Google 表示，CC 的群组记忆会区分家庭信息与个人偏好。</li><li>官方展示了共享晨报、日历创建和报名表预填；缺少信息或需要对外行动时，CC 会询问成员或请求许可。</li><li>CC 仍是面向美国成年个人账号用户的候补实验，现有演示没有给出错误率、稳定性或外部安全验证。</li></ul><div><p>Google Labs 推出了一款类似个人 Agent 的实验性产品：<strong>CC，一个专门服务于家庭场景的“群组级 AI 助理”</strong>。它由最多六名家庭成员共同使用，帮助处理原本分散在不同邮箱、日历、图片和文件里的家庭事务。</p>
-<p>它要解决的痛点很具体：学校通知可能在一位家长的 Gmail 里，训练安排是一张图片，报名信息藏在 PDF 中，接送和聚餐又需要几个人共同决定。真正耗时的不是看懂某条信息，而是不断转发、补充、确认和执行。</p>
-<h2>这款 AI 究竟是什么？</h2>
-<p>以往的 AI 助手大多是一对一的个人工具，而 <strong>CC 更像一个数字家庭管家，或者被拉进家庭协作中的“新成员”</strong>：</p>
-<ul>
-<li><strong>拥有独立身份：</strong> CC 有自己的、经过验证的 Google 账号和专属邮箱，不需要全家人共享同一个账号密码。</li>
-<li><strong>像协作者一样加入现有工具：</strong> 家庭成员可以直接在 Gmail、Google Chat、Calendar 和 Drive 等日常工具中与它互动，就像把一名助理加入家庭邮件和协作群组。</li>
-<li><strong>由每个人分别授权：</strong> 每名成员自行选择要分享的邮件、发送者、图片、文件夹或日历，其余内容不会自动进入 CC 的共享上下文。</li>
-</ul>
-<h2>它能帮家庭做些什么？</h2>
-<ol>
-<li><strong>自动打理琐碎日程：</strong> 把学校邮件、课程变动或训练时间表发给 CC，它可以识别时间、地点和准备事项，再写入家庭共享日历。</li>
-<li><strong>帮全家做选择与规划：</strong> 例如家庭聚餐时，CC 可以在对话中推荐餐厅、缩小范围；选定后，它会在需要许可时先询问成员，再安排日程。</li>
-<li><strong>协助处理繁琐事务：</strong> 官方展示了预填活动报名 PDF、制作学校用品清单和每周餐食计划，以及通过 Google Maps API 查询连续活动之间的实时车程。</li>
-<li><strong>兼顾全家信息与个人偏好：</strong> 整理购物或餐食计划时，CC 的群组记忆会区分家庭常用信息与某位成员的饮食需求、时区等个人偏好。</li>
-<li><strong>每天汇总全家安排：</strong> 家庭版 “Your Day Ahead” 会集中显示当天日程、截止事项、待办，以及 CC 前一天完成的工作。</li>
-</ol>
-<figure><img /><figcaption>Google 将 CC 标注为“实验”。官方主视觉展示了家庭晨报和孩子的课程安排。</figcaption></figure>
-<p>下面再逐项展开这些功能是怎样实现的，以及官方材料尚未证明什么。</p>
-<h2>1. CC 用独立账号加入家庭群组</h2>
-<p>CC 最初是一项个人效率实验：连接 Gmail、Calendar、Drive 和网页信息，每天发送一封 “Your Day Ahead”，汇总个人日程、待办和需要跟进的邮件。Google 这次把它扩展为最多六人使用的群组代理，重点场景是家庭和住户。</p>
-<p>CC 有自己的、经过验证的 Google 账号和邮箱。家庭成员可以像与其他协作者一样，通过现有的 Google 工具与它互动，而不必彼此共享邮箱或其他平台的密码。</p>
-<p>需要注意的是，“独立账号”是 Google 公布的产品设计，并不意味着 CC 已经成为一个法律意义上的独立主体，也不自动证明所有隐私和安全问题都已解决。</p>
-<h2>2. 每位成员选择 CC 可以看到什么</h2>
-<p>Google 展示了两类分享方式。</p>
-<p>一种是单次分享：把某封邮件转给 CC，在 Google Chat 中发送一张邀请函或训练安排图片，分享一个 Drive 文件夹，或者把 CC 加入一个日历。</p>
-<p>另一种是持续分享：成员可以选择特定发送者，让这些来源的新邮件自动转给 CC，例如学校、航空公司、游泳馆或宠物医院。演示中的设置页还能按类别和具体发送者细分；未选择的来源保持关闭。</p>
-<figure><figcaption>官方权限演示：成员可以按类别和具体发送者选择要分享的来源。</figcaption></figure>
-<p>Google 表示，CC 只响应群组成员，未经许可不会向群组外分享信息或执行动作。这是 Google 对当前产品规则的说明。公开材料没有给出数据保留时间、错误分享率、记忆删除流程或外部安全审计结果，因此不能据此认定相关风险已经消失。</p>
-<h2>3. 用共享晨报同步日程和待办</h2>
-<p>CC 每天会向家庭成员发送共享的 “Your Day Ahead”。官方演示中的晨报汇总了接送、牙医、晚餐、停车许可续期、报名费和学校用品等事项，并用成员标记说明不同事项与谁有关。</p>
-<p>它还会列出 CC 前一天完成的工作。这样，原本只在某位成员邮箱或个人清单里的信息，可以在成员选择分享后，进入全家可见的日程和待办视图。</p>
-<figure><figcaption>官方晨报演示：多名家庭成员的日程、截止事项和任务被集中展示。</figcaption></figure>
-<h2>4. 把邮件和图片转成日历事项</h2>
-<p>官方演示中，CC 收到一封游泳课通知后，识别出孩子姓名、上课时间、地点、需要携带的泳具，以及第一天要提交的免责表，并创建一条家庭日历事项。</p>
-<p>这段演示说明，CC 不只是生成一段邮件摘要，还会把来源中的结构化信息写入日历，并保留与执行有关的细节。</p>
-<figure><figcaption>官方日历演示：课程时间、地点、装备和表格要求一起进入日历事项。</figcaption></figure>
-<h2>5. 预填表格，缺少信息时再询问成员</h2>
-<p>另一段演示中，CC 收到一份夏令营报名 PDF，根据已有信息预填孩子姓名、场次和主要联系人。发现缺少“第二紧急联系人”后，它在家庭对话中询问成员；拿到回答后更新文件，并请成员检查是否可以发送。</p>
-<p>这段演示呈现的是“先准备、再确认”的流程，而不是无人复核的完全自动提交。Google 还列举了制作学校用品购物清单、安排每周餐食、通过 Google Maps API 查询连续活动之间实时车程，以及创建共享 Docs 和 Sheets 等能力。</p>
-<figure><figcaption>官方填表演示：CC 发现缺少第二联系人后提问，补全 PDF 后请成员检查。</figcaption></figure>
-<p>从官方展示的几个场景看，CC 的处理流程可以概括为：接收成员主动分享的信息，整理日程或任务，调用相应工具，遇到缺项或需要许可的动作时向成员询问，再把结果放回家庭使用的 Google 工具中。</p>
-<div>
-<p>从演示可见的使用路径</p>
-<h3>CC 怎样把家庭信息变成下一步动作</h3>
-<ol>
-<li><strong>选择性分享</strong><span>成员转发邮件、图片或文件，或只开放特定发送者。</span></li>
-<li><strong>区分上下文</strong><span>把全家共用的信息与个人偏好分别记住。</span></li>
-<li><strong>整理与执行</strong><span>Gemini 理解内容，CC 在 Calendar、Docs、Sheets 等工具中准备动作。</span></li>
-<li><strong>遇到缺口就询问</strong><span>缺少联系人或需要外部行动时，把问题交还给有权决定的人。</span></li>
-<li><strong>结果回到共享工具</strong><span>形成晨报、日历事项、任务或待复核文件，让群组继续协作。</span></li>
-</ol>
-<p>这是根据 Google 官方文字与演示整理的使用路径，不代表所有内部处理步骤。</p>
-</div>
-<h2>6. 群组记忆区分家庭信息与个人偏好</h2>
-<p>Google 表示，CC 的共享记忆会区分两类信息：一类适用于整个家庭，例如常用购物清单和全家喜欢的餐厅；另一类属于具体成员，例如饮食偏好和所在时区。</p>
-<p>公开材料说明了这种记忆分类的产品目标，但没有解释冲突信息如何处理、成员退出后相关记忆如何删除，也没有给出长期记忆的准确率。因此，目前能确认的是 Google 设计了这套区分机制，不能进一步认定它已经能稳定处理所有家庭权限冲突。</p>
-<h2>CC 背后的技术</h2>
-<p>Google 表示，每个 CC 都运行在独立的<a>隔离云电脑</a>上，由智能体执行框架 Antigravity 和最新 Gemini 模型驱动，并连接 Gmail、Chat、Docs、Calendar、Sheets 和 Maps API 等服务。</p>
-<p>这里的“隔离云电脑”指 Google 为每个 CC 提供独立的执行环境。它是官方描述的架构措施，不等同于外部安全认证，也不能单独证明误操作、错误分享或记忆污染不会发生。</p>
-<h2>目前的使用范围和事实边界</h2>
-<p>CC 仍是 Google Labs 的早期实验，目前面向美国、年满 18 岁、使用个人 Google 账号的用户，支持网页端和移动端；现有用户将收到升级通知，新用户需要加入候补名单。</p>
-<p>官方材料展示了共享晨报、权限设置、日历创建和 PDF 预填等具体流程，但没有公布任务成功率、错误率、响应速度、长期记忆保留规则或外部安全测试。四段视频属于官方选择的产品演示，不能视为复杂家庭环境中的稳定性测试。</p>
-<p>基于目前资料，可以把 CC 理解为 Google 对“多人共同使用一个 AI 代理”的一次具体产品实验：它尝试用独立身份、成员分别授权、共享晨报、任务执行和人工确认来处理家庭协作。至于这些机制在真实家庭中是否足够可靠，还需要后续开放测试和实际数据证明。</p>
-</div><div><div><div>来源</div><div><span>CC, our experimental AI agent built for families</span><span>Google AI<span>·</span><a href="https://x.com/GoogleAI/status/2104645904682946908">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/cc-expanding-to-groups/">The new CC, an AI agent built for families</a><span>·</span><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/cc-ai-agent/">Help boost your daily productivity with CC</a></div></div><div><div>本站说明</div><div>能力、权限和可用范围均按 Google 官方说明；产品演示不等于独立实测。</div></div></div></div></div></div>
 </div></div></body></html>]]></content:encoded>
 </item>
 </channel>
