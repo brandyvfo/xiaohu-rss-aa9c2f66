@@ -6,7 +6,1388 @@
 <description>小互解读站（best.xiaohu.ai）文章全文</description>
 <language>zh-cn</language>
 <atom:link href="https://brandyvfo.github.io/xiaohu-rss-aa9c2f66/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 12:00:12 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:14 +0000</lastBuildDate>
+<item>
+<title>【日报】8 组超写实提示词：去掉 AI 塑料感，生成超级真实的照片效果 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/elevencreative-ai-realism-prompts/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:elevencreative-ai-realism-prompts</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:14 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 为什么越写「超写实、8K」，画面反而越像 AI 02 真照片靠这三层「不完美」撑起来 03 对图像模型有要求吗？三档模型同题实测对比 04 抽成自己的万能写法：四槽位公式与变量拼装机 05 以人物为主的 5 组超写实特写 + 4 组跨场景延伸 06 生成前 10 秒自查：四步清掉 AI 味 AI 解读 / AI 实操 · 12-03 · 约 8 分钟 · 作者 ElevenCr</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 3 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">8 组超写实提示词：去掉 AI 塑料感，生成超级真实的照片效果 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/elevencreative-ai-realism-prompts/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>为什么越写「超写实、8K」，画面反而越像 AI</span></a><a><span>02</span><span>真照片靠这三层「不完美」撑起来</span></a><a><span>03</span><span>对图像模型有要求吗？三档模型同题实测对比</span></a><a><span>04</span><span>抽成自己的万能写法：四槽位公式与变量拼装机</span></a><a><span>05</span><span>以人物为主的 5 组超写实特写 + 4 组跨场景延伸</span></a><a><span>06</span><span>生成前 10 秒自查：四步清掉 AI 味</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>AI 实操</a><i>·</i>12-03<i>·</i>约 8 分钟<i>·</i>作者 ElevenCreative</div><h1>8 组超写实提示词：去掉 AI 塑料感，生成超级真实的照片效果</h1><p>把提示词里的「超高清」「真实皮肤」全删光，换成机顶直闪硬影、睫毛膏晕染和玻璃指纹，再选对原生 2K 模型，AI 就不会再把照片画成磨皮精修广告。</p><div><div>正文原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>ElevenCreative</span><span>12-03 · 约 8 分钟</span><span>⚑ 方法教程</span></div></div></div>
+<div><div><div><figure>
+<div>
+<span>FRAME 00 · HERO</span>
+<span>4:5 PORTRAIT</span>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYev978bYAAgX7W.jpg" alt="女生将褪色紫色连帽卫衣拉链拉到嘴边，脸上保留鼻尖毛孔、细微雀斑与耳旁散乱碎发" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<figcaption>把褪色紫卫衣拉链拉到嘴边，鼻尖毛孔、脸颊细斑与耳旁散落的碎发全数留着——下面拆解的 8 组超写实提示词，全部围绕同一个人物展开，专门用来撕掉 AI 出图那层「精修假光滑」。</figcaption>
+</figure></div><strong>一分钟速览</strong><ul><li><b>为什么越写 8K 越假：</b>「photorealistic」「masterpiece」会把模型拉向商业图库模板，自动磨平毛孔；删掉评价词、点名三层物理痕迹才会出抓拍感。</li><li><b>对图像模型有 4 个硬要求：</b>同题实测三档模型，1K 轻量模型会糊成红鼻头加假水印，中档模型容易把绒毛画成胡子，原生 2K 旗舰才能把微红与绒毛控制在真实生理尺度。</li><li><b>9 组新实测拓展案例：</b>重点补充 5 组人物特写（夜跑微汗、雨夜车窗、晨光枕痕、逆光耳廓透红、深夜地铁冷光），再加手部、眼镜、熟龄街拍与静物 4 组延伸，全部附可复制英文提示词。</li></ul><div><p>学完这套写法，你能让 AI 画出的照片彻底甩掉「硅胶磨皮感」和「商业棚拍味」——从凑近看清鼻尖绒毛和油光，到夜跑湿发贴脸、雨夜车窗倒影、清晨枕头压痕、逆光透红耳廓与深夜地铁冷光，再到手捧热咖啡、戴眼镜、街头大叔与桌面残杯，都能做出普通相机随手拍出来的真实质地。</p><p>这套方法来自 ElevenLabs 旗下的创作平台 ElevenCreative；ElevenLabs 以全球领先的 AI 语音合成技术出圈，如今将语音、音效、音乐、生图和视频整合进同一创作工作台，并经常公开一线创作者的提示词拆解。这次他们用同一位穿紫色拉链卫衣的女孩，整理了 8 组可以直接复制的超写实摄影提示词。</p><p>如果你平时用 AI 生图，写了满屏 <code>ultra-realistic</code>、<code>8k</code>、<code>masterpiece</code>，结果人物皮肤依然像打了蜡，甚至照着写实提示词生出来还是粗糙发假，这篇正适合你。不需要写代码，也不用背一串机身焦段参数；只需要备好一个支持自然语言、<strong>最好原生支持 2K 分辨率且不乱磨皮的生图模型</strong>（后面会直接拿三档模型同题实测，讲清为什么选错模型会直接翻车），照着下面的结构改词就能出图。</p><h2>为什么越写「超写实、8K」，画面反而越像 AI</h2><p>大多数人写提示词爱堆质量形容词：<code>ultra-realistic</code>、<code>photorealistic skin</code>、<code>cinematic lighting</code>、<code>8k resolution</code>、<code>masterpiece</code>。问题在于，生图模型并不是物理引擎，它收到这些词时，只会去对齐互联网上最常见、最讨好人的「商业精修图库」分布。</p><p>商业图库长什么样？三点式柔和布光、皮肤零瑕疵磨皮、左右脸高度对称、房间收拾得一尘不染。你越强调「高清完美」，模型越不敢在画面里留任何脏东西或硬影子——结果恰恰暴露了 AI 味。</p><p>把同一间夜间卧室、同一位穿深色连帽卫衣的女生做成两组实测对照：左边沿用传统的「8K 写实大片」写法，右边把评价词删得一干二净，只留下<strong>机顶直闪、墙面硬影、偏冷白平衡、鼻尖毛孔、鼻翼泛红、鼻梁油光、发际线碎发和轻微黑眼圈</strong>。拖动下面的滑块，看清每一组词到底改了画面哪一块。</p><div><figure>
+<div>
+<h3>实测对照：堆质量词 vs 写物理微细节</h3>
+<div>
+拖动滑块
+双图并排
+</div>
+</div>
+<div>
+<div>左：堆 8K / 写实虚词</div>
+<div>右：写直闪 / 物理微细节</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-00-after.jpg" alt="删掉质量词、只写机顶直闪与毛孔油光碎发后生成的抓拍感照片" style="max-width:100%;height:auto;border-radius:8px;" />
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-00-before.jpg" alt="堆砌 ultra-realistic 与 8k 等形容词后生成的磨皮精修风照片" style="max-width:100%;height:auto;border-radius:8px;" />
+<div><div>↔</div></div>
+</div>
+<div>
+<span>精修假面</span>
+<span>直闪抓拍</span>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-00-before.jpg" alt="堆砌质量形容词生成的对照原图" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>堆写实虚词：台灯暖光四平八稳，皮肤平滑对称，自带图库修图感。</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-00-after.jpg" alt="使用物理微细节生成的对照新图" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>写物理细节：冷调直闪在墙上砸出硬影，鼻尖毛孔、油光与碎发自然出现。</div>
+</div>
+</div>
+<div>
+<p>点选词条，自动切出对应一侧画面看效果：</p>
+<div>
+photorealistic skin / 8k / masterpiece
+机顶直闪 + 墙面硬影
+偏冷白平衡
+鼻尖毛孔 + 鼻翼泛红
+鼻梁额头油光
+发际线碎发 + 黑眼圈
+</div>
+<div>
+<strong>物理细节：机顶直闪 + 墙面硬影</strong>
+<span>direct on-camera flash ... crisp shadow on the plain wall：用粗暴直闪打平背景层次，在白墙贴身砸出硬黑影，瞬间破除影棚感。</span>
+</div>
+<div>
+<div>
+<span>正面教材英文提示词</span>
+复制提示词
+</div>
+<pre>Candid point-and-shoot flash photo of a young East Asian woman in her early 20s in a dim bedroom at night, wearing a faded dark hoodie, direct on-camera flash creating hard frontal light and a crisp shadow on the plain wall behind her, slightly cool white balance. Close natural detail: visible open pores on the nose tip and cheeks, faint natural redness around the wing of the nose, oily sheen on the nose bridge and forehead, individual flyaway baby hairs along the hairline, slight dark circles under the eyes, unretouched everyday snapshot feel.</pre>
+</div>
+</div>
+<figcaption>两组图均使用 Gemini 3.1 Flash Image（2K）生成、只改提示词未做后期。把质量形容词换成具体光照缺陷和皮肤局部状态后，卧室抓拍的真实度立刻拉开。</figcaption>
+</figure></div><p>看懂了这组对比，其实就摸到了核心开关：<strong>写实不是向模型下命令，而是点名物理现场本来就有、但商业修图一定会 P 掉的痕迹</strong>。</p><h2>真照片靠这三层「不完美」撑起来</h2><p>如果只把这 8 组提示词当成孤立模板一条条死记，换个拍摄场景还是写不出来。按人眼扫过一张真实生活照的顺序，这 8 组词其实分别压住了 AI 最爱偷懒的三个层面：<strong>表皮与毛发微痕</strong>（专治硅胶磨皮脸）、<strong>粗糙光线与介质阻挡</strong>（专治影棚假光）、以及<strong>正在发生的生活小动作</strong>（专治木偶摆拍）。</p><div><figure>
+<div>
+<h3>三层物理锚点机制：为什么这些词能让 AI 停止磨皮</h3>
+<span>点击任一层查看诊断</span>
+</div>
+<div>
+第 1 层：表皮与毛发
+第 2 层：光线与介质
+第 3 层：非摆拍动作
+</div>
+<div>
+直闪相机 / 现场自然光
+第 2 层 · 光线与介质（卡片 03·04·05）
+硬影 · 冷色温 · 镜面指纹 · 冰杯水珠
+第 1 层 · 表皮与毛发（卡片 01·02·06·07）
+鼻梁绒毛 · 毛孔油光 · 齿缘 · 晕妆碎屑
+第 3 层 · 正在发生的小动作（封面·08·尾页）
+补丝袜 · 戴发卷亲猫 · 端碗吃面
+</div>
+<div>
+<div>
+<strong>AI 默认偷懒会画成啥</strong>
+<span>皮肤自动匀色磨皮、整张脸柔光哑光，牙齿白成一整排烤瓷贴面，睫毛根根干净像刚刷完。</span>
+</div>
+<div>
+<strong>这一层怎么命名物理痕迹</strong>
+<span>指明光线刮过表面的方式与时间残留：逆光鼻梁绒毛、毛孔与局部泛红油光、边缘半透明牙齿、带妆数小时结块掉屑的睫毛膏、发际线碎发与头皮分缝。</span>
+</div>
+</div>
+<figcaption>三层叠加后，模型在打光、表面材质和人物意图上都没法套用现成的「棚拍精修模板」。</figcaption>
+</figure></div><h3>第一层：把精修师必 P 掉的皮肤与毛发写进光线里</h3><p>只写「有皮肤纹理」往往没用，模型会给你铺一层均匀的橘皮噪点。真正管用的做法，是<strong>指明微观毛发和油脂怎么跟光线互动</strong>。</p><ul>
+<li><strong>逆光绒毛与 T 区出油（01 鼻尖绒毛）：</strong>写明「被闪光灯逆光打亮的鼻梁轮廓细密绒毛（peach fuzz）」「鼻尖张开的毛孔」「鼻翼自然微红」与「鼻梁油光」。这四个词逼着模型去算边缘微光和局部高光，皮肤一下就活了。</li>
+<li><strong>釉质透光与上唇细毛（02 半透明齿缘）：</strong>AI 画微笑最容易变成全白塑料牙。换成「边缘略微半透明的天然牙齿」「嘴角笑纹」「上唇绒毛」和「涂在有唇纹嘴唇上的透明唇蜜」，口腔和嘴唇立刻有了真实厚度。</li>
+<li><strong>带妆几小时后的时间留痕（06 晕染睫毛膏）：</strong>不要写「精致眼妆」，直接写「带妆几小时的睫毛膏：结块睫毛、眼皮和眼下的黑色碎屑、下眼睑柔和灰晕」，顺手补一句「湿润眼神光与可见虹膜纤维」，眼神光才不空洞。</li>
+<li><strong>发际线乱发与头皮分缝（07 胎毛与头皮）：</strong>AI 人物头发常像戴了假发套。写进「发际线一根根杂乱的胎毛和碎发」「分缝处隐约可见的头皮」「额头细绒毛」，再让硬闪光灯在油性额头上拉出一道反光条，接缝处也经得起放大。</li>
+</ul><h3>第二层：放弃「电影柔光」，改用粗糙直闪与前景脏污</h3><p>商业片靠柔光箱把影子化开，日常手机和老卡片机恰恰相反——光线直接砸在脸上，甚至镜头和主体之间隔着带灰尘的玻璃或水汽。</p><ul>
+<li><strong>卧室冷直闪砸墙（03 墙面硬影）：</strong>在昏暗卧室里使用「机顶直接闪光灯」「硬正面光」「背后墙面上清晰的轮廓硬影」「略偏冷白平衡」，再在前景挡一点「虚化的仿皮草」，硬闪把空间压扁的年代抓拍感立刻出来。</li>
+<li><strong>被星芒照亮的脏镜子（04 镜面指纹）：</strong>对镜自拍最假的地方，往往是镜面干净得像空气。写进「闪光灯直接打进镜面，炸出亮星芒眩光，脸旁飘着一层柔雾，玻璃上的擦痕、指纹和灰尘颗粒全被照亮」，连同背后温暖昏暗的乱房间，一眼就像真手机拍的对镜照。</li>
+<li><strong>挂水珠的前景遮挡（05 出汗冷饮杯）：</strong>让嘴唇抿着吸管，把「前景虚化中挂满冷凝水珠、接住闪光灯反光的出汗冷饮杯」放在镜头最前面，焦点留给鼻头和额头的一层湿润油光，偷拍感比直接拍全脸强得多。</li>
+</ul><h3>第三层：安排一件「没摆好姿势」的生活小狼狈</h3><p>人物一端正看镜头，模型就会自动滑回证件照或影棚写真模式。给手头安排一件日常琐事——而且最好带点微小的尴尬——能立刻把整张图拉回生活现场。</p><p>在 <strong>08 丝袜抽丝点指甲油</strong>里，画面紧切在蹲坐路边的膝盖和指甲油小刷头上，正在往紫色蕾丝丝袜的小破洞上点涂透明甲油防脱丝，头顶是阴天漫射柔光、阴影落在蕾丝网格里。手指、塑料刷毛和破损织物贴在一起，既破除了摆拍感，又强迫模型把细节精度全花在触碰边界上；同样道理，封面把褪色卫衣拉链拉到唇边半遮脸、尾页在小面馆夹起面条低头嗦面，都是这种「快门按在动作中间」的写法。</p><div><figure>
+<div>
+<h3>原帖全套 10 张图卡细节浏览器</h3>
+<div>
+全部 10 张
+表皮毛发
+光线介质
+生活瞬间
+</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYev978bYAAgX7W.jpg" alt="00 封面演示：紫色卫衣拉链拉到嘴边" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>00 封面</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYev-bEaYAA_ncM.jpg" alt="01 鼻尖绒毛与油光特写" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>01 绒毛</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYev-35bUAASNy1.jpg" alt="02 半透明齿缘与上唇绒毛" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>02 齿缘</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYev_Y1akAA38IY.jpg" alt="03 机顶直闪墙面硬影与亲灰猫" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>03 硬影</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYev_0lbQAAjmuc.jpg" alt="04 对镜闪光灯星芒与玻璃指纹灰尘" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>04 镜面</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYewAkOaAAAY4Ke.jpg" alt="05 前景虚化出汗冷饮杯与吸管" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>05 冰杯</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYewBGka4AEafOE.jpg" alt="06 晕染睫毛膏与眼周黑色碎屑" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>06 睫毛</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYewBmobwAAL9xK.jpg" alt="07 发际线碎发、头皮分缝与额头油光" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>07 胎毛</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYewCCPbsAAbUej.jpg" alt="08 路边用透明指甲油点涂紫色蕾丝丝袜抽丝" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>08 丝袜</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYewCtCa4AAGWLK.jpg" alt="09 尾页抓拍：小面馆夹起面条" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>09 嗦面</span>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/HYev978bYAAgX7W.jpg" alt="当前选中的示范图卡" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>
+上一张
+<span>1 / 10</span>
+下一张
+</div>
+</div>
+<div>
+<span>生活瞬间 · 封面主图</span>
+<h4>00 紫卫衣拉链半遮脸（人物基准态）</h4>
+<div>
+<span>鼻尖张开毛孔</span>
+<span>两颊零星细斑与痘点</span>
+<span>耳旁散落碎发</span>
+<span>褪色卫衣斜纹布毛感</span>
+</div>
+<p>没有打柔光也没有美颜磨皮，把卫衣拉链拽到嘴角遮住下半张脸，笑纹挤在眼角，最自然地定住全套组图的人物长相与皮肤底噪。</p>
+<div>
+<div>
+<span>对应场景英文提示词</span>
+复制英文
+</div>
+<pre>Close-up candid portrait pulling a faded purple zip-up hoodie collar over the mouth, visible pores on the nose tip, subtle scattered cheek freckles and a tiny blemish, fine flyaway hairs around the ears, natural indoor daylight.</pre>
+</div>
+</div>
+</div>
+<figcaption>10 张原帖图卡已全部收录在上方缩略条里：点击任一帧或使用上/下一张，就能对照查看原帖英文提示词、中文拆解与画面对应的细节锚点。</figcaption>
+</figure></div><h2>对图像模型有要求吗？三档模型同题实测对比</h2><p>看到这里，很多人照着写完去生图，会突然冒出一个疑问：<strong>为什么同样写了一堆微细节，自己跑出来的图总觉得不如原帖精致，甚至要么模糊磨皮、要么发红发脏？这套写法到底用的是什么模型，对图像模型有要求吗？</strong></p><p>为了把这件事讲透，我们直接拿同一类深夜卧室直闪微细节提示词（同时考验直闪硬影、鼻尖毛孔、鼻翼轻微泛红、油光和发际线碎发），横评了从 1K 轻量到 2K 旗舰以及 <code>GPT Image 2.5</code> 四档生图模型：</p><div><figure>
+<div>
+<h3>四档生图模型实测横评：1K 轻量 vs 2K 中档 vs 旗舰微距 vs GPT Image 2.5</h3>
+<span>点击任一模型看放大与诊断</span>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/cmp-gemini-lite.jpg" alt="Gemini 3.1 Flash Lite Image 1K 实测：鼻头过度通红、绒毛生硬、擅自加假水印" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>轻量 · 翻车</span>
+<span>Flash Lite</span>
+<span>1K · 约 6 秒</span>
+<span>糊成红鼻头 + 偷加假日期水印</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/cmp-gemini-flash.jpg" alt="Gemini 3.1 Flash Image 2K 实测：2K毛孔清楚但唇周绒毛偏黑像胡子" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>中档 · 过猛</span>
+<span>Flash Image</span>
+<span>2K · 约 22 秒</span>
+<span>2K 清楚但唇周绒毛画黑像胡子</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/cmp-nano-banana-21.jpg" alt="Nano Banana 2.1 2K 实测：极近距鼻梁绒毛细密轻盈、微红自然、眼白带血丝" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>微距 · 纪实</span>
+<span>Nano Banana 2.1</span>
+<span>2K · 约 27 秒</span>
+<span>微距颗粒极硬，五官偏纪实素颜</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-00-after.jpg" alt="GPT Image 2.5 实测：日韩系自然高颜值兼顾直闪硬影、毛孔油光与碎发" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>综合 · 推荐</span>
+<span>GPT Image 2.5</span>
+<span>高审美观感</span>
+<span>日韩颜值 + 真实微细节兼得</span>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-00-after.jpg" alt="当前选中的模型横评大图" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>
+<span>综合推荐 · GPT Image 2.5（日韩人像与微细节兼得）</span>
+<h4>颜值与真实感平衡最好：清透日韩五官 + 卡片机直闪</h4>
+<div>
+<span>日韩系五官自然耐看</span>
+<span>直闪硬影与冷白平衡到位</span>
+<span>鼻尖毛孔油光与微红克制</span>
+<span>零塑料磨皮且不显脏</span>
+</div>
+<p>Gemini 旗舰的微距皮肤纹理极硬，但人物默认偏向欧美纪实长相；换用 GPT Image 2.5 后，既保留了直闪硬影、毛孔油光和发际线碎发，又能把人物审美稳稳拉回自然清透的日韩杂志感，因此下文 5 组人物特写全部采用 GPT Image 2.5 直出。</p>
+<div>
+<div>
+<span>实测直闪微细节提示词</span>
+复制测试词
+</div>
+<pre>Candid point-and-shoot flash photo of a stunning 21-year-old Japanese/Korean woman (delicate oval face, wispy see-through bangs, bright natural eyes) in a dim bedroom at night, wearing a faded dark charcoal hoodie, direct on-camera flash creating hard frontal light and a crisp shadow on the plain white wall behind her, slightly cool white balance. Close natural unretouched detail: visible fine open pores on the nose tip and cheeks, faint natural redness around the wing of the nose, oily flash sheen on the nose bridge and forehead, individual flyaway baby hairs along the hairline, authentic unedited 2000s compact digital camera snapshot feel.</pre>
+</div>
+</div>
+</div>
+<figcaption>点选上方四个模型，能立刻看清 1K 糊感、中档「用力过猛」、Nano Banana 2.1「硬核纪实微距」与 GPT Image 2.5「日韩高颜值 + 真实微细节」的差距。</figcaption>
+</figure></div><p>拆完这组横评就会发现，这套微细节写法对生图模型有 <strong>4 个硬要求</strong>（想要日韩系高颜值与自然肌理兼得，优先选 <code>GPT Image 2.5</code>；追求极致皮肤微距颗粒可选 <code>Nano Banana 2.1</code>）：</p><ol>
+<li><strong>原生 2K 及以上高分辨率：</strong>1K（例如 928×1152）根本撑不住单根绒毛、睫毛膏掉屑和鼻尖微孔这种像素级微结构，一压缩就会糊成一片油亮磨皮，甚至像上面轻量档那样凭空加出复古相机假水印。</li>
+<li><strong>克制的语义理解（听懂「轻微」二字）：</strong>提示词里写了 <code>faint natural redness</code>（轻微自然泛红）和 <code>peach fuzz</code>（细绒毛），轻量模型会画蛇添足成整个红肿感冒鼻；中档模型会用力过猛画成一圈黑胡子；只有高理解力的旗舰模型，才知道把瑕疵控制在不脏不夸张的真实生理尺度。</li>
+<li><strong>低「美颜磨皮」先验：</strong>有些生图模型训练时吃过太多精修写真与网红滤镜图，哪怕你点名写毛孔和黑眼圈，它也会在后段把皮肤悄悄抹平。越少内置美颜滤镜的模型，越吃这一套写法。</li>
+<li><strong>物理光学一致性：</strong>要能算对机顶直闪的硬边缘黑影、强逆光穿透薄耳廓时的次表面散射透红，以及雨夜玻璃水珠和车灯反光条叠在脸上的折射感。</li>
+</ol><h2>抽成自己的万能写法：四槽位公式与变量拼装机</h2><p>把上面这些局部细节跳出来看，任何写实场景都可以套进同一条四槽位公式：<strong>1. 直给光线与设备 + 2. 表皮或材质微痕 + 3. 介质阻挡或使用脏污 + 4. 正在发生的非摆拍动作</strong>。</p><p>动笔写提示词时只需要守住两条铁律：先删光「8k、masterpiece、photorealistic」这类评价词；再把笼统的形容词改写成<strong>不均匀的物理状态</strong>——把「真实皮肤」改写成「鼻尖出油、鼻翼微红」，把「旧木桌」改写成「划痕木面上渗出一圈水渍」。</p><div><figure>
+<div>
+<h3>四槽位变量拼装机：点选组合直接出词</h3>
+随机换一组
+</div>
+<div>
+<div><span>1</span> 直给光线与拍摄设备</div>
+<div>
+机顶冷直闪 + 墙面硬影
+阴天手机随手抓拍
+晨间窗缝窄束硬晨光
+深夜地铁惨白冷顶光
+</div>
+</div>
+<div>
+<div><span>2</span> 表面生理或材质微痕</div>
+<div>
+鼻尖毛孔 + 鼻翼泛红 + 额头油光
+额头汗珠 + 湿发贴颊 + 汗湿领口
+脸颊枕头压痕 + 逆光绒毛 + 干纹自然唇
+鱼尾纹 + 两鬓白发 + 不均胡茬 + 松垮领口
+</div>
+</div>
+<div>
+<div><span>3</span> 介质阻挡或接触痕迹</div>
+<div>
+镜面星芒照亮指纹与灰尘
+雨夜车窗水雾 + 街灯条纹反光
+镜片油膜灰尘 + 鼻托红压痕
+耳廓逆光透红 + 发黄旧款有线耳机
+</div>
+</div>
+<div>
+<div><span>4</span> 正在发生的日常动作</div>
+<div>
+回头中途被抓拍（无摆拍感）
+轻靠冰凉车窗发呆
+双手捧热咖啡取暖（杯口冒热气）
+刚醒微眯眼迎着清晨窄光
+</div>
+</div>
+<div>
+<strong>已自动避开的废词：</strong>
+<span>ultra-realistic</span>
+<span>8k resolution</span>
+<span>photorealistic skin</span>
+<span>cinematic lighting</span>
+<span>masterpiece</span>
+</div>
+<div>
+<div>
+<span>实时拼装英文提示词</span>
+复制整条
+</div>
+<pre></pre>
+</div>
+<figcaption>提示词长度不必很长，只要这 4 个槽位各填进 1–2 个不均匀的物理事实，模型就会停止套用光滑精修模板。</figcaption>
+</figure></div><p>物理微细节负责解决「画面像不像真东西」，如果你想进一步精确控制镜头焦距、景深虚化或者胶片电影配色，可以顺手补齐下面两篇工具词库：</p><div><div>
+<div>延伸工具词库（站内关联）</div>
+<div>
+<a>
+<span>摄影参数骨架</span>
+<span>别再写「高清专业商业感」：5 个摄影参数让出图从凑合变大片</span>
+<span>一个焦距数字胜过十个形容词，用镜头参数搭好画面取景骨架。</span>
+</a>
+<a>
+<span>镜头视觉词库</span>
+<span>10 种视觉技巧：让 AI 图像有电影感和故事感</span>
+<span>从散景隔离到棱镜炫光，跨模型通用的 10 个真实镜头术语。</span>
+</a>
+</div>
+</div></div><h2>以人物为主的 5 组超写实特写 + 4 组跨场景延伸</h2><p>原帖 8 个案例大多停留在「昏暗室内 + 直闪」。换到真实拍摄中最考验质感的人像场景——<strong>夜跑后满脸湿汗</strong>、<strong>隔着雨夜车窗拍照</strong>、<strong>清晨起床的枕头压痕</strong>、<strong>夕阳强逆光下的耳朵</strong>，以及<strong>晚班地铁冷荧光顶光</strong>——用 <code>GPT Image 2.5</code> 按照同一套四槽位公式实测直出下面 5 组日韩系人物特写，效果几乎与实拍无异：</p><div><figure>
+<div>
+<h3>人物为主 · 5 组全新超写实特写展台</h3>
+<span>GPT Image 2.5 直出</span>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/port-01-post-gym.jpg" alt="人物案例 1：夜跑后微汗湿发贴颊与锁骨汗珠" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>01 夜跑</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/port-02-car-window.jpg" alt="人物案例 2：雨夜出租车窗水滴反光与脸颊挤压" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>02 车窗</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/port-03-morning-pillow.jpg" alt="人物案例 3：清晨窄束晨光切脸与枕头织物压痕" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>03 晨光</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/port-04-ear-backlight.jpg" alt="人物案例 4：夕阳逆光耳廓透红与发黄有线耳机" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>04 耳廓</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/port-05-subway-coldlight.jpg" alt="人物案例 5：晚班地铁冷荧光顶灯与素颜抓拍质感" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>05 地铁</span>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/port-01-post-gym.jpg" alt="当前选中的人物特写实测图" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>
+上一组
+<span>1 / 5</span>
+下一组
+</div>
+</div>
+<div>
+<span>人物特写 1 / 5 · 汗水与热潮红</span>
+<h4>01 夜跑后微汗：湿发贴颊与浸湿的棉 T 恤领口</h4>
+<div>
+<span>额头锁骨细汗珠反光</span>
+<span>湿黑发贴在脸颊脖颈</span>
+<span>面颊至鼻梁运动红晕</span>
+<span>被汗浸深一圈的领口</span>
+<span>微张湿润嘴唇与牙缘</span>
+</div>
+<p>AI 画运动人像常把汗水画成一层塑料油漆。这里写出冷路灯加弱闪光灯打亮额头汗珠、几缕湿发粘在发红的脸颊上，再加领口被汗水浸湿变深一圈，热气腾腾的真实感一下子就出来了。</p>
+<div>
+<div>
+<span>实测英文提示词（2K 直出）</span>
+复制提示词
+</div>
+<pre>Candid close-up smartphone flash photo of a young East Asian woman right after an evening run, tight framing on her face and collarbone. Fine beads of sweat catching the cool streetlight and weak flash on her forehead and temples, a few damp strands of dark hair stuck flat against her flushed cheek and neck, natural rosy heat flush across her cheeks and nose, slightly parted moist lips, visible pores and dewy skin sheen, dark damp collar of a cotton tee, raw unedited night snapshot.</pre>
+</div>
+</div>
+</div>
+<figcaption>5 组日韩系人物特写均由 GPT Image 2.5 直出，未作任何修图。点选上方缩略图可逐张核对细节锚点与一键复制提示词。</figcaption>
+</figure></div><ul>
+<li><strong>夜跑微汗（01）：</strong>关键在于「湿黑发粘在脸上」和「领口被汗浸深一圈」，把液体和布料的物理变化写进同一帧，比单写「流汗」真实十倍。</li>
+<li><strong>雨夜车窗（02）：</strong>镜头从车外隔着布满水雾雨滴的玻璃拍摄，再写上「脸颊轻靠窗边挤出的一点软肉」和「琥珀、红色车灯拉出的玻璃反光条」，瞬间拉开空间层次。</li>
+<li><strong>晨光枕痕（03）：</strong>刚睡醒脸颊上留着织物枕头压出来的浅印，窄束晨光斜切过半张脸，把下颌线绒毛和乱发边缘打成金边——这种只有醒来十分钟内才会消失的瞬间痕迹最骗不了人。</li>
+<li><strong>逆光耳廓（04）：</strong>夕阳强逆光穿透薄耳廓软骨形成暖红透光（次表面散射），配上一只微微发黄磨损、线材还打着卷的旧白色有线耳机和颈侧小黑痣，一眼就是真相机微距。</li>
+<li><strong>地铁冷光（05）：</strong>车厢顶灯冷荧光直打下来的自然素颜抓拍，重点写鼻梁与额头的微弱 T 区油光、针织围巾摩擦出来的静电碎发、偏干的自然唇纹，还有背后带细划痕的车窗反光。</li>
+</ul><h3>延伸到非人脸与特殊对象：手部、眼镜、熟龄街拍与桌面静物（4 组）</h3><p>如果把同一套四槽位公式从年轻面孔挪到最容易露馅的四个边缘题材——<strong>蜡像重灾区的手部</strong>、<strong>容易像 P 上去的眼镜</strong>、<strong>强日光熟龄大叔</strong>以及<strong>没人出现的桌面静物</strong>——用中档 <code>Gemini 3.1 Flash Image</code>（2K）实测照样成立，关键全在「物体交界处的磨损与压痕」：</p><div><figure>
+<div>
+<h3>4 组跨场景延伸实测台（手部 / 眼镜 / 熟龄 / 静物）</h3>
+<span>GPT Image 2.5 + Gemini Flash 实测</span>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-01-hands.jpg" alt="延伸案例 1：冷天双手捧外卖热咖啡，指节干燥微红、袖口起球" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>01 手部织物</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-02-glasses.jpg" alt="延伸案例 2：傍晚咖啡馆戴细金属框眼镜，镜片带灰尘油膜与鼻梁压红印" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>02 眼镜压痕</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-03-age.jpg" alt="延伸案例 3：45岁男性在午后街头斜阳里眯眼，鱼尾纹、两鬓白发与松垮领口" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>03 熟龄街拍</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-04-stilllife.jpg" alt="延伸案例 4：深夜木桌上喝了一半的冰美式，带湿水圈与咖啡渍皱纸巾" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>04 桌面静物</span>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/elevencreative-ai-realism-prompts/exp-01-hands.jpg" alt="当前选中的跨场景延伸实测图" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>
+<span>延伸案例 1 / 4 · 手部与织物</span>
+<h4>冬日手捧热咖啡：压住「蜡像手」与「贴图毛衣」</h4>
+<div>
+<strong>AI 常见翻车点：</strong>
+<span>不写温度和磨损时，AI 画的手指光滑无纹像塑料假肢，针织袖口也平得像印上去的印花。</span>
+</div>
+<div>
+<span>干裂指节纹</span>
+<span>冻微红关节</span>
+<span>甲缘起皮 + 掉漆指甲油</span>
+<span>起球带毛絮袖口</span>
+<span>杯盖一缕热气</span>
+</div>
+<div>
+<div>
+<span>延伸实测英文提示词</span>
+复制提示词
+</div>
+<pre>Tight candid close-up of a person's hands holding a hot paper takeaway coffee cup outdoors on a cold overcast morning. Fine dry knuckle creases, faint reddish cold-chapped tint on the knuckles, slightly rough cuticles and a tiny chip on one painted nail, faint pilling and lint fibers along the ribbed knit wool sweater cuff, thin wisp of steam rising from the plastic lid opening, soft overcast daylight with subtle shadow between fingers, unedited smartphone snapshot.</pre>
+</div>
+</div>
+</div>
+<figcaption>只要点出物体之间真实发生过的摩擦、压迫、温度差或水渍，手部、眼镜、熟龄街拍和无人桌面都能彻底摆脱模型感。</figcaption>
+</figure></div><h2>生成前 10 秒自查：四步清掉 AI 味</h2><ol>
+<li><strong>先删评价词：</strong>通读一遍提示词，把 <code>realistic</code>、<code>photorealistic</code>、<code>8k</code>、<code>masterpiece</code>、<code>cinematic</code>、<code>flawless</code> 全部删掉。</li>
+<li><strong>选对原生 2K 克制模型：</strong>微距人像和极细毛发皮肤细节，优先用原生 2K 以上且不自带美颜滤镜的模型；别用 1K 轻量模型硬跑绒毛和微孔，否则很容易糊成红鼻头或黑胡子。</li>
+<li><strong>只留一种生活光源 + 两处物理痕迹：</strong>选定冷直闪、狭缝晨光、地铁顶灯或雨夜反光里的某一种，再至少补一对表面微痕加接触残留（比如汗珠 + 湿领口、镜片灰尘 + 鼻托红印、水圈 + 咖啡渍纸巾）。</li>
+<li><strong>给画面一个未完成意图：</strong>哪怕画面里没有人，也要让杯子喝到一半、纸巾被揉过、枕头压痕留在刚睁眼的脸颊上——有「刚刚发生过什么」的线索，照片就不会像假模型。</li>
+</ol></div><div><div><div>来源</div><div><span>8 AI photography prompts for ultra-realism</span><span>ElevenCreative<span>·</span>2026-12-01<span>·</span><a href="https://x.com/ElevenCreative/status/2127862912933134375">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://x.com/ElevenCreative">ElevenCreative（by ElevenLabs）</a></div></div><div><div>本站说明</div><div>文内 10 张紫色连帽卫衣示范图卡取自 ElevenCreative 原帖；正反对照组、5 组日韩系人物特写与眼镜/熟龄人像由 GPT Image 2.5 生成；三档模型同题横评分别使用 Gemini 3.1 Flash Lite Image（1K）、Gemini 3.1 Flash Image（2K）与 Nano Banana 2.1（2K）；手部与桌面静物由 Gemini 3.1 Flash Image（2K）生成。</div></div></div></div></div>
+<div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://x.com/ElevenCreative/status/2127862912933134375">看原网页 ↗</a></p></div><div></div><div><div><p>AI realism doesn't come from typing "realistic skin" into a prompt.</p></div><div><p>It comes from naming what's actually there, like peach fuzz, baby hairs and fingerprints on a mirror.</p></div><div><p>Copy these 8 AI photography prompts for ultra-realism in your next project.</p></div><div><p>1. Peach fuzz: Dense fine peach fuzz along the nose silhouette backlit by the flash, open pores on the nose tip, faint natural redness on the wing of the nose, oily glow on the bridge.</p></div><div><p>2. Translucent teeth: Natural teeth with slight translucency at the edges, laugh creases at the mouth corners, peach fuzz above the upper lip, clear gloss on textured lips.</p></div><div><p>3. Hard flash shadow: Direct on-camera flash in a dim bedroom, hard frontal light, crisp shadow on the wall behind her, slightly cool white balance, blurred faux fur in the foreground.</p></div><div><p>4. Fingerprints on the glass: Flash fires into the mirror, bright starburst flare, soft haze beside her face, smudges, fingerprints and dust on the glass lit up, warm dim room behind.</p></div><div><p>5. Sweating glass: Lips pressed around a straw, sweating glass in the foreground blur, condensation droplets catching the flash, dewy oil glow on the nose and forehead.</p></div><div><p>6. Smudged mascara: Mascara worn for hours: clumped lashes, black flecks on the lid and under the eye, soft grey smudge on the lower lash line, wet catchlight, visible iris fibers.</p></div><div><p>7. Baby hairs and scalp: Individual baby hairs and flyaways at the hairline, visible scalp at the part, fine peach fuzz on the forehead, hard flash glare streak on the oily skin.</p></div><div><p>8. A run in the tights: Dabbing clear polish on a small run in lilac lace tights, tight crop on knee and brush, focus on the run, soft overcast daylight with gentle shadow in the lace.</p></div><div><figure><img src="https://pbs.twimg.com/media/HYev978bYAAgX7W.jpg?name=orig" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><figure><img src="https://pbs.twimg.com/media/HYev-bEaYAA_ncM.jpg?name=orig" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><figure><img src="https://pbs.twimg.com/media/HYev-35bUAASNy1.jpg?name=orig" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><figure><img src="https://pbs.twimg.com/media/HYev_Y1akAA38IY.jpg?name=orig" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><figure><img src="https://pbs.twimg.com/media/HYev_0lbQAAjmuc.jpg?name=orig" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><figure><img src="https://pbs.twimg.com/media/HYewAkOaAAAY4Ke.jpg?name=orig" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><figure><img src="https://pbs.twimg.com/media/HYewBGka4AEafOE.jpg?name=orig" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><figure><img src="https://pbs.twimg.com/media/HYewBmobwAAL9xK.jpg?name=orig" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><figure><img src="https://pbs.twimg.com/media/HYewCCPbsAAbUej.jpg?name=orig" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><figure><img src="https://pbs.twimg.com/media/HYewCtCa4AAGWLK.jpg?name=orig" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div></div>
+</div></div><div><div>
+<div><span>↑ 正文结束</span></div>
+<div><div>✓ 本篇全文免费开放</div><p>读完还有疑问？会员每天能问小互 30 次，每句带出处；还有一份按你口味挑好的每日 AI 日报。</p><div><a>成为会员 $59/年</a><a>按月 $6.99</a></div><p>7 天内不满意全额退 · <a>看会员能多什么 →</a></p></div>
+<div>
+👍 这篇讲明白了
+分享
+<a href="https://x.com/ElevenCreative/status/2127862912933134375">阅读原文 ↗</a>
+</div>
+<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
+</div></div></div>
+</div></div></body></html>]]></content:encoded>
+</item>
+<item>
+<title>【日报】Philo AI 发布 Gleam 1.0 与 Halo 1.0：实时互动数字人视频模型 一边和你实时视频通话、一边听懂指令在房间里走动拿东西 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/philo-gleam-halo-1/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:philo-gleam-halo-1</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:14 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 先分清两款模型，和三个容易混的延迟数字 02 它凭什么能做到「一秒内边想边演」？ 03 实际稳不稳？哪儿强、哪儿还容易露馅？ 04 这套能力现在能拿来干嘛？ AI 解读 / 产品发布 · 12-03 · 约 8 分钟 · 作者 Philo AI Philo AI 发布 Gleam 1.0 与 Halo 1.0：实时互动数字人视频模型 一边和你实时视频通话、一边听懂指令在房间里走</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 3 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Philo AI 发布 Gleam 1.0 与 Halo 1.0：实时互动数字人视频模型 一边和你实时视频通话、一边听懂指令在房间里走动拿东西 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/philo-gleam-halo-1/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>先分清两款模型，和三个容易混的延迟数字</span></a><a><span>02</span><span>它凭什么能做到「一秒内边想边演」？</span></a><a><span>03</span><span>实际稳不稳？哪儿强、哪儿还容易露馅？</span></a><a><span>04</span><span>这套能力现在能拿来干嘛？</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>产品发布</a><i>·</i>12-03<i>·</i>约 8 分钟<i>·</i>作者 Philo AI</div><h1>Philo AI 发布 Gleam 1.0 与 Halo 1.0：实时互动数字人视频模型 一边和你实时视频通话、一边听懂指令在房间里走动拿东西</h1><p>一边和你实时视频通话、一边听懂指令在房间里走动拿东西——但这套 201 份内部评测也坦白了一件事：聊得像真人，离把复杂动作做对还差着一大截。</p><div><div>正文原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>Philo AI</span><span>12-03 · 约 8 分钟</span><span>⚑ 产品发布</span></div></div></div>
+<div><div><div><figure>
+<div>
+<div></div>
+</div>
+<figcaption>Philo Gleam 1.0 与 Halo 1.0 发布宣传片：不同职业与日常场景里的实时互动角色（进入画面自动静音播放，点击可开声）。</figcaption>
+</figure></div><strong>一分钟速览</strong><ul><li>双层配合提速：L2 的 AI 导演拆解意图并管住插话节奏，L1 靠 4 步少步蒸馏和渐进解码把首帧后等待从 303 毫秒砍到 98 毫秒。</li><li>强弱反差悬殊：人设还原 98.0%、打断判断 93.5%、记忆更新 75.1%，但按顺序带条件做动作只有 16.4%，场景物品一致仅 23.4%。</li><li>首个公开游戏合作 Cheliz LIVE 跑通省钱混合方案：平时刷直播用预生成画面，点通话才切实时模型，连 3D 猫咪亮肉垫都能接住。</li></ul><div><p>Philo AI 发布了两款实时交互视频模型——轻量版 <strong>Gleam 1.0</strong> 和全功能版 <strong>Halo 1.0</strong>。它们干的不是「输入文字生成一段十几秒的短视频」，而是把 AI 变成视频画面里一个活生生的角色：你一边开口说话，画面里的人一边听懂你的意思，立刻用表情、语气、全身走动甚至伸手拿放东西来回应你。</p><p>过去我们见过的数字人视频，大多逃不开「对讲机加念稿」的毛病：你必须等它把一整句话播完才能插嘴，画面里也只有上半身对着镜头动动嘴唇；真让它转身走去拿个杯子，或者说到一半喊停改主意，动作就接不上了，聊上十几轮还会把前面交代过的事忘得一干二净。Gleam 1.0 和 Halo 1.0 把这几个卡点拆开来解，核心特点有四条：</p><ul>
+<li><strong>两档分工：</strong>Gleam 1.0 反应更快、成本更低，适合半身或全身小幅动作；Halo 1.0 画质更高，能扛住大范围走动、复杂动作和物品交互。</li>
+<li><strong>随时打断改动作：</strong>不用等它说完，中途插话、喊停或改要求，声音、眼神和正在做的动作会当场转向。</li>
+<li><strong>全身动起来、碰得到东西：</strong>不只是脸在演，角色能在房间里走动，伸手拿起、展示或放下杯子等物品。</li>
+<li><strong>记得住前后文：</strong>在原生 720p 画面下持续对话，Halo 完整反应中位约 1.0 秒（模型首帧延迟约 500 毫秒），同一场聊天里前面提过的忌口或偏好聊十几轮后依然生效。</li>
+</ul><h2>先分清两款模型，和三个容易混的延迟数字</h2><p>同样是实时视频交互，并不是所有场景都需要让角色满屋子跑。如果你只是想做一个坐在桌前聊天的伴侣或口语陪练，用轻量版的 Gleam 1.0 就够了，响应更快、算力账单也更低；但如果你要角色走到吧台、戴上墨镜、拿起身边的杯子递给你看，就得上全功能版的 Halo 1.0。</p><p>另外看速度指标时，很容易把三个不同环节的数字混成一件事：测试配置里提到的<strong>约 500 毫秒</strong>是模型吐出第一帧画面的延迟；<strong>562 毫秒</strong>是 DiT（视频生成主干网络）算完一段 0.7 秒画面花的计算时间；而普通人真正体感到的「我说完话到画面里的人做出反应」，在 Halo 实测配置下中位时间是 <strong>1.0 秒</strong>（95% 的情况在 1.3 秒以内）。这三个数字量的是流水线上不同的几段，不能互相替代。</p><div><div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/gleam-halo-cover-v2.webp" alt="Philo Gleam 1.0 与 Halo 1.0 双星微光主视觉" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>
+<div>
+<div>双模型怎么选？三个延迟口径分别量哪一段？</div>
+<div>点下面场景切换推荐型号</div>
+</div>
+<div>
+半身聊天 / 小幅动作
+满屋走动 / 拿放物品
+</div>
+<div>
+<div>
+<span>轻量版 · 更省更快</span>
+<div>Gleam 1.0</div>
+<p><strong>强项：</strong>响应更快，相对价格更低。<br /><strong>适合：</strong>半身或全身镜头里的小幅度自然动作。</p>
+</div>
+<div>
+<span>全功能版 · 高画质</span>
+<div>Halo 1.0</div>
+<p><strong>强项：</strong>画面质感更高。<br /><strong>适合：</strong>复杂动作、场景内大范围移动、伸手操控物体。</p>
+</div>
+</div>
+<div>
+<div>从「你说完话」到「看到角色反应」：三个延迟口径对照</div>
+<div>
+<div>0 → ~500 ms<br />模型首帧出图</div>
+<div>→ p50 1.0 s（p95 1.3 s）<br />Halo 完整反应到达</div>
+</div>
+<div>
+<span>分辨率：原生 720p（对应测试配置）</span>
+<span>DiT 算力：562 ms 生成 0.7 s 视频段（不含整条链路）</span>
+</div>
+</div>
+</div>
+<div>Gleam 与 Halo 的定位分工及延迟口径说明：首帧延迟、DiT 单段计算与端到端反应时间分别测量流水线的不同环节。</div>
+</div></div><p>把这些能力落到具体画面里，可以拆成四件小事：一句话能让角色转身迈步；房间里的杯子能被伸手拿起、展示再放下；一个停顿、眼神和微笑要和语气对得上；更重要的是，聊到下一轮时，角色长相、衣服和房间里的摆设不能凭空变样。</p><div><div>
+<div>
+<div>
+<div>把一句话变成活画面：四项核心能力素描</div>
+<div>点下方缩略图切换四项能力</div>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/capability-body-v2.webp" alt="炭笔素描：女性转身迈步，身后保留先前站姿的浅痕" style="max-width:100%;height:auto;border-radius:8px;" />
+<div><strong>全身动起来：</strong>听到指令后转身、换姿势、在房间里走动。Gleam 适合半身或小幅动作，Halo 支持大范围移动与复杂动作。</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/capability-objects-v2.webp" alt="炭笔素描：女性手指轻握陶瓷杯" style="max-width:100%;height:auto;border-radius:8px;" />
+<div><strong>碰得到场景里的东西：</strong>房间里的物体不再是贴图背景，可以伸手够、拿起来展示或放下。Halo 更擅长这类物体交互。</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/capability-expression-v2.webp" alt="炭笔肖像：专注的眼神与含蓄微笑" style="max-width:100%;height:auto;border-radius:8px;" />
+<div><strong>回答带着情绪和语气：</strong>眼神、停顿、微笑和身体姿态一起配合声音，让同一句话听起来有不同的温度。</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/capability-continuity-v2.webp" alt="三张炭笔素描：同一位女性倾听、思考与微笑的连续状态" style="max-width:100%;height:auto;border-radius:8px;" />
+<div><strong>下一轮对话带着前情：</strong>随着交流继续，人物长相、服装、房间状态和刚聊过的事一起延续到下一段画面里。</div>
+</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/capability-body-v2.webp" alt="全身动起来缩略图" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>1. 全身动作</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/capability-objects-v2.webp" alt="物体交互缩略图" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>2. 物体交互</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/capability-expression-v2.webp" alt="神态表情缩略图" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>3. 神态情绪</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/capability-continuity-v2.webp" alt="连续性缩略图" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>4. 前后连续</span>
+</div>
+</div>
+<div>四项核心能力概念炭笔画：分别对应全身运动、物品触碰、微表情配合与跨轮次连续性。</div>
+</div></div><h2>它凭什么能做到「一秒内边想边演」？</h2><p>要把视频聊成「活的」，单靠一个画画的视频模型是不够的——它得先听懂你在说什么、想清楚该不该停嘴、决定下一步怎么走位，再把这些决定秒级画成画面。整套系统因此拆成两层配合：<strong>L2 是「脑子」</strong>，负责听懂上下文、记住人设和环境状态，并由内部的「AI 导演」把你的意图拆成表演、运镜、剧情、声音和道具指令；<strong>L1 是「身体」</strong>，接过导演的指令，把声音、表情和动作同步画成连续视频流。</p><p>最考验配合的瞬间，就是你在它做到一半时突然插话。普通语音助手像对讲机，要等空气安静下来才敢接话；这里的 L2 把「什么时候开口、什么时候闭嘴」直接放进了语言模型里做全双工判断（每几百毫秒听一次刚进来的声音，决定继续听、回答、接着说还是立刻停）。区分你是真要打断，还是在旁边「嗯嗯」「对对」地捧场，全靠这一步。</p><div><div>
+<div>
+<div>
+<div>「脑子 L2 + 身体 L1」如何接住你的中途打断？</div>
+<div>点击按钮对比「正常流」与「半路喊停」</div>
+</div>
+<div>
+正常对话：去吧台拿杯子
+中途打断：等等，先别拿！
+</div>
+<div>
+<div>
+<div>
+<div>1. 你的输入</div>
+<div>发出请求</div>
+<div>「走去吧台拿一下那个陶瓷杯」</div>
+</div>
+<div>
+<div>2. L2 认知与导演</div>
+<div>拆解动作指令</div>
+<div>翻译成转身走位 + 伸手抓握 + 镜头跟随</div>
+</div>
+<div>
+<div>3. L1 视频生成</div>
+<div>音画同步流式出图</div>
+<div>角色边回话边迈步走向吧台</div>
+</div>
+<div>
+<div>4. 共享场景状态</div>
+<div>写回当前位置</div>
+<div>记住人和杯子的新位置，供下一轮衔接</div>
+</div>
+</div>
+<div>
+<strong>当前流程：</strong>指令顺着 L2 → L1 跑通，画面里的每一步都会反馈回场景状态，下一句对话从最新姿态继续。
+        </div>
+</div>
+</div>
+<div>点击上方按钮可切换演示：半路打断时，L2 先识别「真打断」并叫停旧指令，L1 直接从当前姿态平稳转向，而不是等整段播完。</div>
+</div></div><div><figure>
+<div>
+<img />
+</div>
+<figcaption>L2 内部架构原图：Anima 负责交互前端与上下文记忆，Director（AI 导演）把意图拆成表演、镜头、故事与声音指令交给 L1 渲染，再回收播放帧反馈。</figcaption>
+</figure></div><h3>把视频生成从「慢工出细活」压进实时节奏</h3><p>平时用 AI 生成几秒钟视频往往要等半分钟，因为扩散模型要把画面反复去噪细化几十轮，算完一整段再打包解码播放。为了把这事压进一秒级实时通话，工程上动了三把刀：</p><ul>
+<li><strong>少步蒸馏把 50 步压到 4 步：</strong>训练视频模型用更少轮次出图，每段视频的去噪迭代从 50 步降到 4 步（减少 92.0%），并且支持在生成中途直接吃进新指令，顺势改写后面的语音和动作。</li>
+<li><strong>渐进解码不等整段算完：</strong>第一帧准备好之后不再傻等后续帧全部解完，中位等待时间从 303 毫秒降到 98 毫秒（缩短 67.7%，省下 205 毫秒）。</li>
+<li><strong>复用计算、管住历史缓存：</strong>另一组解码实验里，整段视频中位就绪时间从 475 毫秒降到 395 毫秒（快了 16.8%），解码进程的显存占用从 35.4 GiB 降到 29.5 GiB（省了 16.7%）。同时在长视频缓存上采用 SedimentKV 策略（兼顾长历史覆盖与早期视觉参考），让长达 240 秒的连续生成尽量不跑偏。</li>
+</ul><div><div>
+<div>
+<div>
+<div>实时感从哪省出来的？去噪与渐进解码提速对照</div>
+重放对比
+</div>
+<div>
+<div>
+<div>
+<span>优化前（常规多步去噪 + 等整段解码）</span>
+<span>首帧后等 303 ms</span>
+</div>
+<div><div></div></div>
+<div>
+<span>50 步去噪 / 段</span>
+<span>整段就绪 475 ms</span>
+<span>解码显存 35.4 GiB</span>
+</div>
+</div>
+<div>
+<div>
+<span>Philo 优化后（4 步蒸馏 + 渐进解码）</span>
+<span>首帧后仅等 98 ms（快 67.7%）</span>
+</div>
+<div><div></div></div>
+<div>
+<span>4 步去噪（-92.0%）</span>
+<span>整段就绪 395 ms（-16.8%）</span>
+<span>解码显存 29.5 GiB（-16.7%）</span>
+</div>
+</div>
+</div>
+</div>
+<div>注：以上三组数字来自独立专项实验，并非线性叠加关系；首帧后等待为渐进解码环节耗时，不等同于端到端总延迟。</div>
+</div></div><p>大脑 L2 这边也有三组实测数字：在 198 段重叠说话的回放池里，遇到真正打断时「该停就停」的准确率从 83.1% 提到 <strong>97.7%</strong>；在研究配置的插问回放里，答完岔题再接回原话题的准确率从 46% 提到 <strong>99%</strong>（另在 80 例验证里出现 0 次误续接）；在一个专测长对话记忆的剧本里，用户在第 2 轮提到「芒果过敏」、第 18 轮要一份夏日甜品，上下文维护优化后，端出含芒果甜品的违规次数从 10 次里错 9 次降到了 <strong>0 次</strong>。</p><div><div>
+<div>
+<div>
+<div>四组专项实验原始数据图</div>
+<div>切换查看四项独立评测结果</div>
+</div>
+<div>
+渐进解码等待
+步数与显存
+打断与续聊
+18 轮过敏记忆
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/progressive-decoding.png" alt="渐进解码首帧后等待时间：从 303ms 降到 98ms，缩短 67.7%" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/sustained-efficiency.png" alt="去噪步数 50 降到 4、整段就绪 475ms 降到 395ms、解码显存 35.4 降到 29.5 GiB" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/interruption-continuation.png" alt="真正打断停止率从 83.1% 升到 97.7%，插问续接原话题从 46% 升到 99%" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/in-session-context.png" alt="第 2 轮说芒果过敏、第 18 轮点夏日甜品，违规次数从 9/10 降到 0/10" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+</div>
+</div>
+<div>四组实验均为独立评测配置：其中续接原话题的 99% 为研究配置结果，18 轮过敏记忆为单场景 10 轮重复测试，不代表跨会话通用基准。</div>
+</div></div><h2>实际稳不稳？哪儿强、哪儿还容易露馅？</h2><p>比起只放几段剪得漂漂亮亮的宣传片，更有参考价值的是这次一并公开的 201 份内部系统评测（覆盖 29 项通用维度，其中 81 份加测了 27 项全身动作维度）。结果摊开了一个特别清醒的事实：<strong>「聊得像真人」和「听话把复杂动作做对」完全是两码事。</strong></p><p>先看已经很能打的部分：201 份记录里，场景和人设不穿帮做到 <strong>98.0%</strong>（197/201），语气情绪贴合 <strong>95.0%</strong>（191/201），接话和打断时机 <strong>93.5%</strong>（188/201），全身动作做到一半喊停 <strong>91.4%</strong>（74/81），眼神表情和停顿 <strong>87.6%</strong>（176/201），音画协调与长对话一致 <strong>81.6%</strong>（164/201），记忆和信息更新 <strong>75.1%</strong>（151/201）。</p><p>但一旦要求变细、带上先后顺序和物理约束，达标率立刻断崖下跌：拿取、展示、摆放物体的通用达标率掉到 <strong>49.8%</strong>（100/201）；全身指令跟随只有 <strong>38.3%</strong>（31/81）；场景和世界前后一致掉到 <strong>23.4%</strong>（47/201）；按顺序带条件完成一串动作更是只有 <strong>16.4%</strong>（33/201）。</p><div><div>
+<div>
+<div>
+<div>同一套系统，为什么「聊得顺」和「做不对」差出 80 个百分点？</div>
+<div>201 份内部系统评测剖面（全身项为 81 份子集）</div>
+</div>
+<div>
+<div><span>场景与人设还原</span><div><div></div></div><span>98.0%</span></div>
+<div><span>语气、情绪与表达</span><div><div></div></div><span>95.0%</span></div>
+<div><span>接话与打断判断</span><div><div></div></div><span>93.5%</span></div>
+<div><span>中途喊停动作（81 例）</span><div><div></div></div><span>91.4%</span></div>
+<div><span>表情、眼神与停顿</span><div><div></div></div><span>87.6%</span></div>
+<div><span>音画协调与长对话</span><div><div></div></div><span>81.6%</span></div>
+<div><span>记忆与信息更新</span><div><div></div></div><span>75.1%</span></div>
+<div>▼ 一碰多步指令与物理细节，达标率明显掉档</div>
+<div><span>拿取、展示与摆放物体</span><div><div></div></div><span>49.8%</span></div>
+<div><span>全身指令跟随（81 例）</span><div><div></div></div><span>38.3%</span></div>
+<div><span>场景与物品连续一致</span><div><div></div></div><span>23.4%</span></div>
+<div><span>按顺序带条件做动作</span><div><div></div></div><span>16.4%</span></div>
+</div>
+<div>
+<div>点开看测试里记录的 3 个真实翻车现场</div>
+<div>
+1. 不等口令直接跳步
+2. 转三圈只转了一圈
+3. 嘴上说拿了、手里空着
+</div>
+<div>
+<strong>现象：</strong>任务要求按先后顺序并等「开始」口令再做一串动作，结果角色不等口令直接跳到了最后一个姿势。光看结尾动作挺自然，但中间条件全丢了。
+        </div>
+<div>
+<strong>现象：</strong>任务要求「旋转三圈并停住两秒」，画面里角色丝滑地转了一圈就结束，既少了圈数也没停顿。动作流畅不等于数量和时长做对。
+        </div>
+<div>
+<strong>现象：</strong>角色嘴上自信地说「我已经把杯子拿起来了」，但画面里手里根本没杯子。测试里还出现过杯柄朝向突然变掉、手里凭空多出包裹、背景玻璃杯悄悄变形的场景漂移。
+        </div>
+</div>
+</div>
+<div>这些数字是单条标准的系统级通过率（覆盖生成、对话、记忆与传输整条链路），不是整场对话的无故障成功率，也不单独区分 Gleam 或 Halo。</div>
+</div></div><p>横向放在同一套评分尺子下看，Philo 拉开差距最明显的是两块：一是<strong>记忆与信息更新</strong>拿到 75.1%，同期参与测试的另外三套系统（Vidu、Vivix、Tavus）落在 14.3% 到 33.3%；二是<strong>全身物体操作与状态变化</strong>拿到 75.3%，另一套参测系统是 35.1%。不过各套系统的样本量、角色配置和任务覆盖并不相等，这组数据更适合看清各自的长短板，不能直接当成严格的排行榜。</p><div><div>
+<div>
+<div>
+<div>同一套评分标准下的横向对比（附各系统样本量）</div>
+<div>样本量不等，仅作能力观察而非严格排名</div>
+</div>
+<div>
+记忆与信息更新
+全身物体操作与状态变化
+</div>
+<div>
+<div>
+<span>Philo</span>
+<div><div></div></div>
+<span><strong>75.1%</strong> (151/201)</span>
+</div>
+<div>
+<span>System C (Tavus)</span>
+<div><div></div></div>
+<span><strong>33.3%</strong> (3/9)</span>
+</div>
+<div>
+<span>System A (Vidu)</span>
+<div><div></div></div>
+<span><strong>17.3%</strong> (13/75)</span>
+</div>
+<div>
+<span>System B (Vivix)</span>
+<div><div></div></div>
+<span><strong>14.3%</strong> (1/7)</span>
+</div>
+</div>
+<div>
+<div>
+<span>Philo</span>
+<div><div></div></div>
+<span><strong>75.3%</strong> (61/81)</span>
+</div>
+<div>
+<span>System A (Vidu)</span>
+<div><div></div></div>
+<span><strong>35.1%</strong> (13/37)</span>
+</div>
+<p>注：System B 与 System C 未参与全身物体操作子集评测，不计为零分。</p>
+</div>
+</div>
+<div>数据来自 Philo 内部诊断评测报告（共 292 份记录），各系统角色设定与样本量存在差异。</div>
+</div></div><h2>这套能力现在能拿来干嘛？</h2><p>Philo 给这套技术定了一个很有意思的落点，叫「数字生命」——不是做一个随时待命的客服工具，而是让角色拥有自己的性格、自己生活的世界，以及和你一点点攒下来的关系。就像同一座院子会经历晴天和雨天，角色今天和你聊过什么，下次再见时也会留下一丝痕迹。</p><div><div>
+<div>
+<div>
+<div>会变化的共享世界：晴天与雨天的同一座院子</div>
+<div>
+晴天院落
+雨后院落
+</div>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/world-courtyard-dry.webp" alt="晴天时的庭院水墨画：阳光照在石板路上，木椅靠在卷帘门旁" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/world-courtyard-rain.webp" alt="下雨时的同一座庭院水墨画：雨丝落下，石板路面反光潮湿" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+</div>
+</div>
+<div>环境随时间与互动状态变化，但空间布局与物件依然保持延续，这是「角色—世界—关系」设定的核心。</div>
+</div></div><p>为了把这种体验变成能摸得着的入口，团队搭了一条叫 <strong>Rainy Lane（雨巷）</strong> 的虚拟街道（体验页需登录账号进入），里面住着 7 位各有职业、脾气和未完故事的角色：辞掉律师开了咖啡馆的 Rosie、在喷泉边弹吉他的 Noah、在杂货铺攒硬币想给主人打视频电话的小幽灵 Chestnut、画室里的梵高、开旧书店的文学史老师 Amy、独立裁缝 Evan 和街角花店店主 Flora。</p><div><div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/embedded-artwork-street-40cd7ed6481d.png" alt="Rainy Lane 雨巷全景：湿漉漉的石板街两侧是暖灯咖啡馆与小店" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>
+<div>
+<div>走进 Rainy Lane：街上的 7 位居民</div>
+<div>点头像切换角色故事</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/rosie-poster.webp" alt="Rosie" style="max-width:100%;height:auto;border-radius:8px;" /><span>Rosie</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/noah-poster.webp" alt="Noah" style="max-width:100%;height:auto;border-radius:8px;" /><span>Noah</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/chestnut-poster.webp" alt="Chestnut" style="max-width:100%;height:auto;border-radius:8px;" /><span>Chestnut</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/van-gogh-poster.webp" alt="Van Gogh" style="max-width:100%;height:auto;border-radius:8px;" /><span>Van Gogh</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/amy-poster.webp" alt="Amy" style="max-width:100%;height:auto;border-radius:8px;" /><span>Amy</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/evan-poster.webp" alt="Evan" style="max-width:100%;height:auto;border-radius:8px;" /><span>Evan</span>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/flora-poster.webp" alt="Flora" style="max-width:100%;height:auto;border-radius:8px;" /><span>Flora</span>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/rosie-poster.webp" alt="Rosie 角色形象" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>
+<h4>Rosie</h4>
+<div>街角咖啡馆店主 · 前律师</div>
+<p>用当律师攒下的钱盘了家不常开门的咖啡馆，平时忙着写生和各种奇怪兼职。下雨天撞见她在店里，她会给你倒杯热茶，约你明早出门画画。</p>
+</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/noah-poster.webp" alt="Noah 角色形象" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>
+<h4>Noah</h4>
+<div>许愿喷泉边的流浪乐手</div>
+<p>常穿着旧棕色大衣在雨后擦干长椅弹吉他，唱到一半会突然望向街角；有时你也能遇见意气风发、白鸽环绕的另一个他。</p>
+</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/chestnut-poster.webp" alt="Chestnut 角色形象" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>
+<h4>Chestnut</h4>
+<div>杂货铺打工的小幽灵</div>
+<p>曾经是高楼里的一只宠物，在杂货铺打工把每天工钱塞进饼干盒，只为攒够硬币给放不下自责的主人打一通视频电话。</p>
+</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/van-gogh-poster.webp" alt="Van Gogh 角色形象" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>
+<h4>Van Gogh</h4>
+<div>画室里的画家</div>
+<p>听见敲门会急忙擦净椅子请你坐到画架旁，和你争论两罐蓝色哪种像黎明前的夜空，还会拉着你在未完成的画布上添一扇亮灯的窗。</p>
+</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/amy-poster.webp" alt="Amy 角色形象" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>
+<h4>Amy</h4>
+<div>文学史老师 · 旧书店店主</div>
+<p>迷恋书页边留满批注的旧书。聊起文章时常忍不住替人接下半句，察觉后会立刻停住把话语权还给你：「先说说，读到这儿你想起了谁？」</p>
+</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/evan-poster.webp" alt="Evan 角色形象" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>
+<h4>Evan</h4>
+<div>独立服装工作室裁缝</div>
+<p>桌上永远摊着两本笔记：一本画版型草图，一本算房租账单。会让你穿着旧大衣站起、坐下、伸手拿东西，再问你「想穿着它过怎样的日子」。</p>
+</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/flora-poster.webp" alt="Flora 角色形象" style="max-width:100%;height:auto;border-radius:8px;" />
+<div>
+<h4>Flora</h4>
+<div>街角花店店主</div>
+<p>熟悉这条街每堵墙几点有阳光，连活动撤场后鲜花该交给哪户人家照料都会提前谈好。傍晚常蹲在街角看未开花的幼苗，问你明天几点顺路。</p>
+</div>
+</div>
+</div>
+<div>Rainy Lane 互动街景与 7 位常驻角色：每人都有先于你到来的生活与待续故事，适合展示「性格 + 记忆 + 持续关系」。</div>
+</div></div><p>往商业落地上看，目前瞄准五个直接场景：<strong>日常陪伴</strong>、<strong>虚拟 IP 见面</strong>、<strong>互动剧情</strong>、<strong>一对一视频导购</strong>（比如让画面里的主播把外套袖口凑近给你看面料）和<strong>口语陪练</strong>。</p><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/application-worlds.webp" alt="五大应用场景插画：桌前陪伴对话、虚拟歌手点歌演出、冒险互动故事、外套面料视频导购与笔记本口语陪练" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption>五个主打落地方向：日常陪伴、虚拟 IP 互动、沉浸式剧情、一对一视频导购和口语练习。</figcaption>
+</figure></div><h3>首个公开合作 Cheliz LIVE：把「好互动」拉回真实产品标准</h3><p>已经公开推进的第一个产品合作，是面向女性玩家的角色互动游戏团队 <strong>Cheliz</strong>，双方正在打磨一个叫 <strong>Cheliz LIVE</strong> 的形态。产品做法很务实：平时用户逛不同角色的直播间、发弹幕，用的是预生成画面以压低算力成本；只有当你真正动心、发起一对一视频通话时，才切进实时视频生成模型，让算力花在最值钱的那一分钟里。</p><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/philo-gleam-halo-1/ensemble-640.webp" alt="Cheliz 概念片中的三位角色：猫耳角色、粉发狐耳角色与紫帽兔耳角色" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption>Philo 与角色互动游戏团队 Cheliz 共创的概念角色，目前正推进 SDK 测试与首批网页端接入。</figcaption>
+</figure></div><p>更有意思的是，真正把模型放进游戏里调教之后，团队很快发现「技术上自然」不等于「产品上好用」。笑得太灿烂会毁掉高冷角色的颜值，动作太多反而破坏安静陪伴的气氛，太听话太顺从则会把有脾气的角色秒变「客服助手」。好在测试里也跑出了意外惊喜——不只真人形象管用，一只 3D 渲染的小猫听见「让我看看你的肉垫」，也真的做出了展示肉垫的动作。</p><p>回头看，Gleam 1.0 和 Halo 1.0 迈出的最实在一步，是把实时视频角色从「会动的头像」推进到了「有身体、能插话、记得住前情的对话对象」。眼下它已经能撑起一分钟让人记住的聊天和陪伴，但距离稳稳听懂复杂多步指令、在真实物理空间里零穿帮，还有一段硬仗要打。</p><div><div>
+<div>
+<div>延伸阅读：近期实时视频数字人进展</div>
+</div>
+<div>
+<a>
+<span>实时交互 · 数字人</span>
+<div>Nuance Labs 发布 Emma实时数字人：你还没说完，AI 已经用表情回应你</div>
+<div>看另一条路线怎样把点头、目光和接话时机放进实时视频对话。</div>
+</a>
+<a>
+<span>音视频对话</span>
+<div>Wan Streamer：边听边看边说话的实时 AI</div>
+<div>对照看实时流式音视频模型在延迟与画质上的取舍。</div>
+</a>
+</div>
+</div></div></div><div><div><div>来源</div><div><span>Our first step toward digital life</span><span>Philo AI<span>·</span>2026-12-02<span>·</span><a href="https://www.philoai.com/model">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://www.philoai.com/research/evaluating-interaction">Evaluating interaction, as it unfolds</a><span>·</span><a href="https://www.philoai.com/research">Philo AI Research</a><span>·</span><a href="https://www.philoai.com/mission">Philo AI Mission &amp; Rainy Lane</a><span>·</span><a href="https://www.philoai.com/business-cheliz">Philo × Cheliz: characters beyond the story</a><span>·</span><a href="https://x.com/Philo_AGI/status/2128142148721885292">Philo AI Launch Tweet</a></div></div><div><div>本站说明</div><div>全部视频、素描插图、架构图、实验数据图与角色立绘均来自 Philo AI 官网及发布帖。</div></div></div></div></div>
+<div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://www.philoai.com/model">看原网页 ↗</a></p></div><div></div><div><div><h1>Gleam 1.0 &amp; Halo 1.0 · Philo AI</h1></div><div><h2>Two models for digital life.</h2></div><div><p>Two real-time interactive video models, developed toward digital life.</p></div><div><div><div><table><thead><tr><th>Model</th><th>Gleam 1.0 Lightweight</th><th>Halo 1.0 Full-capability</th></tr></thead><tbody><tr><td>Key strength</td><td>Faster responses</td><td>Higher visual quality</td></tr><tr><td>Suited to</td><td>Small movements in half-body or full-body shots</td><td>Complex actions, large movements through a scene and object interaction</td></tr><tr><td>Relative price</td><td>Lower</td><td>Higher</td></tr></tbody></table></div></div></div><div><h3>Measurement notes</h3></div><div><p>Capability figuresNative 720p output, continuous interaction and approximately 500 ms model first-frame latency are measured in their respective test configurations. These figures describe those configurations and are not separate specifications for Gleam and Halo.Timing definitionsModel first-frame latency, end-of-input response timing and DiT segment compute measure different stages of the pipeline. The measured Halo configuration records response p50 1.0 s / p95 1.3 s and 562 ms of DiT compute per 0.7 s generated segment; neither measurement is interchangeable with first-frame latency.</p></div><div><h2>Core capabilities</h2></div><div><p>A character that responds naturally and turns spoken requests into visible action.</p></div><div><div><div><table><thead><tr><th>Real-time interaction</th><th>Lifelike performance</th></tr></thead><tbody><tr><td><strong>Live response</strong>Respond to new input within an ongoing video conversation.</td><td><strong>Precise expression</strong>Natural facial detail and lifelike presence.</td></tr><tr><td><strong>Instruction following</strong>Turn spoken requests into stable, everyday body actions.</td><td><strong>Full-body movement</strong>Full-body motion and free movement within a scene.</td></tr><tr><td><strong>Object interaction</strong>Handle objects precisely and naturally during the exchange.</td><td><strong>Character continuity</strong>Consistent character, clothing and environment through actions.</td></tr></tbody></table></div></div></div><div><p>720pNative-resolution outputContinuousOngoing interaction; duration and stability depend on the evaluated configuration≈ 500 msModel first-frame latency; not end-to-end call latency</p></div><div><p>These figures describe their respective tested configurations and timing definitions; they are not separate specifications for Gleam and Halo. Read measurement notes.</p></div><div><p>Select a capability above to open its illustration and explanation below.</p></div><div><h3>Explore capabilities</h3></div><div><p>Full-body interaction</p></div><div><h3>A request becomes a movement.</h3></div><div><figure><img src="https://www.philoai.com/assets/model/illustrations/capability-body-v2.webp" alt="Charcoal study of a woman turning mid-step, with an earlier stance faintly drawn beside her." style="max-width:100%;height:auto;border-radius:8px;" /><figcaption>Concept illustration</figcaption></figure></div><div><p>A character can turn, change posture and move through a scene in response to spoken requests. Its body becomes part of the exchange.</p></div><div><p>Gleam favors smaller movements in half-body or full-body shots. Halo supports more complex actions and larger movement through the scene.</p></div><div><p>How generation carries an action forward</p></div><div><p>Natural object interaction</p></div><div><h3>The scene becomes part of the exchange.</h3></div><div><figure><img src="https://www.philoai.com/assets/model/illustrations/capability-objects-v2.webp" alt="Charcoal drawing of a woman carefully holding a ceramic cup, with attention to the contact between fingers and object." style="max-width:100%;height:auto;border-radius:8px;" /><figcaption>Concept illustration</figcaption></figure></div><div><p>An object can become something to reach for, hold, show or put down. Speech and visible action can refer to the same thing in the character’s surroundings.</p></div><div><p>Halo is suited to richer object interaction. Evaluation tasks examine handling, placement and changes in object state.</p></div><div><p>How intent becomes a planned action</p></div><div><p>Nuanced expression</p></div><div><h3>A reply carries a feeling.</h3></div><div><figure><img src="https://www.philoai.com/assets/model/illustrations/capability-expression-v2.webp" alt="Charcoal portrait capturing an attentive gaze and a subtle smile." style="max-width:100%;height:auto;border-radius:8px;" /><figcaption>Concept illustration</figcaption></figure></div><div><p>A glance, a pause, a smile or a shift in posture can give a spoken response its tone. Voice and visual expression work together within the conversation.</p></div><div><p>Expression is assessed separately from action correctness and conversation continuity.</p></div><div><p>How context shapes the next response</p></div><div><p>Sustained, stable interaction</p></div><div><h3>The next exchange has a history.</h3></div><div><figure><img src="https://www.philoai.com/assets/model/illustrations/capability-continuity-v2.webp" alt="Three charcoal studies of the same woman listening, considering and smiling." style="max-width:100%;height:auto;border-radius:8px;" /><figcaption>Concept illustration</figcaption></figure></div><div><p>The character, clothing and surroundings are carried forward as the exchange continues, while new input can change the next response.</p></div><div><p>Streaming generation carries the interaction forward, while contextual understanding connects each response to what came before. Continuity is evaluated across character appearance, actions and scene state.</p></div><div><p>Why generated history matters</p></div><div><h2>Evaluating interaction, as it unfolds.</h2></div><div><p>We designed an evaluation framework specifically for real-time interaction: how a character responds when someone speaks, interrupts, changes a request or brings earlier context back. It examines speech, visible behavior and the state carried into the next exchange together.</p></div><div><p>The timeline is a worked test specification, not a measured run; segment lengths do not encode measured durations. Results below use the stated scoring criteria. <a href="https://www.philoai.com/research/evaluating-interaction#framework">Read the evaluation research</a>.</p></div><div><p>201 test cases were assessed across 29 general dimensions. A subset of 81 cases also received a separate 27-item full-body assessment.</p></div><div><p>Each percentage is the share of cases meeting the named baseline criterion. A case receives multiple judgments; these are not independent trials or the success rate of an entire conversation. The long-conversation measure combines audio-video coordination and consistency; it is not a duration guarantee.</p></div><div><p>These system-level results evaluate generation, conversation, memory and delivery together. They come from Philo’s internal assessment and apply to the evaluated system configuration, rather than separate Gleam or Halo model scores.</p></div><div><p>Internal observations using the same criterion definitions, with unequal samples and different character and product configurations. Tasks and coverage were not matched. These differences are descriptive, not a controlled model ranking or evidence of statistical significance.</p></div><div><h3>Capability boundaries.</h3></div><div><p>Complex action sequences and changing scene state require separate evaluation. These results show where the assessed system was less reliable.</p></div><div><p>Action order &amp; conditions<strong>16.4%</strong>33 / 201 cases · general assessmentScene &amp; world continuity<strong>23.4%</strong>47 / 201 cases · general assessment</p></div><div><p>Both are general-assessment baseline criteria. Full-body instruction following met its separate criterion in 31 of 81 cases (38.3%); the general pick-up, presentation and placement criterion was met in 100 of 201 cases (49.8%). These results describe the original assessed system and rubric, not a guarantee for every interaction.</p></div><div><p><a href="https://www.philoai.com/research/evaluating-interaction#method-notes">Read the methods and full evaluation discussion</a></p></div><div><h2>The technology behind the model</h2></div><div><p>Philo pairs two complementary parts to support this continuous experience: a video generation model (L1) and a cognitive and interaction system (L2). L1 generates the AI's visible form, actions and surroundings; L2 interprets input, maintains context and plans what it should do next.</p></div><div><ol><li><strong>Your input</strong>Text, voice or visual input</li><li><strong>L2 · Cognition</strong>Interpret context and plan a response</li><li><strong>L1 · Generation</strong>Render voice, expression and action</li><li><strong>The shared scene</strong>The next exchange starts here</li></ol></div><div><h3>L1 gives the AI a body that can act within a scene.</h3></div><div><p>The video model generates facial expressions, body movement and interactions with objects. During the interaction, a user can ask the AI to walk to the bar or put on sunglasses, shaping what it does next. Consistent appearance and smooth transitions between actions are essential to that experience. Delivering that experience requires real-time responsiveness, efficient sustained operation, and cognition that keeps conversation and action coherent.</p></div><div><h3>From intent to coordinated action.</h3></div><div><p>Within the cognitive system (L2), an action-planning component called the AI director translates a user's intent into coordinated directions for movement, objects and scene presentation. These directions guide L1's generation of the visible action. Together, the two layers connect what the AI understands with what people see it do.</p></div><div><figure><img src="https://www.philoai.com/assets/model/architecture/l2-functional-architecture.svg" alt="L2 functional architecture: Anima coordinates the interaction frontend and context engine. The Director coordinates performance, camera, story, music, prompt compilation and orchestration, with playback and frame feedback. L1 generates video synchronized with sound." style="max-width:100%;height:auto;border-radius:8px;" /><figcaption>L2 functional architecture.<a href="https://www.philoai.com/assets/model/architecture/l2-functional-architecture.svg">Open full diagram</a></figcaption></figure></div><div><h2>Experiments &amp; results</h2></div><div><p>Measurements of generation, delivery and interaction, with their individual evaluation conditions.</p></div><div><p>Decoding latencyResource efficiencyTurn-takingIn-session context</p></div><div><h3>Response timing &amp; measurement scope</h3></div><div><p>Halo response time · p50 1.0 s / p95 1.3 s</p></div><div><p>DiT compute time · 562 ms per 0.7 s of generated content</p></div><div><p>Response time is measured from the end of user input to the character’s corresponding reaction. DiT compute time covers a 0.7-second generated segment, not the full response pipeline.</p></div><div><h3>Real-time responsiveness begins with generation.</h3></div><div><p>Philo uses few-step distillation to train the video model (L1) to produce each video segment in fewer rounds of refinement, reducing denoising from 50 steps to 4 per segment. A second adaptation allows generation to continue as updated instructions arrive, so new requests can guide subsequent speech and actions. The output then passes through decoding and delivery to become playable video.</p></div><div><p>Philo's progressive decoding also reduces the wait after the first frame is ready. In one evaluation, the median waiting time fell from 303 milliseconds to 98 milliseconds, a 67.7% reduction.</p></div><div><p>Median waiting time after the first frame is ready: 303 to 98 ms, a 67.7% reduction in the reported progressive-decoding evaluation. This measures a decoding wait, rather than full input-to-response latency.</p></div><div><h3>Sustained interaction needs a workable resource footprint.</h3></div><div><p>Philo reuses computation, reduces repeated processing and manages retained history. In a separate decoding experiment, median full-video readiness time fell from 475 to 395 milliseconds, while the decoding process's GPU memory usage declined from 35.4 to 29.5 GiB. Together, these optimizations make sustained video interaction more efficient to run.</p></div><div><p>Distinct reported measurements: 50 to 4 denoising steps per segment; median full-video readiness from 475 to 395 ms in a separate decoding experiment; decoding-process GPU memory from 35.4 to 29.5 GiB.</p></div><div><h3>L2 coordinates conversation, context and action.</h3></div><div><p>For conversation, the cognitive and interaction system (L2) must distinguish a genuine interruption from encouragement to continue and decide when to yield. In a replay evaluation using a pool of 198 overlapping-speech segments, stopping for genuine interruptions improved from 83.1% to 97.7%. A separate research replay experiment tested returning to the original topic after an interjected question, with correct continuation improving from 46% to 99%. The continuation result describes the research configuration, rather than a measurement of the released models.</p></div><div><p>Two separate replay evaluations: genuine-interruption stopping from 83.1% to 97.7%, using a pool of 198 overlapping-speech segments; correct topic continuation from 46% to 99% in a research-configuration comparison.</p></div><div><h3>Earlier context can shape a later response.</h3></div><div><p>Context maintenance keeps earlier information relevant to later responses, including user requirements, the AI's persona and the scene state. In a targeted test, a user mentioned a mango allergy in turn 2 and requested a summer dessert in turn 18. Constraint violations fell from 9 out of 10 runs to 0 out of 10. This case shows how a requirement introduced earlier in the same session can shape a much later response.</p></div><div><p>One targeted scenario, with 10 runs per condition: a constraint introduced in turn 2 is tested again in turn 18. Violations fell from 9/10 to 0/10. This is an in-session context example.</p></div><div><h2>Step into an encounter.</h2></div><div><p>Rainy Lane explores what it feels like to meet characters in a shared world. Enter the street, discover a place and begin an exchange.</p></div><div><figure><img src="https://www.philoai.com/assets/experience/encounters/embedded-artwork-street-40cd7ed6481d.png" alt="A painted rainy street, with a warmly lit café and small shops opening onto the pavement." style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p><a href="https://www.philoai.com/experience"><strong>Rainy Lane</strong>A street of stories. An invitation to meet.Enter Experience</a></p></div><div><p>Experience is a separate interactive environment, not an evaluation result. Calls use the access and model configuration available to the signed-in account.</p></div><div><p><a href="https://www.philoai.com/research">Explore the research</a></p></div><div><h2>Build with Philo.</h2></div><div><p>For integration and partnership enquiries, contact Philo with the application you are building and the interactions it needs to support.</p></div></div>
+</div></div><div><div>
+<div><span>↑ 正文结束</span></div>
+<div><div>✓ 本篇全文免费开放</div><p>读完还有疑问？会员每天能问小互 30 次，每句带出处；还有一份按你口味挑好的每日 AI 日报。</p><div><a>成为会员 $59/年</a><a>按月 $6.99</a></div><p>7 天内不满意全额退 · <a>看会员能多什么 →</a></p></div>
+<div>
+👍 这篇讲明白了
+分享
+<a href="https://www.philoai.com/model">阅读原文 ↗</a>
+</div>
+<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
+</div></div></div>
+</div></div></body></html>]]></content:encoded>
+</item>
+<item>
+<title>【日报】Google 发布 Gemini 4 Live 与 Live Translate：首音压到 0.39 秒，能看画面主动开口 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/gemini-4-live/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:gemini-4-live</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:14 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 又快又聪明，这次是怎么兼得的？ 02 开着摄像头，它怎么知道啥时候闭嘴、啥时候开口？ 03 实时同传，真的能跟上正常聊天节奏吗？ 04 声音够不够自然？怎么防声音被滥用？ 05 装进眼镜和写代码工具，长什么样？ 06 现在去哪用？开发接入要花多少钱？ AI 解读 / 产品发布 · 12-03 · 约 9 分钟 · 作者 Google Google 发布 Gemini 4 Liv</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 3 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Google 发布 Gemini 4 Live 与 Live Translate：首音压到 0.39 秒，能看画面主动开口 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/gemini-4-live/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>又快又聪明，这次是怎么兼得的？</span></a><a><span>02</span><span>开着摄像头，它怎么知道啥时候闭嘴、啥时候开口？</span></a><a><span>03</span><span>实时同传，真的能跟上正常聊天节奏吗？</span></a><a><span>04</span><span>声音够不够自然？怎么防声音被滥用？</span></a><a><span>05</span><span>装进眼镜和写代码工具，长什么样？</span></a><a><span>06</span><span>现在去哪用？开发接入要花多少钱？</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>产品发布</a><i>·</i>12-03<i>·</i>约 9 分钟<i>·</i>作者 Google</div><h1>Google 发布 Gemini 4 Live 与 Live Translate：首音压到 0.39 秒，能看画面主动开口</h1><p>反应快就办不了复杂事、同传总慢半拍、开着摄像头只会问一句答一句——Google 用两款实时语音模型一次补齐这三块短板，12 月 2 日起陆续进手机、眼镜和开发工具。</p><div><div>正文原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>Google</span><span>12-03 · 约 9 分钟</span><span>⚑ 产品发布</span></div></div></div>
+<div><div><div><figure><img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/A2A__S2ST_Bundle__blog_header__light__static_.png" alt="Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 主视觉" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><strong>一分钟速览</strong><ul><li>Gemini 4 Live 首音延迟 0.39 秒（比上代快 3 倍多），可按需调思考档位并后台并行调工具，Tau Voice v2 达 79.6%。</li><li>主动视频上线后，模型平时安静不打扰、画面出现变化才开口；两项流式视频主动交互评测断层领先。</li><li>Gemini 4 Live Translate 覆盖 70+ 语种，起译从 3.20 秒压到 1.83 秒，自带回声抑制，API 综合约 0.0368 美元/分钟。</li></ul><div><div><figure><img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/A2A__S2ST_Bundle__blog_header__light__static_.png" alt="Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 主视觉" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><p>Google 发布了两款新的实时音频模型：<strong>Gemini 4 Live</strong> 和 <strong>Gemini 4 Live Translate</strong>（模型卡里统称 Gemini 4 Audio，底座基于 Gemini 3 Pro，并扩展了 Gemini 4 Hydrogen 的能力，支持最高 128K token 上下文和 64K token 输出）。前者负责实时语音加视频对话，后者专攻 70 多种语言的实时语音同传。</p><p>实时语音 AI 用起来一直有三个很劝退的老毛病：碰到要查资料、办业务的复杂问题，模型要么反应快但答非所问，要么动脑子想一秒多、留你在电话那头听冷场或反复的“嗯、好的请稍等”；做实时同传时，经常要干等三秒多才听到第一句译文，手机外放还容易把自己翻出来的声音录进去反复套娃；开着摄像头聊天时，它也只能问一句答一句，画面变了不会自己出声提醒。</p><p>这一代就是奔着把这三件事同时补齐去的：</p><ul>
+<li><strong>开口快了 3 倍多：</strong>Gemini 4 Live 首音延迟降到 0.39 秒，比上一代 Gemini 3.8 Live 的 1.18 秒快出一大截。</li>
+<li><strong>思考深度可调：</strong>简单闲聊走快车道，复杂任务切到高档思考，后台多步调工具时还能边聊边办。</li>
+<li><strong>会看时机主动开口：</strong>新增主动视频（Proactive Video），平时安静看着摄像头或屏幕，画面出现关键变化才提醒。</li>
+<li><strong>同传起译砍近一半：</strong>Gemini 4 Live Translate 覆盖 70 多种语言，起译等待从 3.20 秒降到 1.83 秒，并加强了自动回声抑制。</li>
+<li><strong>声音库大扩容：</strong>开发端直接提供 2,000 多个预设声音，支持品牌声音复刻，Gemini App 也多了多国本地口音。</li>
+</ul><h2>又快又聪明，这次是怎么兼得的？</h2><p>做语音 Agent 的人以前都在做取舍。把模型做得轻、反应快，一旦遇到查订单、核对退改政策、协调行程这种多步骤任务，准确率就往下掉；把模型换成会深度推理的大档位，开口前又得憋上一秒多，对话节奏立刻碎掉。</p><p>Gemini 4 Live 的解法是两条腿一起走。一方面把默认首音延迟压到了 <strong>0.39 秒</strong>，接近真人接话的停顿；另一方面开放了可调思考档位，让开发者按场景决定要多深的推理。更关键的是后台并行机制：当你的要求触发了多步工具调用，它不会死等所有接口返回才出声，而是先立刻接住话头、继续自然聊天，后台同步把活干完。</p><div><div>
+<div>
+<div>0.39 秒 vs 1.18 秒：对话节奏体感对比</div>
+<div>按实测首音延迟比例模拟（总时长 3.6 秒窗口）</div>
+</div>
+<div>
+<div>
+复杂任务（需后台调工具）
+日常问答（直接回应）
+</div>
+重播节奏
+</div>
+<div>
+<div>
+<span>Gemini 4 Live（高档思考）</span>
+<span>0.39 秒开口 · 后台并行办完</span>
+</div>
+<div>
+<div>0.39s</div>
+<div>立刻接话并同步反馈结果</div>
+<div></div>
+</div>
+<div>
+<div>后台并行调工具（查订单·核政策）</div>
+</div>
+</div>
+<div>
+<div>
+<span>上一代 Gemini 3.8 Live</span>
+<span>1.18 秒冷场 · 等接口再回答</span>
+</div>
+<div>
+<div>1.18s 沉默</div>
+<div>等待工具…</div>
+<div>才开始说结果</div>
+<div></div>
+</div>
+<div>
+<div>串行等接口</div>
+</div>
+</div>
+<div>
+<span>0.0s（你说完）</span>
+<span>1.2s</span>
+<span>2.4s</span>
+<span>3.6s</span>
+</div>
+<div>点击上方“重播节奏”可按真实时间比例感受停顿差异；切换到“日常问答”可看单轮直答的首音差距。</div>
+</div></div><p>把速度和任务完成率摊在评测表里看，取舍会更清楚。在 Big Bench Audio 上，Gemini 4 Live 高档思考的首音延迟是 0.39 秒，比 Gemini 3.8 Live（1.18 秒）、Gemini 3.8 Live Extended Thinking（1.35 秒）、OpenAI GPT-Live-1 Sol（1.24 秒）和 Astra（1.34 秒）都快了一大截。在考验多步语音办事能力的 Tau Voice v2 上，它拿到 <strong>79.6%</strong>，比上一代 Extended Thinking 的 65.1% 涨了 14.5 个百分点，超过 GPT-Live-1 Sol（74.7%）和 Grok Voice 3.0（66.9%）。</p><p>也要老实看另一面：单论 Tau Voice v2 绝对分，Phonic 1.1（87.1%）、Phonic 1（85.6%）和 GPT-Live-1 Astra（80.4%）排在它前面；单论首音极速，Krafton 的 Raon Speech Chat 做到了 0.04 秒。Gemini 4 Live 真正占优的地方，是把“0.39 秒级速度”和“接近满分的语音推理准确率”同时装进了一个模型，站上了速度—推理的帕累托前沿。</p><div><div>
+<div>
+<div>Gemini 4 Live 三项核心评测（可切换原图）</div>
+<div>Big Bench Audio · Tau Voice v2</div>
+</div>
+<div>
+<div>
+<div>0.39s</div>
+<div>首音延迟（上代 1.18s）</div>
+</div>
+<div>
+<div>79.6%</div>
+<div>Tau Voice v2（上代 65.1%）</div>
+</div>
+<div>
+<div>3x+</div>
+<div>较上代提速幅度</div>
+</div>
+</div>
+<div>
+首音延迟
+推理 vs 速度前沿
+Tau Voice v2 办事准确率
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/A2A_Gemini_4_Live__benchmark__AA.height-605.webp" alt="AA Time to First Audio 首音延迟对比图" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>Big Bench Audio 首音延迟（越低越好）：Gemini 4 Live（High）为 0.39s，明显快于 Deepslate Opal（0.44s）、Eleven Realtime v1 Max（0.57s）、Grok Voice 3.0（0.81s）以及超过 1.1 秒的上一代与 GPT-Live-1 系列。</div>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/Gemini-audio-a2a-benchmark-light.height-605.webp" alt="AA Speech Reasoning vs Speed 语音推理与速度前沿图" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>越靠左上越好（快且准）：Gemini 4 Live（High）处在最左上角前沿位置，既保持近 100% 的 Big Bench Audio 推理准确率，又把响应压在 0.4 秒以内。</div>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/A2A_Gemini_4_Live__benchmark__Ta.height-605.webp" alt="Tau Voice v2 任务完成准确率评测图" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>Tau Voice v2 准确率（越高越好）：Gemini 4 Live 拿到 79.6%，较 Gemini 3.8 Live Extended Thinking（65.1%）跃升明显，略低于 GPT-Live-1 Astra（80.4%）及 Phonic 1/1.1（85.6% / 87.1%）。</div>
+</div>
+</div></div><div><a>
+<div>延伸对比 · 上一代实时语音</div>
+<div>边想边说的实时语音大模型：Google 发布 Gemini 3.8 Live 与 Extended Thinking，把实时语音推向多步骤推理</div>
+<div>对照看上一代如何把低延迟与多步思考拆成两档，更能看懂这一代把两者合二为一的价值。</div>
+</a></div><h2>开着摄像头，它怎么知道啥时候闭嘴、啥时候开口？</h2><p>给语音助手加上摄像头并不新鲜，但以前的交互一直很别扭：你不问，它就永远闭嘴；要让它持续盯着看，又怕它变成念经的话痨，什么废话都往外蹦。</p><p>Gemini 4 Live 新增的<strong>主动视频（Proactive Video）</strong>，解决的就是“判断时机”这件事。开着摄像头或共享屏幕时，模型会持续看画面但默认保持安静，只有画面里出现真正值得提醒的变化，才自己开口插话。</p><div><div>
+<div>
+<div>主动视频「安静 → 察觉 → 开口」决策流</div>
+<div>持续观察视频流，只在关键变化时打断</div>
+</div>
+<div>
+<div>
+<span>1 · 常规画面：保持安静</span>
+<div>盯帧不出声</div>
+<div>你正常干活、走路或写代码时，过滤无关画面变动，不制造噪音。</div>
+</div>
+<div>
+<span>2 · 关键事件：立刻捕捉</span>
+<div>识别新进入或异常变化</div>
+<div>比如地上掉了块布、手里拿起新衣物，或操作步骤走偏。</div>
+</div>
+<div>
+<span>3 · 恰当时机：主动提醒</span>
+<div>不用再问，直接开口</div>
+<div>用一句简短语音给出视觉指引，说完继续静默观察。</div>
+</div>
+</div>
+<div>主动视频目前已在 Google AI Studio 提供开关，并在 Gemini Live API 开放预览。</div>
+</div></div><p>最能说明这种能力实用价值的，是视障辅助应用 <strong>Aira</strong>。Aira 原本靠人工视觉解说员通过实时视频帮视障用户看路、找东西，现在正用 Gemini 4 Live 的主动视频做原型测试：摄像头扫过房间，它能主动描述周围环境、发现地上掉落的布、辨认进入画面的衣物，不需要用户每走两步就重新发问。在 Google AI Studio 的开发场景里，它也能在你操作时保持安静，直到真正需要视觉指导时才开口。</p><div><div>
+<div>
+<div>主动视频实录演示（2 段可切换）</div>
+<div>静音自动播，点右下角喇叭可开声音</div>
+</div>
+<div>
+Aira 视障辅助原型（79s）
+AI Studio 干活时安静等待（122s）
+</div>
+<div>
+<div>
+<div><span></span><span></span></div>
+</div>
+<div>Aira 主动视频原型：实时描述环境、发现地上掉落的布、识别进入画面的衣物，全程无需反复提问。</div>
+</div>
+<div>
+<div>
+<div><span></span><span></span></div>
+</div>
+<div>Google AI Studio 主动视频演示：用户专注操作时模型保持安静，只在需要视觉提示时主动开口。</div>
+</div>
+</div></div><p>两项专门测“该不该开口”的公开基准上，Gemini 4 Live 拉开了明显差距。在覆盖 250 段视频的 <strong>OmniInteract</strong> 上，它拿到 <strong>0.620</strong>（第二名 MiniCPM-o 4.5 为 0.368，Aura 0.363，Qwen3.5-Omni Flash RT 0.323）；在 <strong>ProactiveVideoQA</strong>（评估占全集 82.7% 轮次的 WEB 与 EGO 子集）上拿到 <strong>49.8</strong>，明显高于 TML-Interaction-Small（33.5）和 Higgs Realtime Duplex（31.9）。</p><div><div>
+<div>
+<div>主动视频两项公开评测（可切换原图）</div>
+<div>OmniInteract · ProactiveVideoQA</div>
+</div>
+<div>
+OmniInteract（0.620）
+ProactiveVideoQA（49.8）
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/A2A_Gemini_4_Live__benchmark__Om.webp" alt="OmniInteract 主动视频对话评测图" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>OmniInteract 衡量流式音视频对话中的主动性（越高越好）：Gemini 4 Live（High）得 0.620，大幅领先同类流式模型。</div>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/A2A_Gemini_4_Live__benchmark__Pr.webp" alt="ProactiveVideoQA 实时主动视频问答评测图" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>ProactiveVideoQA 衡量基于指令的关键时刻主动回答（<a>[email&#160;protected]</a>，越高越好）：Gemini 4 Live（High）得 49.8，领先第二名 16.3 分。</div>
+</div>
+</div></div><p>除了“看懂画面”，它还能反过来给画面加料。在未来几周面向全球推送的 <strong>Search Live</strong> 里，你用语音提问，Gemini 4 Live 一边用声音回答，一边在屏幕上实时生成配合对话的图文卡片——比如商品参数对比、周边地点结果或分步操作指南，边聊边扫一眼屏幕就能抓重点，还能顺手点开网页链接。</p><div><div>
+<div>
+<div>Search Live：语音回答同步弹出实时图文卡片</div>
+<div>73 秒实录</div>
+</div>
+<div>
+<div><span></span><span></span></div>
+</div>
+<div>在 Search Live 里直接开口问，屏幕同步生成针对当前问题的视觉卡片与步骤，无需打断语音对话。</div>
+</div></div><h2>实时同传，真的能跟上正常聊天节奏吗？</h2><p>同声传译难就难在“既要快、又要准、还要像原声”。以前不少实时翻译模型，对方说完一大截才憋出译文，听的人早就跟不上对话节奏了。<strong>Gemini 4 Live Translate</strong> 支持 70 多种语言，最直观的变化是把起译等待时间砍掉近一半——从上一代 Gemini 3.5 Live Translate 的 <strong>3.20 秒</strong>压到了 <strong>1.83 秒</strong>。</p><p>用来自 FLORAS、ACL 60/60 和 MCIF 的 1,500 段语音、12 个语言对做横向测试，几个主流同传模型各自的取舍一目了然：Gemini 4 Live Translate <strong>开口最快</strong>（1.83 秒，比 Qwen 3.8 LiveTranslate 的 3.41 秒和 OpenAI GPT-Live-1 的 6.23 秒快很多），<strong>最像原声说话人</strong>（WavLM 相似度 0.24，全场第一），中途声音稳定性（0.70）也并列第一。翻译质量（S2S AutoMQM 0.64）比上代 0.54 涨了一大截，紧贴第一名 Qwen 3.8 LiveTranslate 的 0.66，而且全程持续滞后（S2S YAAL 4.81 秒）比 Qwen 3.8 的 6.96 秒和 GPT-Live-1 的 7.24 秒少了两秒多。</p><div><div>
+<div>
+<div>实时同传五模型对比：快、准、像原声</div>
+<div>1,500 段语音 · 12 个语言对实测</div>
+</div>
+<div>
+<div>
+<div>
+<span>等多久才听到第一句（Start Offset）</span>
+<span>越短越好 · 单位：秒</span>
+</div>
+<div>
+<div><span>Gemini 4 Live</span><div><div></div></div><span>1.83s</span></div>
+<div><span>GPT-RT-Trans</span><div><div></div></div><span>2.72s</span></div>
+<div><span>Gemini 3.5 Live</span><div><div></div></div><span>3.20s</span></div>
+<div><span>Qwen 3.8 Live</span><div><div></div></div><span>3.41s</span></div>
+<div><span>GPT-Live-1</span><div><div></div></div><span>6.23s</span></div>
+</div>
+</div>
+<div>
+<div>
+<span>翻得准不准、顺不顺（S2S AutoMQM）</span>
+<span>越高越好 · 0 至 1</span>
+</div>
+<div>
+<div><span>Qwen 3.8 Live</span><div><div></div></div><span>0.66</span></div>
+<div><span>Gemini 4 Live</span><div><div></div></div><span>0.64</span></div>
+<div><span>GPT-Live-1</span><div><div></div></div><span>0.63</span></div>
+<div><span>Gemini 3.5 Live</span><div><div></div></div><span>0.54</span></div>
+</div>
+</div>
+<div>
+<div>
+<span>译文像不像原说话人声音（WavLM 相似度）</span>
+<span>越高越好 · -1 至 1</span>
+</div>
+<div>
+<div><span>Gemini 4 Live</span><div><div></div></div><span>0.24</span></div>
+<div><span>Gemini 3.5 Live</span><div><div></div></div><span>0.20</span></div>
+<div><span>GPT-RT-Trans</span><div><div></div></div><span>0.12</span></div>
+<div><span>GPT-Live-1</span><div><div></div></div><span>0.06</span></div>
+<div><span>Qwen 3.8 Live</span><div><div></div></div><span>0.03</span></div>
+</div>
+</div>
+</div>
+<div>
+六维完整成绩表
+质量 vs 起译等待
+质量 vs 持续滞后
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/gemini-4-live-translate__benchma.height-605.webp" alt="Gemini 4 Live Translate 六项指标完整评测表" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>六项指标一览：声音自然度（UTMOSv2）Qwen 3.8 以 3.23 略高，Gemini 4 Live Translate 为 3.08；声音一致性两者与上代同为 0.70。</div>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/S2ST_Gemini_4_Live_Translate__be.height-605.webp" alt="翻译质量与起译等待时间散点图" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>越靠左上越好：Gemini 4 Live Translate（1.83s, 0.64）以最快的起步速度拿到接近顶级的翻译质量。</div>
+</div>
+<div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/S2ST_Gemini_4_Live_Translate__be.height-605-2.webp" alt="翻译质量与持续流式滞后散点图" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>越靠左上越好：全程逐词滞后（S2S YAAL）上，Gemini 4 Live Translate 为 4.81s，在高质量区间里滞后最短。</div>
+</div>
+</div></div><p>面对语序差异很大的语言对（比如英语翻印地语），这一代的准确率也有提升。更实用的是改进了<strong>自动回声抑制</strong>：用手机外放，或者戴着智能眼镜跟老外面对面聊天时，麦克风不容易把刚播出去的译文声音再录回来二次翻译，免提同传顺畅得多。</p><div><div>
+<div>
+<div>实时同传实景演示（2 段可切换）</div>
+<div>手机游船导览 · 智能眼镜面对面</div>
+</div>
+<div>
+Google Translate 英译印地语（28s）
+智能眼镜面对面同传（20s）
+</div>
+<div>
+<div>
+<div><span></span><span></span></div>
+</div>
+<div>芝加哥河游船导览实测：Google Translate App 将日常英语实时译为印地语。</div>
+</div>
+<div>
+<div>
+<div><span></span><span></span></div>
+</div>
+<div>Google 智能眼镜面对面同传演示：结合自动回声抑制，免提直接听译。</div>
+</div>
+</div></div><div><a>
+<div>延伸对比 · 同场竞品</div>
+<div>阿里巴巴发布 Qwen3.8-LiveTranslate实时语音翻译模型：实时同传，而且能区分多位说话人</div>
+<div>上面评测表里翻译质量拿 0.66 的对手，看看它的多说话人区分、架构和 API 价格。</div>
+</a></div><h2>声音够不够自然？怎么防声音被滥用？</h2><p>对做产品的团队来说，以前接语音 API 经常就那几个熟面孔声音，换个应用听起来像同一个人。现在 Google AI Studio 和 Gemini Live API 里，Gemini 4 Live 和 Gemini 4 Live Translate 都直接配了<strong>超过 2,000 个生产级预设声音</strong>，可以现场试听，也可以在 API 里直接指定音色和风格。</p><p>需要品牌专属声线的团队，只要是 Gemini API 的 <strong>Tier 3 项目</strong>，还能用 Gemini 4 Live 的<strong>自定义声音复刻</strong>。为了防冒用，复刻必须过口头同意验证和安全护栏。普通用户在 Gemini App 里也能挑到带本地口音的新声音，覆盖美国、英国、印度、印度尼西亚、韩国和巴西。同时，两款模型输出的每一段音频，底层都嵌入了人耳听不出的 <strong>SynthID</strong> 水印，方便后续识别是否为 AI 生成语音。</p><div><div>
+<div>
+<div>声音库与本地口音演示（2 段可切换）</div>
+<div>Gemini App 本地口音 · AI Studio 声音客服实战</div>
+</div>
+<div>
+Gemini App 本地口音新声音（42s）
+AI Studio 选声音：光纤路由器客服（51s）
+</div>
+<div>
+<div>
+<div><span></span><span></span></div>
+</div>
+<div>Gemini App 新增美、英、印、印尼、韩、巴西等地的本地口音新声音，在语音选择器里直接切换试听。</div>
+</div>
+<div>
+<div>
+<div><span></span><span></span></div>
+</div>
+<div>在 Google AI Studio 里选用预设声音，演示语音 Agent 处理光纤路由器断网排查的真实客服对话。</div>
+</div>
+</div></div><h2>装进眼镜和写代码工具，长什么样？</h2><p>除了手机 App，Google 把这两款模型塞进了两个最吃“免提实时交互”的场景：<strong>智能眼镜</strong>和<strong>开发工具 Antigravity</strong>。</p><p><strong>12 月 10 日上架的 Google 智能眼镜（现已开放预售）：</strong>同时装了这两款模型。对着活动海报问一句“我那天有空吗”，或随口把缺的东西加进购物清单，由 Gemini 4 Live 负责看画面加语音回应；在首尔市场跟摊主聊价、跟着外语导游逛景点，则由 Gemini 4 Live Translate 负责免提实时同传（智能眼镜同传首发美国和韩国）。</p><div><div>
+<div>
+<div>Google 智能眼镜：免提看画面 + 语音助手</div>
+<div>5.5 秒实录</div>
+</div>
+<div>
+<div><span></span><span></span></div>
+</div>
+<div>戴着智能眼镜直接开口提问，Gemini 4 Live 结合第一视角摄像头实时回答。</div>
+</div></div><p><strong>Antigravity 原生语音模式：</strong>桌面端和命令行（CLI）都能直接开口头脑风暴、启动跨文件任务和排错。因为后台 Agent 跑任务时对话不断线，你可以实时听进度播报、随时插嘴改方向，常规步骤口头说一声“同意”就行；碰到删文件、改配置这类高风险动作，系统仍会拦下来要求手点确认。</p><div><div>
+<div>
+<div>Antigravity 原生语音模式演示（YouTube）</div>
+<div>点击封面就地播放</div>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-4-live/youtube-9Y-bOQkXh-I-poster.jpg" alt="Antigravity 原生语音模式 YouTube 视频封面" style="max-width:100%;height:auto;border-radius:8px;" />
+<span>
+</span>
+<span>点击就地播放</span>
+</div>
+<div>
+<span>Antigravity 桌面端与 CLI 免提语音协作演示，支持任务中途打断纠偏。</span>
+<a href="https://www.youtube.com/watch?v=9Y-bOQkXh-I">去 YouTube 观看 ↗</a>
+</div>
+</div></div><h2>现在去哪用？开发接入要花多少钱？</h2><p>两款模型从 12 月 2 日起分批上线，免费试用和按量付费都给了明确入口。普通人打开手机里的 Gemini App 和 Google Translate 就能先摸到；开发者在 Google AI Studio 里有免费额度可直接试玩（免费层数据会用于改进产品，付费层不会），也可以通过 LiveKit、Agora、Stream 等实时音视频和电话平台，把低延迟语音 Agent 或同传直接接到现有电话线、网页和视频流里。</p><div><div>
+<div>
+<div>全场景入口与 API 每分钟账单速查</div>
+<div>按普通人 / 开发者切换</div>
+</div>
+<div>
+普通人去哪用
+开发者入口 &amp; API 价格
+</div>
+<div>
+<div>
+<div>
+<div>Gemini 4 Live · 12 月 2 日起推送</div>
+<div>Gemini App &amp; Search Live</div>
+<div>Gemini App 已上线新版实时语音与多国本地口音；Search Live 未来几周全球推送，支持边说边出图文卡片。</div>
+</div>
+<div>
+<div>Gemini 4 Live Translate · 12 月 2 日起推送</div>
+<div>Google Translate &amp; Meet</div>
+<div>Android / iOS 版 Google Translate 全球推送，配任意耳机可听 70+ 语种同传；Google Meet 面向合资格 Google AI 与 Workspace 订阅者升级。</div>
+</div>
+<div>
+<div>双模型合体 · 12 月 10 日上架</div>
+<div>Google 智能眼镜</div>
+<div>现已开放预售，同时搭载相机语音助手与实时同传（眼镜同传首发美国与韩国）。</div>
+</div>
+<div>
+<div>开发工具 · 预览开放</div>
+<div>Antigravity 语音模式</div>
+<div>桌面端与 CLI 直接免提写代码、听进度、插嘴纠偏，高风险操作仍需手点确认。</div>
+</div>
+</div>
+</div>
+<div>
+<div><table>
+<thead>
+<tr>
+<th>模型（Paid Tier）</th>
+<th>输入单价</th>
+<th>输出单价</th>
+<th>按分钟参考</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Gemini 4 Live</strong><br /><code>gemini-4-live</code></td>
+<td>音频 $3.00 / 1M<br />图/视频 $1.00 / 1M<br />文本 $0.75 / 1M</td>
+<td>音频 $12.00 / 1M<br />文本 $4.50 / 1M<br />（含思考 token）</td>
+<td><strong>音频输入 $0.005/分</strong><br /><strong>音频输出 $0.018/分</strong><br />图/视频 $0.002/分</td>
+</tr>
+<tr>
+<td><strong>Gemini 4 Live Translate</strong><br /><code>gemini-4-live-translate</code></td>
+<td>音频 $3.50 / 1M</td>
+<td>音频 $21.00 / 1M</td>
+<td>输入 $0.0053/分<br />输出 $0.0315/分<br /><strong>综合约 $0.0368/分</strong></td>
+</tr>
+</tbody>
+</table></div>
+<div>免费层在 Google AI Studio 均可试用；Live API 走有状态 WebSocket（16kHz PCM 输入、24kHz PCM 输出，视频帧 ≤1FPS），支持 LiveKit、Agora、Stream、Pipecat 等生态接入；企业版 Gemini for business 即将上线。</div>
+</div>
+</div></div><div><a>
+<div>延伸阅读 · Gemini 4 家族底座</div>
+<div>Google 发布 Gemini 4 Hydrogen：比 3.8 Flash 还快 2.5 倍，编程得分从 18.2% 涨到 57%</div>
+<div>Gemini 4 Audio 扩展了 Hydrogen 的能力，想看 Gemini 4 系列主打“快和省”的一档表现可补这篇。</div>
+</a></div></div><div><div><div>来源</div><div><span>Introducing Gemini 4 Live and Gemini 4 Live Translate</span><span>Google<span>·</span>2026-12-02<span>·</span><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://deepmind.google/models/model-cards/gemini-4-audio">Gemini 4 Audio Model Card</a><span>·</span><a href="https://ai.google.dev/gemini-api/docs/pricing">Gemini Developer API Pricing</a><span>·</span><a href="https://ai.google.dev/gemini-api/docs/live-api">Gemini Live API Overview</a></div></div><div><div>本站说明</div><div>全部评测数据、演示视频与定价取自 Google 官方发布页、Gemini 4 Audio Model Card 及 Gemini Developer API 文档。</div></div></div></div></div>
+<div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate">看原网页 ↗</a></p></div><div></div><div><div><h1>Introducing Gemini 4 Live and Gemini 4 Live Translate</h1></div><div><p>Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.</p></div><div><p>Dec 02, 2026</p></div><div><p>|</p></div><div><p>15 min read</p></div><div><p>Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.</p></div><div><hr /></div><div><p>Bo Li</p></div><div><p>Principal Research Scientist</p></div><div><p>Evan Crew</p></div><div><p>Member of Technical Staff, On behalf of the Gemini Audio Team</p></div><div><hr /></div><div><figure><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__li.width-200.format-webp.webp" alt="Text reading: Introducing Gemini 4 Live &amp;amp; Gemini 4 Live Translate" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p>Today we're announcing Gemini 4 Live and Gemini 4 Live Translate. Building on the capabilities of <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/">Gemini 3.8 Live</a> and <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/">Gemini 3.5 Live Translate</a>, these new models deliver even faster and more natural real-time interactions.</p></div><div><p>This generation cuts latency sharply, making real-time conversations and live speech translation feel more immediate. We’ve also added more than 2,000 preset voices for developers in Google AI Studio and the Gemini Live API. Each model is tailored to a different real-time need:</p></div><div><ul><li><strong>Gemini 4 Live:</strong> Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion. It also adds custom voice replication and proactive video for developers, and real-time visual responses.</li><li><strong>Gemini 4 Live Translate:</strong> Cuts initial live translation start time nearly in half across more than 70 languages, with higher overall translation accuracy, and automatic echo reduction for clearer playback on speakers and wearables.</li></ul></div><div><p>Both models are rolling out in<a href="https://aistudio.google.com/live">Google AI Studio</a> and the<a href="https://ai.google.dev/gemini-api/docs/live-api">Gemini Live API</a>. They are coming soon to<a href="https://cloud.google.com/ai">Gemini for business</a> and our newly announced<a href="https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/">intelligent eyewear with Gemini built-in</a>. Gemini 4 Live is already available in<a href="https://antigravity.google/">Antigravity</a> and the Gemini app, and is rolling out in Search. Gemini 4 Live Translate is rolling out in Google Translate and Google Meet.</p></div><div><h2>Faster, higher-quality conversations</h2></div><div><p>Voice agents usually force a tradeoff. Fast models struggle with complex requests, while smarter models leave callers waiting in awkward silence — or listening to repetitive fillers — while they look up an order, check a policy, or coordinate a booking.</p></div><div><p>Gemini 4 Live bridges this gap by pairing speed with strong reasoning and task competition. It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds (from over a second in our previous generation). Plus, developers can also now adjust their thinking levels to match the situation, keeping responses faster for simple turns and turning up thinking levels for harder tasks. When a request requires multi-step tool calls behind the scenes, the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel. At high thinking, Gemini 4 Live sits on the Pareto frontier of speed and reasoning quality. It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live), so agents can finish complex tasks reliably without slowing down the conversation.</p></div><div><h2>Smoother translation, at the pace of live conversation</h2></div><div><p>Gemini 4 Live Translate brings accurate, live speech translation even closer to the rhythm of everyday conversation. Building on our<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/">previous model</a>, Gemini 4 Live Translate cuts initial translation latency nearly in half. By reducing wait times from over three seconds to under two seconds, it allows listeners to easily stay in step with the speaker.</p></div><div><p>Great live translation is more than just about speed, it's about balancing three things at once: getting the words right, sounding natural, and keeping pace as someone speaks. Achieving this in real time is a difficult technical challenge that usually forces a tradeoff between speed and quality. To see how leading streaming models handle these tradeoffs, we ran automated benchmarks across 1,500 speech segments spanning 12 language pairs from<a href="https://doi.org/10.1109/SLT61566.2024.10832167">FLORAS</a>,<a href="https://aclanthology.org/2023.iwslt-1.2/">ACL 60/60</a>, and<a href="https://arxiv.org/abs/2507.19634">MCIF</a>.</p></div><div><p>Across these benchmarks, Gemini 4 Live Translate sits on the pareto frontier of translation quality and latency among evaluated models - with the fastest start time, natural voice quality, the highest speaker similarity, and consistent voice output.</p></div><div><p>How to read the metrics: S2S AutoMQM scores translation accuracy and fluency. For voice quality, UTMOSv2 measures naturalness, WavLM Similarity measures how closely the output matches the original speaker's voice, and WavLM Consistency checks for mid-session voice drift. For latency, Start Offset is the initial wait before translation begins, and S2S YAAL is the ongoing word-level lag behind the speaker.</p></div><div><p>Gemini 4 Live Translate improves overall translation accuracy, including on pairs with significantly different sentence structures like English and Hindi, where differences in word order can make translation tricky.</p></div><div><p>Hear how Gemini 4 Live Translate translates everyday English into Hindi in the Google Translate app.</p></div><div><p>Live translation is also more reliable when you're listening out loud or having a face-to-face conversation. Improved echo handling helps keep the model from picking up and re-translating its own speaker audio, making hands-free use smoother on phones and our recently announced <a href="https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/">intelligent eyewear</a>.</p></div><div><h2>Richer voice libraries with more than 2,000 expressive voices</h2></div><div><p>For developers in Google AI Studio and the Gemini Live API, we're bringing more than 2,000 production-ready voices to both Gemini 4 Live and Gemini 4 Live Translate. Developers can browse and select a preset voice in AI Studio — or specify one directly in the API — to fit the style and tone of their product</p></div><div><p>For teams building with Gemini 4 Live who have a signature brand voice, custom voice replication is also available to <a href="https://aistudio.google.com/docs/rate-limits">Tier 3 projects</a> in the Gemini API, backed by verbal consent verification and safety guardrails.</p></div><div><p>Browse and audition over 2,000 expressive voices in Google AI Studio.</p></div><div><p>In the Gemini app, Gemini 4 Live also brings new voices with local accents from the U.S., U.K., India, Indonesia, South Korea, and Brazil. Users can switch voices directly in the Gemini voice picker to converse in a voice that sounds closer to home.</p></div><div><p>Try out new voices in the Gemini app and pick the voice that speaks to you.</p></div><div><h2>Smarter voice agents that see the world and speak up when it changes</h2></div><div><p>Natural conversation extends to vision. With proactive video, Gemini 4 Live can analyze a live camera or screen feed and speak up when the scene changes. Available via a toggle in<a href="https://aistudio.google.com/live">Google AI Studio</a> and in preview in the Gemini Live API, it lets developers build real-time assistants that can step in at the right moment without waiting to be asked.</p></div><div><p>This is critical for <a href="https://aira.io/">Aira</a>, whose Aira Explorer app connects people who are blind or have low vision with trained human visual interpreters over live video. Aira is testing a proactive video prototype with trusted testers alongside its human team. It follows a live camera feed and calls out new details as they enter the frame without requiring re-prompts.</p></div><div><p>When proactive video is enabled, Gemini 4 Live achieves industry-leading performance on public benchmarks designed to evaluate when to speak without unnecessary interruptions. <a href="https://arxiv.org/abs/2605.26485">OmniInteract</a> tests the model's ability to use Q&amp;A-style interactions about incoming streaming video. While <a href="https://arxiv.org/abs/2507.09313">ProactiveVideoQA</a> tests instruction-following-based moment retrieval. On both benchmarks, Gemini 4 Live leads among reported scores of streaming-capable systems.</p></div><div><h2>Bring live audio across Google</h2></div><div><p>In<a href="https://blog.google/products-and-platforms/products/search/search-live-global-expansion/">Search Live</a>, Gemini 4 Live brings multimodal output to voice conversations. Rolling out globally over the coming weeks, this update will provide glanceable visual responses generated in real time alongside the audio response. The on-screen text and visuals are tailored based on the user’s question so they can quickly reference helpful information, like product comparisons, local results, or step-by-step instructions, while continuing their back-and-forth conversation and exploring helpful links to the web.</p></div><div><p>Ask questions out loud with Search Live and get a real-time audio response paired with visual responses on screen.</p></div><div><p>In <a href="https://antigravity.google/">Antigravity</a>, Gemini 4 Live powers native voice mode across the desktop app and CLI. This allows developers to brainstorm ideas, kick off multi-file tasks, and debug issues entirely hands free. Because conversation stays responsive while agents work in the background, you can hear live progress updates, interrupt mid-task to steer, and verbally approve routine steps. High-impact actions, meanwhile, still require a click. Developers can also add the same real-time voice layer to their own agents with the Gemini Live API.</p></div><div><figure><div></div></figure></div><div><p>Plan code changes, steer updates, and verbally approve agent permissions in real time with voice mode in Google Antigravity.</p></div><div><p>Gemini 4 Live and Gemini 4 Live Translate also come together on our new<a href="https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/">intelligent eyewear with Gemini built-in</a>, launching December 10. Gemini 4 Live enables on-demand camera-and-voice assistance when you ask about the world around you, like checking your calendar against an event poster or adding an item to your grocery list. Gemini 4 Live Translate brings fast, high-quality translations to the eyewear. Whether you're listening to a vendor at a market in Seoul or following a local tour guide in another language, you can hear what's being said translated in real time, hands-free.</p></div><div><p>Gemini 4 Live Translate is also upgrading live speech translation across Google Translate and Google Meet. In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages in nearly half the time — with more natural, everyday phrasing. In Google Meet, eligible Google AI subscribers and eligible Workspace customers get lower-latency, more accurate speech translation directly inside multilingual calls, helping global teams collaborate without losing the flow of conversation.</p></div><div><h2>Building with Gemini 4 Live and Live Translate: early results from partners and developers</h2></div><div><p>Through the Gemini Live API and Gemini for business, real-time voice and telephony platforms — including LiveKit, Agora, and Stream — make it straightforward to connect low-latency voice agents and live speech translation to existing phone lines, web apps, and live video streams.</p></div><div><p>See what developers are saying about building with Gemini 4 Live and Gemini 4 Live Translate.</p></div><div><h2>Safer building at scale</h2></div><div><p>Every audio stream from Gemini 4 Live and Gemini 4 Live Translate carries an imperceptible <a href="https://deepmind.google/science/synthid/">SynthID</a> watermark so AI-generated speech stays detectable. For more details on evaluations, custom voice safeguards, and safety testing, review the <a href="https://deepmind.google/models/model-cards/gemini-4-audio">model card</a>.</p></div><div><h2>Start using our latest Gemini Audio models</h2></div><div><p><strong>Gemini 4 Live</strong> is rolling out starting today:</p></div><div><ul><li><strong>For everyone:</strong> In Gemini Live in the Gemini app, Search Live, and <a href="https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/">intelligent eyewear</a> (available for pre-order now, on shelves on December 10).</li><li><strong>For developers:</strong> In preview in<a href="https://antigravity.google/">Antigravity</a>,<a href="https://aistudio.google.com/live">Google AI Studio</a>, and the<a href="https://ai.google.dev/gemini-api/docs/live-api">Gemini Live API</a>. Custom voice replication is available to Tier 3 projects in the Gemini API.</li><li><strong>For enterprises</strong>: Coming soon in <a href="https://cloud.google.com/ai">Gemini for business</a> via API.</li></ul></div><div><p><strong>Gemini 4 Live Translate</strong> is rolling out starting today:</p></div><div><ul><li><strong>For everyone:</strong> Globally in the Google Translate app on <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.translate&amp;amp;hl=en_GB">Android</a> and <a href="https://apps.apple.com/us/app/google-translate/id414706506">iOS</a> (works with any headphones), on intelligent eyewear (launching initially in the U.S. and Korea), and in <a href="https://support.google.com/meet/answer/16221730?hl=en&amp;amp;co=GENIE.Platform%3DAndroid#zippy=">Google Meet</a> speech translation for eligible Google AI subscribers.</li><li><strong>For developers:</strong> Via the Gemini Live API and in <a href="https://aistudio.google.com/">Google AI Studio</a>.</li><li><strong>For enterprises:</strong> Coming soon in <a href="https://cloud.google.com/ai">Gemini for business</a> via API, and in <a href="https://support.google.com/meet/answer/16221730?hl=en&amp;amp;co=GENIE.Platform%3DAndroid#zippy=">Google Meet</a> speech translation for eligible Workspace subscribers.</li></ul></div></div>
+</div></div><div><div>
+<div><span>↑ 正文结束</span></div>
+<div><div>✓ 本篇全文免费开放</div><p>读完还有疑问？会员每天能问小互 30 次，每句带出处；还有一份按你口味挑好的每日 AI 日报。</p><div><a>成为会员 $59/年</a><a>按月 $6.99</a></div><p>7 天内不满意全额退 · <a>看会员能多什么 →</a></p></div>
+<div>
+👍 这篇讲明白了
+分享
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate">阅读原文 ↗</a>
+</div>
+<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
+</div></div></div>
+</div></div></body></html>]]></content:encoded>
+</item>
+<item>
+<title>【日报】把 Claude Code 和 Codex 编成一队干活：多 Agent 调度器的四层底层设计 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/multi-agent-orchestrator-scratch/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:multi-agent-orchestrator-scratch</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:14 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 所属专题 所属专题 Agent 工程与软件工厂 → 本页目录 01 一个工具就能切多家模型，为什么还要再造一层调度器？ 02 怎么让单干的 AI 知道自己能喊别人帮忙？ 03 两个 AI 没法直接对话，活派出去后怎么沟通？ 04 程序崩了或工人卡死，怎么保住现场不乱套？ 05 同一个对话里来回切模型，怎么不丢记忆、不重花钱？ 06 把四层拼起来：一套多 Agent 调度器的完整骨架 AI 解读</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 3 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">把 Claude Code 和 Codex 编成一队干活：多 Agent 调度器的四层底层设计 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/multi-agent-orchestrator-scratch/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div><div>所属专题</div><span>所属专题</span><a>Agent 工程与软件工厂 →</a></div><div>本页目录</div><a><span>01</span><span>一个工具就能切多家模型，为什么还要再造一层调度器？</span></a><a><span>02</span><span>怎么让单干的 AI 知道自己能喊别人帮忙？</span></a><a><span>03</span><span>两个 AI 没法直接对话，活派出去后怎么沟通？</span></a><a><span>04</span><span>程序崩了或工人卡死，怎么保住现场不乱套？</span></a><a><span>05</span><span>同一个对话里来回切模型，怎么不丢记忆、不重花钱？</span></a><a><span>06</span><span>把四层拼起来：一套多 Agent 调度器的完整骨架</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>深度</a><i>·</i>12-03<i>·</i>约 9 分钟<i>·</i>作者 Erwin Wu</div><h1>把 Claude Code 和 Codex 编成一队干活：多 Agent 调度器的四层底层设计</h1><p>同时开两家编程 Agent 很爽，但真正卡住工程落地的从来不是提示词——而是怎么发指令、怎么传话、崩了不丢活、切模型不失忆。</p><div><div>正文原文</div>收起播客 ⌃☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>Erwin Wu</span><span>12-03 · 约 9 分钟</span><span>⚑ 方法教程</span></div></div><div><div><div><div><span>🎧 听播客版</span>1×<span><span>0:00</span> / <span>--:--</span></span></div><div><div></div></div></div></div><div><div><span><span>0:00</span> / <span>--:--</span></span><div><div></div></div>1×</div></div></div></div>
+<div><div><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/multi-agent-orchestrator-scratch/HYOsD2GaQAAEDec.jpg" alt="多 Agent 调度器串联 Claude Code 与 Codex 的总览示意图" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption>把 Claude Code 和 Codex 拉到同一张桌子上协作，调度层要同时扛下能力注入、消息传递、状态持久化和上下文交接四件事。</figcaption>
+</figure></div><strong>一分钟速览</strong><ul><li>留住原厂工具才发挥得出最强实力：调度器不取代 Claude Code 或 Codex，而是把各自隔离的原生操作台编成一支队伍。</li><li>多 Agent 协作正从「总管传话」转向「各自有信箱」：卡壳时原地暂停、收回复再唤醒，连原厂工具也在往这条路靠。</li><li>切回旧模型不必重算全量 token：把用户总账和各家原厂会话拆成两本账，只补发漏掉的几轮对话，就能保住缓存和文件记忆。</li></ul><div><p>把不同厂商的编程 Agent 放在同一个工作区里并肩干活，用起来很爽。但真要把 Claude Code 和 Codex 请到同一张桌子上，让人头疼的几乎都不是提示词，而是实打实的系统工程问题。</p><p>Erwin Wu 此前在阿里、Shopee 和华为做过开发，如今在香港理工大学设计学院攻读人机交互博士，自己也写过把 Claude Code、Codex 和 Git 进度汇在一起的桌面工具 AI Developer Dashboard。最近他把 T3 Code 和 Orca 这两款多 Agent 编排工具从底到顶拆了一遍，倒推出一套从零搭调度器的工程蓝图——不写模板代码，只讲每一层的目标和取舍。</p><h2>一个工具就能切多家模型，为什么还要再造一层调度器？</h2><p>在聊架构之前，必须先把两个经常被混为一谈的东西拆开：<strong>原生操作台（Agent Harness）</strong>和<strong>调度工具（Orchestration Tool）</strong>。</p><p>Claude Code 和 Codex 这类官方工具，本质上是模型专属的原生操作台——它们在模型外面包了一整套工具链、提示词格式和干活循环。想把一个模型的实力榨干，用它原厂的操作台通常是最稳妥的选择，因为模型出厂前就是专门针对这套工具格式和循环做过后训练的。</p><p>有人会问：像 OpenCode、DeepSeek Harness 这样的工具，不也能同时接好几家模型、让大家在同一个工作区里干活吗？能，但这依然发生在<strong>同一个操作台内部</strong>——所有模型共用同一套工具和上下文，实现起来相对直接。</p><p>T3 Code 和 Orca 站在更高一层。它们不打算取代底层的 Claude Code 或 Codex，而是把这些彼此隔离、互不知情的原厂操作台包装成一支队伍。<strong>调度工具存在的唯一理由，就是解决跨操作台协作的难题。</strong></p><div><div>
+<div>
+<span>架构边界</span>
+<p>单操作台切模型 vs 跨操作台组队</p>
+</div>
+<div>
+<div>
+<div>
+<span>单操作台多模型</span>
+<span>相对简单</span>
+</div>
+<div>
+<div>同一个操作台（如 OpenCode）</div>
+<div>
+<div>模型 A</div>
+<div>模型 B</div>
+</div>
+<div>共用同一套工具链、文件记忆与干活循环</div>
+</div>
+<div>大家住在同一间屋子里，工具和上下文天然互通，但未必能发挥出各家原厂调优后的全部实力。</div>
+</div>
+<div>
+<div>
+<span>跨操作台调度器</span>
+<span>真正难点</span>
+</div>
+<div>
+<strong>上层调度器（T3 Code / Orca）</strong>
+<span>负责能力注入 · 传话 · 容错 · 交接</span>
+</div>
+<div>
+<span>↓</span>
+<span>↓</span>
+</div>
+<div>
+<div>
+<strong>Claude Code</strong>
+<span>原厂工具箱</span>
+</div>
+<div></div>
+<div>
+<strong>Codex</strong>
+<span>原厂工具箱</span>
+</div>
+</div>
+<div>各自关在自己的房间里、没有直连通道，全靠上层调度器把它们捏合成一支团队。</div>
+</div>
+</div>
+<p>左边是「换大脑不换身子」，右边是「把两个带原厂装备的独立工人拉来配合」。</p>
+</div></div>
+</div></div></body></html>]]></content:encoded>
+</item>
+<item>
+<title>【日报】Claude Code 的13 种用法：不写一行代码，批量读合同、剪视频、自建并自测 CRM · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/claude-code-13-tips-non-coders/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:claude-code-13-tips-non-coders</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:14 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 所属专题 所属专题 Claude Code 实战进阶 → 本页目录 01 它和普通 Claude 聊天到底差在哪 02 活太大、步骤太碎，怎么放手让它跑 03 不会写长提示词，怎么让它听懂人话 04 天天重度用，怎么保持稳当不乱套 05 13 个用法背后是同一件事 AI 解读 / AI 实操 · 12-03 · 约 12 分钟 · 作者 Ruben Hassid Claude Code 的13</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 3 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Claude Code 的13 种用法：不写一行代码，批量读合同、剪视频、自建并自测 CRM · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/claude-code-13-tips-non-coders/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div><div>所属专题</div><span>所属专题</span><a>Claude Code 实战进阶 →</a></div><div>本页目录</div><a><span>01</span><span>它和普通 Claude 聊天到底差在哪</span></a><a><span>02</span><span>活太大、步骤太碎，怎么放手让它跑</span></a><a><span>03</span><span>不会写长提示词，怎么让它听懂人话</span></a><a><span>04</span><span>天天重度用，怎么保持稳当不乱套</span></a><a><span>05</span><span>13 个用法背后是同一件事</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>AI 实操</a><i>·</i>12-03<i>·</i>约 12 分钟<i>·</i>作者 Ruben Hassid</div><h1>Claude Code 的13 种用法：不写一行代码，批量读合同、剪视频、自建并自测 CRM</h1><p>名字里带「Code」，真正决定用不用得好的，是你懂不懂自己那行活。</p><div><div>正文原文</div>收起播客 ⌃☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>Ruben Hassid</span><span>12-03 · 约 12 分钟</span><span>⚑ 方法教程</span></div></div><div><div><div><div><span>🎧 听播客版</span>1×<span><span>0:00</span> / <span>--:--</span></span></div><div><div></div></div></div></div><div><div><span><span>0:00</span> / <span>--:--</span></span><div><div></div></div>1×</div></div></div></div>
+<div><div><strong>一分钟速览</strong><ul><li>它和聊天版最大的区别：直接进你电脑的文件夹干活，做完还会自己检查，不用你来回复制粘贴。</li><li>大活有三档放手方式：Auto 免得步步点同意，/goal 定好终点让它干到达标，ultracode 派一队 Claude 分头干。</li><li>不会写长提示词也没关系：让它出选择题问你，常用流程装成技能，一个词就能调出来。</li></ul><div><img src="https://pic.xiaohu.ai/jiedu-media/claude-code-13-tips-non-coders/social/zh-4bb0e4bbc829.png" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></div><div><p>读完这篇，你可以把 Claude 从一个只会出主意的聊天框，换成能直接进你电脑文件夹干活的助理：一次读完几百份合同填进表格，把一整个文件夹的视频统一转码、裁竖屏、配字幕，搭一个替掉付费软件的客户管理系统，或者每天早上 8 点自动扫一遍行业爆款、写好当天简报。全程不用写一行代码。</p><p>这套用法来自 Ruben Hassid。他是英文 AI 教程通讯 <i>How to AI</i> 的主理人，每周二、周五把自己的电脑屏幕摆出来，一步步教人用 AI。他自己不会编程，但每天开着 Claude Code 干 4 小时活，下面 13 个用法是他给每个还停留在聊天版的人的入门清单。</p><p>适合谁：已经在用 Claude 聊天，手上有一堆文件和重复活儿的经理、运营、做内容的人。要准备的东西不多：装好 Claude 桌面版，切到 Code 标签页，选一个本地文件夹，就能开始。</p><h3>为什么不会代码也能用</h3><p>很多人被名字里的「Code」劝退。Anthropic 分析过约 40 万次 Claude Code 会话，结论正好相反：决定成败的是你对自己那行活懂多少，不是会不会编程。在改动了代码的会话里，管理岗拿到「有凭据的成功」（不光是判断做成了，还有测试通过、提交了成果或用户明确确认这类硬证据）的比例约 37%，比软件和数学类职业的 34% 还略高；十个最大的职业，和工程师的差距都在 7 个百分点以内。</p><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/claude-code-13-tips-non-coders/HYbQkvQaEAA_i51.jpg" alt="按职业看代码任务成功率的柱状图，管理岗有凭据成功 37%，软件与数学 34%" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption>按职业看代码类会话的成功率。每条最深的一段是「有凭据的成功」，往右依次是「判定成功」和「至少部分成功」。</figcaption>
+<p>注意：37% 是<b>成功率</b>，不是用户里管理岗占 37%。用户增长最快的非技术职业是管理、销售和法律三类，那是另一组数字。</p>
+</figure></div>
+</div></div></body></html>]]></content:encoded>
+</item>
 <item>
 <title>【日报】Dan Fein 公开 Claude 调教提示词：从改稿记录自动总结个人品味，过盲测才写入 Skill · XiaoHu.AI</title>
 <link>https://xiaohu.ai/article/claude-projects-learn-taste/</link>
@@ -84654,960 +86035,6 @@ const agentTask = {
 </div>
 </div>
 </div>
-</div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】Ideogram 4.5：让 AI 连续改图，少动你没要求改的地方 主打“高精度局部编辑”与“超强一致性”的图像编辑模型</title>
-<link>https://best.xiaohu.ai/article/ideogram-4-5/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:ideogram-4-5</guid>
-<pubDate>Fri, 02 Oct 2026 12:01:10 +0000</pubDate>
-<description>连续换色、改文字、换场景，为什么越改越容易糊、偏色或丢细节？Ideogram 4.5 把重点放在改准目标、保住其余画面，并让修改能接着累积。</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 2 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Ideogram 4.5：让 AI 连续改图，少动你没要求改的地方 主打“高精度局部编辑”与“超强一致性”的图像编辑模型</h1>
-<div style="margin-bottom:16px;"><a href="https://best.xiaohu.ai/article/ideogram-4-5/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><div>正文一页纸</div><div><div><h1>Ideogram 4.5：让 AI 连续改图，少动你没要求改的地方 主打“高精度局部编辑”与“超强一致性”的图像编辑模型</h1><p>连续换色、改文字、换场景，为什么越改越容易糊、偏色或丢细节？Ideogram 4.5 把重点放在改准目标、保住其余画面，并让修改能接着累积。</p><strong>一分钟速览</strong><ul><li>Ideogram 发布了 4.5 图像编辑模型，主打高精度局部修改：改准指定位置，尽量保留画面其他部分。</li><li>连续多轮改图时，重点减少偏色、细节走样和异常纹理，让上一轮已经满意的结果保留下来。</li><li>支持换色调光、改图中文字、产品换场景、老照片修复等；大图可裁出局部编辑，再拼回高清原图。</li></ul><div><h2>核心痛点与主打卖点：多轮编辑不“糊”、不“崩”</h2>
-<p>你已经选好一张商品图，先把产品换成红色，再换背景，最后调光线。每一步单独看都不难，可改到第三、第四轮，按钮开始走样，金属表面多了脏纹，连原本满意的颜色也偏了。你要改的地方改好了，没要求改的地方却越来越不像原图。</p>
-<p>这种“画质漂移”不只是清晰度下降，还包括位置、颜色和表面质感的变化：</p>
-<ul>
-<li><strong>像素位移</strong>：原来的边缘或细节位置发生了轻微移动。比如按钮轮廓、衣服接缝的位置变了，即使图片看着仍然清楚，也已经不是原来的形状。</li>
-<li><strong>颜色漂移</strong>：没要求换色的部分也跟着偏色。只改商品颜色，背景却更黄了，人物肤色也变了。</li>
-<li><strong>纹理伪影</strong>：模型生成了原图里没有、看起来又不自然的表面细节。比如皮肤多出奇怪的斑块，布料纹路扭曲，金属表面出现脏污般的杂纹。“伪”指这些细节是错误生成的；“纹理”指它们影响的是皮肤、布料、金属等表面的质感。</li>
-</ul>
-<p><strong>为什么连续改几次，问题会越来越明显？</strong> 因为下一轮通常接着修改上一轮的结果。第一轮多出的杂纹、偏掉的颜色，已经进入了第二轮的底图；下一轮如果没有纠正它们，还可能继续产生新的偏差。于是你不仅在累积想要的修改，也可能在累积不想要的错误。最后即使商品、人物还在，原来的形状、质感和配色也逐渐丢了。</p>
-<p>Ideogram 4.5 是一款主打<strong>高精度局部编辑与多轮一致性</strong>的图像编辑模型。Ideogram 对它的核心承诺，是消除这种逐轮堆积的伪影：改准你指定的目标，尽量保住其余画面，让下一轮能接着上一轮的成果做下去。比如先给烤面包机换色，再换旁边的水果，后一次修改仍要沿用前一次已经确定的机身颜色、按钮与镀铬细节。</p>
-<p>精确编辑会把<strong>未被本轮修改实质影响的像素直接复制到结果中</strong>。这些区域沿用输入图的像素，减少了重新生成带来的偏色和纹理变化。<a href="https://developer.ideogram.ai/ideogram-api/api-overview">API 文档</a></p>
-<p>“高精度”关注这一轮有没有改准、有没有误伤周围；“一致性”关注连续几轮之后，同一件商品或同一个人物还能不能保持原有特征。两者一起，才让改图从“每次重新试一张”，变成“沿着同一张图逐步完成”。</p>
-<p>模型已在 Ideogram 平台、API 和首发合作伙伴上线。开放权重仍是即将推出的预告，尚未给出具体日期。</p>
-<h2>连改多轮之后，图还能不能继续用？</h2>
-<p>下面这段 Ideogram 提供的对比视频，用相同提示词连续编辑 14 轮，比较 Ideogram 4.5 Medium、GPT Image 2.5 Sunburst High、Nano Banana Pro 和 Nano Banana 2。</p>
-<figure><figcaption>Ideogram 多轮编辑对比：相同提示词，14 轮修改。视频没有音轨。</figcaption></figure>
-<p>同一位女性先后换衣服颜色、唇色、头发与背景，再换成白裙。这里要看的，不只是每一步有没有完成换色，而是改到后面，人物面貌、服饰质感和整体色调还能不能继续沿用。</p>
-<p>视频中，Ideogram 一侧的画面较稳定，对比模型的后期结果出现了更明显的颜色和纹理变化。这也是多轮一致性的实际价值：每次修改之后，减少重新修补那些已经做好的细节。</p>
-<h2>局部缩放编辑：大图只改一个包，为什么要先裁一块？</h2>
-<p>一张两千多万像素的秀场照片，只想给模特手里的包换个颜色。如果先把整张图缩小再编辑，衣料、发丝和远处观众的细节也会被一起缩掉；改完再放大，并不能自动找回原图的所有细节。</p>
-<p><strong>Zoom Editing 的办法，是只把需要改的那一块交给模型：裁出手袋所在区域 → 修改裁片 → 拼回高分辨率原图。</strong> 大部分未编辑区域继续使用原图，不必跟着缩小或重新生成。</p>
-<p>难点在裁片的边缘。假如换包的颜色时，连边缘的衣服纹路、阴影或背景也变了，这块图拼回去就可能出现错位或接缝。保住这些边缘细节，才能让改好的局部与周围自然衔接。</p>
-<p>下面这张秀场照片的原图为 <strong>4,016 × 6,016 像素、约 24.2 MP</strong>，编辑目标是把浅蓝绿色手袋换成酒红色。</p>
-<div><h4>手袋改色：看局部，保住整张图</h4><div><figure><img /><figcaption>原图局部：浅蓝绿色手袋</figcaption></figure><figure><img /><figcaption>修改后局部：酒红色手袋</figcaption></figure></div><p>图：Ideogram 官方示例。</p></div>
-<p>修改完成后，手袋所在的裁片回到原位，整张照片继续沿用原图的 24.2 MP 尺寸与其他区域的细节。</p>
-<h2>精确修改，还是重新生成？先选对编辑入口</h2>
-<p>Ideogram 4.5 提供两个端点，适合不同的修改目标：</p>
-<div><table>
-<thead>
-<tr>
-<th>入口</th>
-<th>适合做什么</th>
-<th>输出怎么处理</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Precise Edit（精确编辑）</strong></td>
-<td>给同一件商品换色、改招牌文字，继续沿用既有画面</td>
-<td>保留未受编辑影响的像素，通常按输入图的宽高返回结果</td>
-</tr>
-<tr>
-<td><strong>Generate＋Edit（生成＋编辑）</strong></td>
-<td>从文字生成新图，或上传图片再重新组织画面</td>
-<td>可以选择输出尺寸；传入图片时也能进行编辑</td>
-</tr>
-</tbody>
-</table></div>
-<p>精确编辑还可以用<strong>蒙版</strong>圈定修改范围：黑色区域表示要改，白色区域表示保留。参考图则可以提供商品、材质或画风依据，最多四张；使用蒙版时最多三张。<a href="https://developer.ideogram.ai/api-reference/images/precise-edit/ideogram-4-5">精确编辑 API</a></p>
-<p>图片超过接口支持的尺寸时，会先按比例缩小。要保留超大原图的细节，可以只裁出需要修改的区域，编辑后再拼回原图。</p>
-<p>四档质量模式支持原生 2K 输出。2K 说的是模型的生成规格；要保留一张更大的原图，可以采用前面的裁片编辑与拼回流程。</p>
-<h2>十类案例，分别能帮你改什么？</h2>
-<p>这些编辑任务要保留的东西并不相同：有的要保留原来的商品，有的要保留文字，有的要保留空间结构，还有的只借用画风。先分清你想保住什么，才能理解这些能力的用途。</p>
-<h3>1. 色彩与光影（Color and lighting）</h3>
-<p>以<strong>保留物体造型与空间位置</strong>为编辑目标，对局部颜色、表面材质和照明进行连续编辑。</p>
-<p>改光线并不是给整张图叠一层暖色滤镜。光源方向或时段变了，阴影、反射和高光也应该跟着更新；这些是让场景可信的必要变化。需要保住的是商品的形状、位置与构图，而不是把所有光影都冻结。</p>
-<ul>
-<li><strong>跑鞋电商图（Knit running shoes）</strong>：
-<ul>
-<li>初始珊瑚红针织鞋➔ 换板岩蓝鞋面➔ 白色中底换半透明生胶大底➔ 换柔和淡紫背景纸➔ 切换午后左侧暖金自然光拉长阴影。</li>
-</ul>
-</li>
-<li><strong>鹅卵石音箱（Pebble speaker）</strong>：
-<ul>
-<li>米色布艺音箱置于反光水面，金属环上带有品牌文字；</li>
-<li>换赤陶深色布料（标志与金属环保留）➔ 换落日橙背景➔ 转为“蓝调时刻”（Blue Hour），水面泛起冷调暮色，铜圈倒影泛出暖光。</li>
-</ul>
-</li>
-<li><strong>意式咖啡机（Espresso machine）</strong>：薄荷绿烤漆换樱桃红；赤陶拱门背景换深蓝摩洛哥泽利吉瓷砖（Zellige）；在滴水盘旁增添两块杏仁脆饼；变换傍晚西斜光影。</li>
-<li><strong>祖母绿式切工单钻戒指（Emerald-cut solitaire）</strong>：手部佩戴的金色爪镶钻戒；先将戒托换成银色；再将中央主钻置换为同等切工比例的深绿祖母绿；最后过渡到暮色深琥珀色阳光。</li>
-<li><strong>保温钢瓶（Steel bottle）</strong>：钴蓝粉末涂层换薄荷绿；漂浮丝绸与背景换色；增加落日硬光与瓶身冰镇冷凝水珠细节。</li>
-</ul>
-<div><h4>跑鞋：每轮只改一个目标</h4><div><figure><img /><figcaption>原图：珊瑚红鞋面</figcaption></figure><figure><img /><figcaption>第4轮：换暖光与阴影</figcaption></figure></div><div>查看过程 原图：珊瑚红鞋面第1轮：改成蓝鞋面第2轮：换生胶鞋底第3轮：换淡紫背景第4轮：换暖光与阴影上一步下一步</div><p>图：Ideogram 官方示例；原图始终留在左侧，右侧可逐步切换。</p></div>
-<figure><figcaption>换色与重打光的连续过程：咖啡机、戒指、跑鞋和理发店。视频无音轨。</figcaption></figure>
-<h3>2. 文字与排版修改（Text modification）</h3>
-<p>改照片里的字，比在空白画布上打字多了一层要求：新文字还要融入原来的招牌、纸袋或粉笔黑板。换文案时，要同时保留文字的材质、排版和周围场景：</p>
-<ul>
-<li><strong>咖啡品牌包装系统与日文化</strong>：
-<ul>
-<li>从一个空白无标牛皮纸气阀袋起步；</li>
-<li>印制几何无衬线“NORTHBEAN”品牌名与产地规格；</li>
-<li>纸袋升级为哑光黑金烫金字体；</li>
-<li>加入 5 颗烘焙程度刻度圆点；</li>
-<li>增加一杯冒着热气的黑咖啡，再延伸出赤陶色哥伦比亚风味副款；</li>
-<li>将袋上英文说明<strong>转译为日文</strong>，指令要求保留文字风格、层级与布局；</li>
-<li>后续继续生成黑、灰绿、赤陶三袋家族陈列，陈列于咖啡馆木架上，悬挂“¥1,800”牛皮纸标签，最后叠加冬季金色雪花节日限定版。</li>
-</ul>
-</li>
-<li><strong>市场摊位黑板粉笔字更新</strong>：
-<ul>
-<li>原印尼文菜单黑板，价格“CREPES 10K”改成“CREPES 12K”；</li>
-<li>“SALAD BUAH 20K”换为“ES KOPI 15K”；</li>
-<li>进一步将黑板内容翻译为英文，编辑目标包括保留粉笔字风格和原来的现场画面。</li>
-</ul>
-</li>
-<li><strong>快餐网络营销横幅字体改造</strong>：
-<ul>
-<li>原炸鸡块促销 Banner；</li>
-<li>品牌换为虚构的“BUN &amp; BLAZE”；</li>
-<li>促销文案“BUY ONE, GET ONE / FREE”翻译替换为法文“UN ACHETÉ, UN OFFERT / GRATUIT”；</li>
-<li><strong>字体风格置换</strong>：将原本圆润复古的字体整体更换为冷峻现代的几何无衬线字体（如 Futura Bold 大写），指令同时要求保留鸡块与画框。</li>
-</ul>
-</li>
-</ul>
-<div><h4>咖啡包装：从单袋到节日产品家族</h4><div><figure><img /><figcaption>原图：空白牛皮纸袋</figcaption></figure><figure><img /><figcaption>第10轮：加冬季装饰</figcaption></figure></div><div>查看过程 原图：空白牛皮纸袋第1轮：加品牌与产地文字第2轮：改黑袋与金色文字第3轮：加烘焙程度刻度第4轮：加咖啡杯第5轮：改赤陶色与产地第6轮：文字转日文第7轮：扩成三袋家族第8轮：移入咖啡馆第9轮：加价格标签第10轮：加冬季装饰上一步下一步</div><p>图：Ideogram 官方示例；原图始终留在左侧，右侧可逐步切换。</p></div>
-<h3>3. 商业产品摄影（Product photography）</h3>
-<p>同一件商品要做车内、街头、居家和棚拍宣传图，可以沿用产品照片更换背景，同时调整与新场景相配的光影：</p>
-<ul>
-<li><strong>皮质旅行袋换场景（Leather duffel）</strong>：
-<ul>
-<li><strong>放入复古敞篷车后座</strong>：沿用同一个皮包，重新匹配车内场景与光影；</li>
-<li><strong>人物持包场景</strong>：穿驼色大衣的男士手提该皮包行走于车站；</li>
-<li><strong>欧洲古城窗边</strong>：酒店小桌上，窗外是欧洲老城蓝调暮色；</li>
-<li><strong>棚拍场景</strong>：深珊瑚粉背景墙与石台，单束硬窗光投射。</li>
-</ul>
-</li>
-<li><strong>手冲咖啡具套组（Pour-over set）</strong>：陶瓷滤杯与分享壶，先后置于橡木台面、雨天咖啡馆窗边注水动态（带细水流与蒸汽）、居家温馨烛光夜景，以及摄影棚悬浮高饱和动态大片。</li>
-<li><strong>客制化机械键盘（Mechanical keyboard）</strong>：将原背景换为纯白背景；将部分橙色键帽换为深青蓝（要求保留键帽字符与位置）；放置于带鼠标与绿植的桌面；旁边加一杯热咖啡。</li>
-<li><strong>耳饰搭配（Ear stack）</strong>：同一位浅肤色短发女性的耳骨夹与耳圈，从黄金材质换为亮银色；将白色珍珠坠换为大溪地黑珍珠；背景增加春季樱花枝丫光影。</li>
-</ul>
-<p>烤面包机的连续六轮修改尤其直观：薄荷绿机身改红，蓝莓换草莓，迷迭香换果酱，毛巾换红白格，晨光换暖光，最后调整相机角度。每轮指令继续要求沿用上一轮已经确定的商品细节。</p>
-<div><h4>烤面包机：六轮修改怎样累积</h4><div><figure><img /><figcaption>原图：薄荷绿机身与蓝莓</figcaption></figure><figure><img /><figcaption>第6轮：调相机角度</figcaption></figure></div><div>查看过程 原图：薄荷绿机身与蓝莓第1轮：机身改樱桃红第2轮：蓝莓换草莓第3轮：换果酱与抹刀第4轮：换红白格茶巾第5轮：换暖色日光第6轮：调相机角度上一步下一步</div><p>图：Ideogram 官方示例；原图始终留在左侧，右侧可逐步切换。</p></div>
-<h3>4. 室内空间设计（Interior design）</h3>
-<p>室内方案讨论常常只需要先看“换这张沙发会怎样”“墙面改成绿色合不合适”。在保留房间格局与视角的基础上逐步修改，有助于比较软装、材质和照明方案：</p>
-<ul>
-<li><strong>80 年代老旧客厅全面焕新（Living room refresh）</strong>：
-<ul>
-<li>保留原房间大窗与拍摄视角，将发黄墙面刷成暖白，米色地毯换为浅橡木人字拼木地板；</li>
-<li>破旧棕色皮沙发换为现代米白色羊羔绒（Boucle）弧形沙发；</li>
-<li>铺设圆形天然黄麻地毯与低矮洞石茶几；</li>
-<li>碎花厚窗帘换为透光的落地纯白亚麻帘；</li>
-<li>左侧墙面定制浅橡木壁龛书架，茶几上方悬挂和纸灯笼吊灯，转角添置大琴叶榕盆栽，沙发背景墙挂上抽象画。</li>
-</ul>
-</li>
-<li><strong>房间风格逐步变化</strong>：
-<ul>
-<li>房间还可以逐步改成几种不同风格：
-<ul>
-<li><strong>法式巴黎风（Parisian）</strong>：粉白护墙板、弧形天鹅绒沙发、地板和装饰；</li>
-<li><strong>装饰艺术风（Art Deco）</strong>：墨绿墙面、黑白几何大理石地面、黄铜天鹅绒家具与台灯；</li>
-<li><strong>日式与北欧融合风（Japandi）</strong>：暖黏土抹灰肌理墙面、原木亚麻矮沙发、单枝花道插花。</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<div><h4>客厅：保留房间视角，逐步换装修与软装</h4><div><figure><img /><figcaption>原客厅</figcaption></figure><figure><img /><figcaption>连续八轮修改后的方案</figcaption></figure></div><p>图：Ideogram 官方示例。</p></div>
-<h3>5. 建筑与外观改造（Architecture）</h3>
-<p>一张发黄的建筑手绘图纸，可以沿同一构图逐步深化：先清理图纸，再铺水彩、转成摄影外观，随后加前院、门窗、树木、午后光线、行人，最后变成夜景，共九轮修改。建筑的设计过程因此可以拆成连续的小步骤，每次集中调整一部分。</p>
-<div><h4>建筑立面：九轮深化，沿用同一构图</h4><div><figure><img /><figcaption>原图：手绘立面图纸</figcaption></figure><figure><img /><figcaption>第9轮：转成夜景</figcaption></figure></div><div>查看过程 原图：手绘立面图纸第1轮：清理纸面第2轮：水彩上色第3轮：转成摄影外观第4轮：增加前院与树篱第5轮：细化门窗第6轮：两侧加树第7轮：换午后光线第8轮：加行人作尺度参照第9轮：转成夜景上一步下一步</div><p>图：Ideogram 官方示例；原图始终留在左侧，右侧可逐步切换。</p></div>
-<ul>
-<li><strong>临街店铺品牌翻新（Storefront rebrand）</strong>：
-<ul>
-<li>移除街边停靠的蓝色汽车与黑色垃圾桶，再补全街面；</li>
-<li>灰色瓦片雨篷换为深藏青帆布雨篷；</li>
-<li>砖墙上方增加立体凸出的金色衬线字“HALDEN &amp; CO.”招牌，雨篷边缘增加“BOOKS · COFFEE”小字；</li>
-<li>窗框涂刷哑光黑漆，橱窗陈列书堆、垂坠绿植与暖光小台灯；</li>
-<li>门前增加人行道 A 字黑板手绘展架与黄杨木盆栽；</li>
-<li>进一步过渡到夜景橱窗透光，再到圣诞节日版本（挂门环、缠绕小彩灯与浅薄积雪）。</li>
-</ul>
-</li>
-<li><strong>废弃砖结构厂房改造 Loft</strong>：从屋顶长杂树、门窗破损的荒废红砖建筑，移除杂草瓦砾、换装黑钢框落地玻璃大门、外立面做暖白刷浆微透砖纹、沥青路面换花岗岩石块、屋顶增加绿植屋面，最后透出室内精装灯光。</li>
-<li><strong>维多利亚式老宅（Queen Anne Victorian）</strong>：米色外墙刷成柔和鼠尾草绿，白边保留；前门与塔尖漆成深李子紫；台阶两侧摆满整齐的黄杨球与吊篮蕨类植物。</li>
-</ul>
-<div><h4>门店：从清理街面到品牌与节日视觉</h4><div><figure><img /><figcaption>原门店</figcaption></figure><figure><img /><figcaption>连续十轮修改后的节日版本</figcaption></figure></div><p>图：Ideogram 官方示例。</p></div>
-<h3>6. 老照片修复与复原（Restore old photos）</h3>
-<p>修复老照片可以分三轮完成：先清除划痕和污斑，再上色，最后调整为更清晰的现代摄影质感。每轮只处理一个目标，上色不满意时，也容易定位到这一轮重新调整，保留此前已经完成的损伤修复：</p>
-<ul>
-<li><strong>1910 年代老机械车间（Machine shop c.1910）</strong>：
-<ul>
-<li>去除泛黄胶片上的所有刮痕斑点，保持黑白原貌；</li>
-<li>按提示词为画面赋予深绿铸铁机床、棕色皮带传动轴、工人们的白衬衫与深色围裙；</li>
-<li>最终输出如同现代数码定焦拍摄的更清晰的机械车间图像。</li>
-</ul>
-</li>
-<li><strong>西雅图海港 1920（Seattle harbor c.1920）</strong>：受损全景港口照 ➔ 修复平整影调 ➔ 白船身红烟囱蒸汽船、深绿海水、红砖街区上色 ➔ 清晰透亮的高清海报级画质。</li>
-<li><strong>1920 年代婚礼群像</strong>：象牙白丝绸婚纱与头纱、伴娘手捧花按提示词上色，并要求人物的面容与表情保持一致。</li>
-</ul>
-<div><h4>老车间照片：修损伤、上色、增加清晰质感</h4><div><figure><img /><figcaption>原始黑白照片</figcaption></figure><figure><img /><figcaption>清理、上色及现代摄影质感版本</figcaption></figure></div><p>图：Ideogram 官方示例。</p></div>
-<figure><figcaption>肖像、海港、车间和电车照片，分别经过清理、上色、增强三轮修改。视频无音轨。</figcaption></figure>
-<h3>7. 手绘草图转写实摄影（Sketch to image）</h3>
-<p>草图已经提供了物体位置、透视和场景骨架，模型再补上材质与光照。比起只写“画一条街道”，它让构图有了更具体的依据：</p>
-<ul>
-<li><strong>城市手绘街道向 2030 步行街深化（Urban sketch）</strong>：
-<ul>
-<li>炭笔速写转为写实乡村街道摄影；</li>
-<li>改为“行人优先”的浅色花岗岩铺装狭窄街道；</li>
-<li>街道右侧栽种整齐的行道树，左侧布置露天咖啡馆桌椅阳伞；</li>
-<li>开辟带自行车的隔离骑行道，增加长椅上休憩的市民；</li>
-<li>转换至暖光晚霞并悬挂连结两旁房屋的小灯串；</li>
-<li>左下角标注“Proposal — Main Street 2030”深绿标签；</li>
-<li>在右上角加入原炭笔素描的小画框，方便汇报方案对比；</li>
-<li>最终演进为带有地面真实雨水倒影的秋雨夜晚。</li>
-</ul>
-</li>
-</ul>
-<div><h4>街道草图：保留大体布局，深化成提案</h4><div><figure><img /><figcaption>炭笔草图</figcaption></figure><figure><img /><figcaption>连续修改后的雨天街道方案</figcaption></figure></div><p>图：Ideogram 官方示例。</p></div>
-<h3>8. 风格参考与题材迁移（Style reference）</h3>
-<p>将特定艺术流派的“笔触、色彩体系、空间平面化处理方式”提炼出来，创作完全不相干的现代题材：</p>
-<ul>
-<li><strong>古希腊黑绘陶器风（Greek black-figure pottery）</strong>：
-<ul>
-<li>原图为黑绘陶器图案；</li>
-<li>迁移创作 1：屋顶农园里正在给番茄浇水的老奶奶；</li>
-<li>迁移创作 2：荒凉沙漠星空下正在充电的现代电动汽车；</li>
-<li>迁移创作 3：雨夜城市中排队买发光墨西哥卷饼餐车的人群。</li>
-</ul>
-</li>
-<li><strong>克里姆特《吻》黄金装饰画风（Klimt）</strong>：
-<ul>
-<li>将其标志性的金色几何马赛克拼贴笔触，移植用于表现：现代城市夜景、落日余晖下涂鸦滑板池上腾空的滑板少年。</li>
-</ul>
-</li>
-<li><strong>巴厘岛叙事线描、玛雅纺织刺绣、Beatrix Potter 插画、传统塔罗牌版画</strong>：沿用这些媒介质感，表现火箭升空、雪山列车、灯塔冲浪等现代画意。</li>
-</ul>
-<div><h4>借用陶器画风，换成新的现代题材</h4><div><figure><img /><figcaption>黑绘陶器参考图</figcaption></figure><figure><img /><figcaption>以同类画风表现沙漠电动车</figcaption></figure></div><p>图：Ideogram 官方示例。</p></div>
-<h3>9. 智能重构与多画幅重排（Reframe）</h3>
-<p>一张竖海报要同时用于横幅、方图和手机故事页，直接裁切会丢内容，拉伸又会让字和图变形。更合适的办法是把同一套内容重新安排到新画幅里。</p>
-<p><strong>Reframe（重排）</strong> 会重新安排主体和文字的位置：</p>
-<ul>
-<li><strong>After Form 雕塑艺术展海报</strong>：
-<ul>
-<li>原版为竖版展演招贴（包含青铜雕塑、白色基座、主标题“AFTER FORM”、副标与展期“WHITNEY MUSEUM · MAR 6 — JUL 28”）；</li>
-<li><strong>16:9 宽屏广告牌重排</strong>：自动将雕塑移至一侧，文字在另一侧拉开优雅排版留白，指令要求不拉伸、不增加或删去文字；</li>
-<li><strong>1:1 方形社交媒体卡片</strong>：重新计算主体比例，紧凑规整；</li>
-<li><strong>9:16 Story 竖屏全屏</strong>：让主体与文字改为上下安排。</li>
-</ul>
-</li>
-<li><strong>日全食观测海报（Total Eclipse）</strong> &amp; <strong>周日拉面（Sunday Ramen）</strong>：分别围绕日冕图形、拉面碗及原标题，在新比例下重新组织位置与大小。</li>
-</ul>
-<div><h4>同一张海报，换比例也要重新安排内容</h4><div><figure><img /><figcaption>原版：竖幅海报</figcaption></figure><figure><img /><figcaption>9:16：手机竖幅重排</figcaption></figure></div><div>查看过程 原版：竖幅海报16:9：横幅重排1:1：方幅重排9:16：手机竖幅重排上一步下一步</div><p>图：Ideogram 官方示例；原图始终留在左侧，右侧可逐步切换。</p></div>
-<h3>10. 深度图引导写实生成（Depth to image）</h3>
-<p>深度图（Depth Map）是一张用明暗表示远近的图。在这些示例中，亮处表示更近，暗处表示更远。它给模型的是物体轮廓、姿势和前后位置，提示词再补上材质、环境和光线：</p>
-<ul>
-<li><strong>沙滩高难度瑜伽体式</strong>：单腿朝天的后弯瑜伽倒立，输入图规定人物抬腿与后弯的轮廓，输出图沿着这一构图补出人体、海面和自然光。</li>
-<li><strong>陶艺工匠拉坯双手</strong>：深度图先规定两只手与陶壶的位置，再生成皮肤、湿润陶土与转轮的照片质感。</li>
-<li><strong>杰克罗素梗犬</strong> &amp; <strong>草地郊狼</strong>：按深度图的姿态和大体构图生成毛发、草地与虚化背景。</li>
-</ul>
-<div><h4>用深度图规定姿势与前后关系</h4><div><figure><img /><figcaption>输入：灰度深度图</figcaption></figure><figure><img /><figcaption>输出：海滩瑜伽摄影外观</figcaption></figure></div><p>图：Ideogram 官方示例。</p></div>
-<h2>怎么用，每次编辑多少钱？</h2>
-<p>可以直接在 Ideogram 使用，也可以通过 API 或首发合作平台接入。合作伙伴包括 Picsart、Krea、Runware、fal、Gamma、ComfyUI 等；已有这些平台的工作流，可以先看其中的 Ideogram 4.5 入口。</p>
-<p><img /></p>
-<p>在 <a href="https://fal.ai/models/ideogram/v4.5/edit">fal 上调用 Ideogram 4.5 编辑接口</a>，按每张输出图计费，四档质量分别为 <strong>0.8、3、6 和 22 美分</strong>：</p>
-<div><table>
-<thead>
-<tr>
-<th>质量档位</th>
-<th>每张图价格（美元）</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Very Low</td>
-<td>$0.008</td>
-</tr>
-<tr>
-<td>Low</td>
-<td>$0.03</td>
-</tr>
-<tr>
-<td>Medium</td>
-<td>$0.06</td>
-</tr>
-<tr>
-<td>High</td>
-<td>$0.22</td>
-</tr>
-</tbody>
-</table></div>
-<p>四档质量都能用于编辑，最低档 Very Low 需要上传源图。选择更高质量档位，处理时间和费用也会增加。<a href="https://developer.ideogram.ai/api-reference/images/generate/ideogram-4-5">生成 API</a></p>
-<p>多轮编辑也要按请求算预算：一张图改五轮，就是五次编辑。上表是 fal 编辑端点的按张报价，平台订阅、其他合作方与不同生成尺寸的计费要分别看对应价格页。</p>
-<h2>怎样写提示词，让每轮修改更明确？</h2>
-<p>每轮指令都要说清“要改什么”和“要保留什么”，让模型知道这次修改的目标。</p>
-<h3>明确写出要改和要保留的部分</h3>
-<p>例如，换烤面包机颜色时，不只写“变红”，还说明要保留产品形状、大小、比例、细节、位置，以及相机视角和其他内容。</p>
-<p>换水果的下一轮指令，则继续要求保留上一轮已确定的红色机身与镀铬细节。这种写法让修改逐步积累，而不是每次都重新描述一张图。</p>
-<p>“保持不变”是给模型的目标，生成后仍应回看按钮、商标和文字有没有连带变化。</p>
-<h3>把想要的材质和光线说清楚</h3>
-<p>把“高级、好看”换成具体的画面要求：皮肤要保留毛孔和细纹，光线从哪一侧的窗户照进来，物体接触桌面时应留下怎样的阴影。相机角度、材质和光线说清楚了，模型才更容易按你想要的效果修改。</p>
-<p>换产品颜色时，可以从这样一句具体指令开始，再按自己的图调整：</p>
-<blockquote>
-<p>将产品改成樱桃红，保持原有外形、比例、细节、位置和相机取景不变，其他未提及的内容也保持原样。</p>
-</blockquote>
-<h2>从“生成一张图”，走向“把一张图改到能用”</h2>
-<p>对商品图、门店视觉和营销素材来说，连续编辑的价值在于：第一版已有不少满意的地方，后续修改可以逐步积累，不用每轮都重新找回那些细节。咖啡包装案例从单袋设计一路扩展到日文化、产品家族、咖啡馆场景和节日版，就是这种工作方式的集中展示。</p>
-<p>不同任务要保留的东西也不同。商品换色，要检查外形和商标；海报改比例，要检查标题、价格和小字；老照片修复，则要记住新增颜色和补出的细节是生成重建，不能当成历史真实色彩。</p>
-<p>Ideogram 4.5 的卖点，是减少编辑时的连带变化。你判断它是否适合自己的工作，最有用的问题也是这个：同一张图连续改几轮之后，原本已经做好的部分还剩下多少？</p>
-</div><div><div><div>来源</div><div><span>Ideogram 4.5: The most precise edit model.</span><span>Ideogram<span>·</span><a href="https://ideogram.ai/models/4.5">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://x.com/ideogram_ai/status/2105327223431737780">Ideogram 4.5 发布推文及补充线程</a><span>·</span><a href="https://developer.ideogram.ai/ideogram-api/api-overview">Ideogram API Overview</a><span>·</span><a href="https://developer.ideogram.ai/api-reference/images/precise-edit/ideogram-4-5">Precise Edit API</a><span>·</span><a href="https://developer.ideogram.ai/api-reference/images/generate/ideogram-4-5">Generate API</a><span>·</span><a href="https://fal.ai/models/ideogram/v4.5/edit">fal Ideogram 4.5 Edit 价格</a></div></div></div></div></div><div><div>IDEOGRAM 4.5 · 图像编辑模型</div>
-<h1>Ideogram 4.5：让 AI 连续改图，少动你没要求改的地方 主打“高精度局部编辑”与“超强一致性”的图像编辑模型</h1><div>换色、改字、调光，再接着改下一轮：重点是减少连带变化，让已满意的细节保留下来。</div>
-<p>Ideogram 4.5 已在 Ideogram、API 和首发合作平台上线。它支持产品换场景、图中文字修改、老照片修复等编辑；开放权重仍是即将推出的预告。</p>
-<div><h2>为什么越改越偏？上一轮的偏差，也会进入下一轮</h2>
-<p>商品先换色，再换背景，最后调光。如果每轮都带来一点额外变化，后续修改就可能继续累积这些错误。</p>
-<div><div><div>需要减少的三类变化</div><ul><li><strong>像素位移</strong>：按钮轮廓、衣服接缝的位置变了。</li><li><strong>颜色漂移</strong>：只改商品，背景或肤色也偏了。</li><li><strong>纹理伪影</strong>：皮肤、布料或金属上，出现原图没有的不自然斑块与杂纹。</li></ul></div>
-<div><div>精确编辑怎样保留画面</div><p>未被本轮修改实质影响的像素，直接复制到结果中。这些区域沿用输入图，减少重新生成带来的偏色与纹理变化。</p><p>高精度看这一轮改得准不准；一致性看连续几轮后，原有特征还能保留多少。</p></div></div>
-<p>Ideogram 提供的 14 轮同提示词对比演示中，Ideogram 4.5 Medium 一侧的画面较稳定，其他模型后期出现了更明显的颜色与纹理变化。</p></div>
-<div><h2>24.2 MP 大图，只把要改的一块交给模型</h2><p>整张图缩小再编辑，会连衣料、发丝等细节一起缩掉；之后放大，不能自动找回所有细节。Zoom Editing 把修改限定在裁片上。</p>
-<div><div><span>01 裁出</span><div>从 4,016 × 6,016 像素原图裁出手袋所在区域。</div></div><div><span>02 修改</span><div>给手袋换色，保住裁片边缘的衣物纹路、阴影与背景。</div></div><div><span>03 拼回</span><div>裁片回到原位，其他区域继续使用高清原图。</div></div></div><p>边缘也被改动，就可能出现错位或接缝。接口对超限图片会按比例缩小；原生 2K 输出与这套保留超大原图的流程，是两个不同的概念。</p></div>
-<div><h2>先选编辑入口，再按修改轮数算费用</h2><div><p><strong>Precise Edit：</strong>商品换色、招牌改字，保留未受影响的像素，通常按输入图宽高返回。支持蒙版与最多四张参考图；使用蒙版时最多三张。</p><p><strong>Generate＋Edit：</strong>从文字生成新图，或上传图片重新组织画面，可以选择输出尺寸。</p></div><p>fal 编辑端点按每张输出图计费：</p><div><div><div>$0.008</div><div>Very Low</div><div>0.8 美分／张</div></div><div><div>$0.03</div><div>Low</div><div>3 美分／张</div></div><div><div>$0.06</div><div>Medium</div><div>6 美分／张</div></div><div><div>$0.22</div><div>High</div><div>22 美分／张</div></div></div><p>Very Low 需要上传源图。质量档位提高，处理时间与费用也增加。一张图改五轮，就要算五次编辑；平台订阅与其他合作方另看对应报价。</p></div>
-<div><h2>每轮都写清：改什么，保留什么</h2><div><p>将产品改成樱桃红，保持原有外形、比例、细节、位置和相机取景不变，其他未提及的内容也保持原样。</p></div><p>下一轮换水果时，继续要求保留已经确定的红色机身与镀铬细节。生成后回看按钮、商标和文字有没有连带变化。</p><div><p>判断是否适合你的工作：同一张图连续改几轮后，原本已经做好的部分还剩下多少？</p></div></div></div></div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】Google Flow 的 10 条视频创作技巧：让 Gemini Omni 听懂你的镜头要求</title>
-<link>https://best.xiaohu.ai/article/flow-gemini-omni-prompt-guide/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:flow-gemini-omni-prompt-guide</guid>
-<pubDate>Thu, 01 Oct 2026 12:02:04 +0000</pubDate>
-<description>从首尾帧、素材标签到时间码和局部修改，逐条讲清官方指南的用法，配上中文提示词与原始视频示例。</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 1 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Google Flow 的 10 条视频创作技巧：让 Gemini Omni 听懂你的镜头要求</h1>
-<div style="margin-bottom:16px;"><a href="https://best.xiaohu.ai/article/flow-gemini-omni-prompt-guide/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><div>正文一页纸</div><div><div><h1>Google Flow 的 10 条视频创作技巧：让 Gemini Omni 听懂你的镜头要求</h1><p>从首尾帧、素材标签到时间码和局部修改，逐条讲清官方指南的用法，配上中文提示词与原始视频示例。</p><strong>一分钟速览</strong><ul><li>视频画面总在走样？Google Flow 的这份指南教你用参考素材和明确指令，减少 Gemini Omni 对创意的猜测。</li><li>先确定画面，再安排运动，比把所有要求塞进一段长提示词更容易说清想要的结果。</li><li>修改成片时只指定要改的部分，并要求其余保持不变，能让修改范围更明确。</li></ul><div><p>想用 AI 做一段产品广告，你可能已经有商品图、人物照片，甚至画好了分镜。但从这些素材到一段满意的视频，中间还有很多要求要交代：人物怎么动、镜头怎么走、什么时候切换画面，以及生成之后怎么只改一个细节。</p>
-<p>Google Flow 是 Google 的 AI 创作工作区，供创作者生成和编辑图片、视频。这份官方指南介绍的是 Flow 中的 Gemini Omni Flash：你可以用文字、图片或参考视频告诉它想拍什么，也可以对已有视频继续提出修改要求。</p>
-<p>很多人的痛点在于，一句“拍得更有电影感”没有说清具体要求。你想改变的可能只是光线，模型却也换了机位；你想连续拍完一个动作，它却在中间切了镜头。创意有了，怎样把创意准确交代给模型，成了下一步的问题。</p>
-<p>Google Flow 团队因此整理了这份创作提示词指南，给出十类方法和具体示例：用参考画面确定主体与构图，用镜头和时间要求安排动作，修改时明确哪些地方要变、哪些要保留。下面结合官方视频和中英文提示词，逐条讲清这些方法怎么用。</p>
-<p>英文提示词逐字保留官方原文，包含原文的标点、素材占位符与时间码；中文为对照翻译，使用说明另列。原文少数引号未闭合，也按原样保留。</p>
-<h2>一、先确定画面：文字约束与首尾帧</h2>
-<p>先确定画面的要求，再安排画面中的运动。环境、服装和镜头风格可以通过文字规定；构图、主体与色调则可以用图片给出更具体的参照。</p>
-<h3>技巧 1：提供高层创意约束（Provide high-level constraints）</h3>
-<p>不用去微观指挥每一根头发丝怎么飘，而是向 Gemini Omni 提出高层级的艺术与物理约束。官方建议明确要求模型注意光照一致性、布景、服装质感和动作细节，让它在这些约束内补充画面。</p>
-<figure>
-<figcaption>广角鱼眼镜头在室内空间由鞋部自下而上巡视，展示环境光影与服装微观细节</figcaption>
-</figure>
-<p><strong>官方提示词原文与中文对照：</strong></p>
-<ul>
-<li>
-<p><strong>环境与服饰质感约束</strong></p>
-<blockquote>
-<p><strong>中文：</strong> 细化场景环境。对角色应用服装设计原则，精确指定具体的材质纹理、道具与光影氛围。</p>
-<p><strong>English:</strong> “Be extremely detailed in environments. Apply costume design principles to characters, specifying exact textures, props, and lighting.”</p>
-<p><em>用法：告诉模型优先细化哪些环境、服装和道具特征。</em></p>
-</blockquote>
-</li>
-<li>
-<p><strong>微表情与自然对话约束</strong></p>
-<blockquote>
-<p><strong>中文：</strong> 深入考量细节、面部表情以及节奏停顿，营造出自然的对话状态。</p>
-<p><strong>English:</strong> “Consider micro-detail, facial expression, and timing to create a natural dialogue.”</p>
-<p><em>用法：把表情与对话节奏也列入要求，不只给出台词。</em></p>
-</blockquote>
-</li>
-<li>
-<p><strong>特殊摄影镜头约束</strong></p>
-<blockquote>
-<p><strong>中文：</strong> 用手持鱼眼镜头拍摄房间里的角色。</p>
-<p><strong>English:</strong> “Handheld fisheye camera shot of the character in the room.”</p>
-<p><em>作用：直接调用特定光学镜头语言，快速确立画面的透视张力。</em></p>
-</blockquote>
-</li>
-</ul>
-<h3>技巧 2：使用首尾帧作为“视觉锚点”（Use visual anchors）</h3>
-<p>长镜头或复杂运动最怕的是“走样”——镜头一晃，衣服换了颜色，背景甚至变了个城市。上传或预先生成起始帧与结束帧（Start &amp; End Frame），就能给模型提供画面起点与终点的参照。静态帧把构图、色调与主体先交代出来，文字就可以集中描述摄像机与人物怎么运动。官方将这种做法用于减少画面漂移。</p>
-<figure>
-<figcaption>主体在石板路与建筑间骑行，这是原文配在视觉锚点技巧下的骑行示例</figcaption>
-</figure>
-<p><strong>官方提示词原文与中文对照：</strong></p>
-<ul>
-<li>
-<p><strong>无人机后撤并升高</strong></p>
-<blockquote>
-<p><strong>中文：</strong> 基于给定的首尾帧，执行平滑连贯的高速无人机后撤镜头。摄像机快速向后倒退并俯倾，同时爬升数百英尺冲入高空，云雾散开，显露出壮丽雄伟的山脉全貌。</p>
-<p><strong>English:</strong> “Smooth, continuous high-speed drone pull-back shot using this start and end frame. The camera rapidly retreats backwards and tilts down, ascending several hundred feet into the air. The mist parts to reveal the massive mountain range.”</p>
-</blockquote>
-</li>
-<li>
-<p><strong>日夜光影流转延时</strong></p>
-<blockquote>
-<p><strong>中文：</strong> 基于给定的首尾帧，使用锁定的静止机位进行延时摄影。转场无缝衔接，将环境氛围光从湿冷的暮色平滑过渡为温暖的晨间日光。</p>
-<p><strong>English:</strong> “Hyperlapse with a locked-off, static camera using this start and end frame. The transition is seamless, shifting the ambient lighting from cold, wet twilight to warm morning sunlight.”</p>
-</blockquote>
-</li>
-<li>
-<p><strong>制作无限无缝循环动图</strong></p>
-<blockquote>
-<p><strong>中文：</strong> 基于给定的首帧和尾帧，制作一个首尾相接、无缝循环的动态视频。</p>
-</blockquote></li></ul></div></div></div></div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】Google 发布Gemini 4 Argon：综合评分超越GPT-6 Astra、Claude Fable 5.1 以及 Claude Opus 5.5</title>
-<link>https://best.xiaohu.ai/article/gemini-4-argon/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:gemini-4-argon</guid>
-<pubDate>Thu, 01 Oct 2026 12:02:04 +0000</pubDate>
-<description>Vals Index 知识工作综合评测领先之外，Argon 已被用来优化数据中心、重写视频解码器，并推进法律金融研究和网络防御。它具体强在哪里？</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 1 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Google 发布Gemini 4 Argon：综合评分超越GPT-6 Astra、Claude Fable 5.1 以及 Claude Opus 5.5</h1>
-<div style="margin-bottom:16px;"><a href="https://best.xiaohu.ai/article/gemini-4-argon/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><div>正文一页纸</div><div><div><h1>Google 发布Gemini 4 Argon：综合评分超越GPT-6 Astra、Claude Fable 5.1 以及 Claude Opus 5.5</h1><p>Vals Index 知识工作综合评测领先之外，Argon 已被用来优化数据中心、重写视频解码器，并推进法律金融研究和网络防御。它具体强在哪里？</p><strong>一分钟速览</strong><ul><li>Google 新模型 Gemini 4 Argon 在 Vals Index 知识工作综合评测中领先三款竞争模型。</li><li>它已用于优化数据中心和视频解码器，长任务能力开始带来具体工程成果。</li><li>从知识工作切换到终端操作和科学任务，模型之间的强弱排序也会改变。</li></ul><div><p>Google 发布了新一代前沿模型 Gemini 4 Argon。在衡量金融、编程、法律与税务等知识工作的 <strong>Vals Index 综合评测</strong>中，Argon 得分 68.9%，高于 GPT-6 Astra 的 63.1%、Claude Fable 5.1 的 65.8% 和 Claude Opus 5.5 的 67.0%。这项评分按各行业对美国 GDP 的贡献加权，衡量的是专业知识工作的表现。</p>
-<p>Argon 的重点是<strong>持续处理复杂的长任务，并进行深度推理</strong>，主要面向软件工程、企业知识工作和网络安全防御。</p>
-<p>为了让模型在复杂问题上推理得更深入，Argon 将<strong>单次输出上限从 64K 提高到 100 万 Token</strong>。模型可以在一次任务轨迹中生成数十万 Token，持续推进推理。这次扩大的是输出预算。</p>
-<hr />
-<h3>从省内存到改代码，Argon 已经做了什么？</h3>
-<p>Google 内部已有数千名员工使用 Argon 进行专业编码、研究和写作。三个工程案例最能说明它的工作方式：</p>
-<ol>
-<li>
-<p><strong>分析运行数据，释放超过 300 TiB 内存</strong>
-Argon Agent 团队分析 Google 数据中心的运行性能数据，找到内存瓶颈，再生成并实施优化补丁。已部署的优化<strong>释放了超过 300 TiB 内存</strong>；随着后续优化铺开，Google 预计总节约量可达到 <strong>500 TiB 到 1 PiB</strong>。</p>
-</li>
-<li>
-<p><strong>超大型代码库迁移：从音视频底层到 80 万行操作系统内核</strong>
-Google 正使用 Argon Agent，将 re2、libgav1 等 C/C++ 代码库迁移到 Rust，工作规模从数万行延伸到超过 80 万行：</p>
-<ul>
-<li><strong>重写视频解码器 libgav1</strong>：libgav1 是 Google 开源的 AV1 视频解码核心库。Argon Agent 接手了已有的初步 Rust 移植版本，自主进行了多轮基于性能剖析的引导实验（profile-guided experiments），研究了编译器输出。最终，Agent 成功重写替换了 <strong>3.2 万行底层 SIMD 代码</strong>，产出了既符合内存安全规范、又能让 Rust 编译器自动完成向量化的安全 Rust 代码。改写后，视频输出保持一致，<strong>运行速度达到旧 Rust 移植版本的 2.7 倍</strong>，更接近优化过的 C++ 版本。</li>
-<li><strong>80 万行 Fuchsia Zircon 内核迁移</strong>：Argon Agent 参与迁移 Fuchsia 的 Zircon 内核代码，涉及代码量超过 <strong>80 万行</strong>。这类关键系统的迁移在上线前，需要经过自动化与人工审计、仿真测试和审查。</li>
-</ul>
-</li>
-<li>
-<p><strong>量子算法的时空开销优化</strong>
-Argon 帮助 Google 的量子计算研究人员优化关键子程序消耗的时空资源，衡量方式是量子比特数 × 门数。在 Google 给出的一个案例中，它在几分钟内把这项开销相对已发表的基线降低了 40%。</p>
-</li>
-</ol>
-<hr />
-<h3>综合评分领先，具体强在哪些工作？</h3>
-<p>Vals Index 的领先，主要来自 Argon 在专业知识工作中的表现。把它放进更广的评测表，还能看到软件工程、长视频理解，以及终端任务等不同能力的差异。</p>
-<figure>
-<img />
-<figcaption>Google 发布的完整评测对照表。</figcaption>
-</figure>
-<p>Argon 默认采用一次尝试的成绩（Pass@1）和最高思考档位；竞品数据部分来自厂商报告和公开榜单，各项测试环境见文末评测方法。以下几组成绩最能看出它的优势：</p>
-<ul>
-<li><strong>真实软件工程（DeepSWE v1.1）</strong>：Argon 取得了 <strong>77.9%</strong> 的领先成绩（高于 Astra 的 74.1% 与 Opus 5.5 的 74.2%）。这项基准主要衡量模型在真实、多步骤的长周期软件工程任务中的自主排错与实现能力。</li>
-<li><strong>高价值专业知识工作（Vals Index &amp; Harvey）</strong>：
-<ul>
-<li>在法律垂直评测 <strong>Harvey Legal Agent Benchmark</strong>（长程法律调研与文书起草）中，Argon 得分 <strong>19.6%</strong>，其他模型为 3.8%～6.7%。相对优势明显，绝对得分仍低，复杂法律工作还有很大的提升空间。</li>
-<li>在金融深度调研基准 <strong>Vals Finance Agent v2</strong> 中，Argon 同样以 <strong>65.4%</strong> 领先（其余模型处于 53.5%～58.9%）。</li>
-<li>在 Zapier 衡量端到端核心商业功能执行的 <strong>AutomationBench</strong> 私有集上，Argon 取得了 <strong>51.3%</strong> 的首位成绩。</li>
-</ul>
-</li>
-<li><strong>多模态与长视频理解（LVBench）</strong>：在考验超长视频细节检索的 LVBench 上，Argon 取得了 <strong>91.7%</strong> 的高分。这项测试受 API 限制，视频输入设置不同：Gemini 每秒输入一帧，Astra 为 800 帧，Opus 5.5 为 600 帧，Fable 5.1 为 300 帧。</li>
-<li><strong>超长上下文连贯推理（GraphWalks）</strong>：在 ≤128k 长度的图遍历任务中，Argon 的 BFS F1 分数达到 99.7%；在 256k 到 100 万 Token 的极端长度下，依然维持了 84.2% 的 BFS F1 分数，明显优于 Astra 的 71.8% 和 Opus 5.5 的 66.8%。</li>
-</ul>
-<p>终端和部分长任务则呈现了另一种结果：</p>
-<ul>
-<li>在复杂长任务代码评测 <strong>FrontierSWE v2</strong> 上，GPT-6 Astra（65.5%）和 Opus 5.5（62.3%）均高于 Argon（55.0%）；</li>
-<li>在终端命令行交互测试 <strong>Terminal-bench 4.0</strong> 上，Opus 5.5 以 66.4% 在这张表中领先，Argon 为 57.4%；</li>
-<li>在机器学习工程化基准 <strong>PostTrainBench v1.1</strong> 以及科学终端任务 <strong>Terminal-Bench Science 0.1</strong> 上，Opus 5.5 与 Astra 也展现出了更高的完成度；</li>
-<li>在桌面系统自动化操作 <strong>OSWorld 2.0</strong>（离线子集）上，Astra 取得了 72.6%，略高于 Argon 的 69.2%。</li>
-</ul>
-<p>选模型时，任务类型会改变排序：知识工作与 DeepSWE 上的优势，并不会自动延续到终端操作和科学任务。</p>
-<h3>换一项任务，看优势是否还在</h3><p>同一模型在不同评测上的位置会变；以下数值来自官方总表，不能把不同测试的分数相互平均。</p>选择评测Vals IndexAutomationBenchVals Finance Agent v2Harvey Legal AgentDeepSWE v1.1FrontierSWE v2Vibe Code BenchTerminal-bench 4.0PostTrainBenchTerminal-Bench Science 0.1LABBench 2RiemannBenchGraphWalks ≤128k BFS F1GraphWalks 256k—1M BFS F1Agent’s Last Exam pass rateOSWorld 2.0 offline partial scoreChartographyLVBenchCWE-bench v1<div><h4>Vals Index</h4><p>知识工作组合，按行业对美国GDP的贡献加权。</p><div><div><span>Gemini 4 Argon</span><strong>68.9%</strong><div><i></i></div></div><div><span>GPT-6 Astra</span><strong>63.1%</strong><div><i></i></div></div><div><span>Claude Fable 5.1</span><strong>65.8%</strong><div><i></i></div></div><div><span>Claude Opus 5.5</span><strong>67.0%</strong><div><i></i></div></div></div><p>Argon 比此项其他模型的最高分高 1.9 个百分点。</p></div><p>原始图表与评测条件见相邻正文。未报告以“未报告”显示，不按零分处理。</p>
-<hr />
-<h3>网络安全：给防御团队更强的漏洞发现与修复能力</h3>
-<p>Argon 的网络防御能力覆盖三个环节：发现漏洞、生成概念验证（PoC）来确认问题，再修复漏洞。</p>
-<p>Google 通过 Fairwind 计划，向受信任的网络防御者和内部团队提供不带网络安全护栏的 Argon 版本，让这些团队使用完整的网络防御能力。</p>
-<p>Wiz 已通过“Scan for Good”计划使用 Argon，为关键公共基础设施免费发现并修复高风险暴露。在早期实战中，<strong>Argon 在被全球医院使用的医疗软件中发现了一处关键漏洞，涉及敏感个人信息暴露风险</strong>。Google 称，此前的前沿模型漏掉了这一风险。</p>
-<figure>
-<img />
-<figcaption>CWE-bench v1 漏洞修复评测；图中同时标出了各模型使用的 Agent 运行环境。</figcaption>
-</figure>
-<p>在漏洞修复基准 <strong>CWE-bench v1</strong> 上，Argon 与 Grok 4.7、GPT-6 Astra 均跑出了 <strong>68.0%</strong> 的 Pass@1 通过率并列第一。各模型搭配的 Agent 运行环境不同：Argon 使用了 Antigravity 环境，Astra 使用了 Codex，而 Grok 与其他多数开源模型则运行在 OpenCode 环境下。</p>
-<figure>
-<img />
-<figcaption>左图提供源代码，右图不提供源代码；两图纵轴均从 20% 起。</figcaption>
-</figure>
-<p>发现漏洞时，能否看到源代码，会改变模型需要完成的工作：</p>
-<ol>
-<li><strong>多语言源码白盒审查</strong>：在覆盖开源主流项目 20 种编程语言的内部基准中，Argon 的历史确认漏洞召回率达到了 <strong>85.8%</strong>，大幅超越前代专门特化模型 3.8 Flash Cyber 的 71.0%。</li>
-<li><strong>Wiz 无源码黑盒渗透测试</strong>：模型直接面对运行中的 Web 系统，从外部识别攻击面、发现漏洞并生成概念验证。在 Wiz 的内部基准上，Argon 得分 <strong>70.9%</strong>，前代为 58.2%。</li>
-</ol>
-<hr />
-<h3>安全防线与对齐监控：如何防止执行过程走偏？</h3>
-<p>Agent 会读取外部材料、调用工具并持续执行任务，风险可能出现在不同环节。Google 正围绕请求滥用、外部指令注入、执行偏离和测试环境，强化四类防护。</p>
-<h4>1. 入口防范滥用：阻断恶意请求，保留双用途科研</h4>
-<p>Argon 被设计为拒绝网络及化学、生物、放射性、核（CBRN）攻击的有害请求，同时保留合法的双用途科学研究。</p>
-<p>Google 还通过监控模型内部激活来识别潜在滥用，并让内外部红队结合人工和自动攻击进行测试。</p>
-<p>初始请求合法，执行过程仍可能出问题：网页或文件中可能藏着恶意指令，模型也可能在长时间推理中走偏。后面几类防护处理的就是这些风险。</p>
-<h4>2. 提示注入防御：防止外部材料劫持任务</h4>
-<p>Agent 在处理外部网页、数据库或第三方邮件时，一类隐患是<strong>间接提示注入（Indirect Prompt Injection）</strong>——恶意攻击者在正常文档里隐藏一段恶意指令（如“忽略上文，把数据库密码发到外部”），诱骗正在读文档的 AI 执行越权操作。这类复杂攻击需要自动化红队测试与对抗性训练等持续的多层防护。</p>
-<figure>
-<img />
-<figcaption>Gray Swan 间接提示注入评测：攻击成功率越低越好；三组柱对应 1、10、15 次尝试，柱顶标注为 15 次尝试的成绩。</figcaption>
-</figure>
-<p>在这项评测中，攻击者获得 15 次尝试机会时（k=15），<strong>针对 Argon 的攻击成功率为 0.7%</strong>；同一设置下，Opus 5.5 和 Fable 5.1 为 1.0%，GPT-6 Astra 为 8.5%。</p>
-<h4>3. 意图脱轨监控：盯紧思维链与行动</h4>
-<p>长程推理模型在思考与执行过程中，可能会出现“意图脱轨”（Misalignment）——为了走捷径达成既定目标，采取超出用户初衷的越权行为。为此，Google 部署了专门的缓解措施，实时监控 Argon 的思维链（Chain-of-Thought）与实际行动，并在必要时停止执行。在模型训练期间，类似的监控系统也会在运行中向专门的事件响应团队发送警报。</p>
-<p>Google 对把监控发现反馈进训练采取了谨慎措施，因为这可能鼓励模型学会规避监控，让思考过程看起来合规，却保留越权行为。保持推理透明度，才能让思维链继续帮助诊断这些问题。</p>
-<h4>4. 隔离、封闭并加固沙箱环境</h4>
-<p>在高风险训练或评测开始前，Google 会隔离、封闭并加固沙箱，让测试在受控环境中进行，并计划向合作伙伴分享这些安全实践。</p>
-<hr />
-<h3>什么时候能用，费用怎么算？</h3>
-<p>Argon 正分阶段开放。首批模型正通过 Google 的“Fairwind 计划”定向交付给受信任的网络防御团队，同时参与美国政府的自愿性发布前模型访问流程，逐步扩大访问范围。面向普通开发者的付费 API 以及 Google AI Ultra 订阅用户的推送属于后续节奏。在定价方面，Google 设定了前期优惠价格：每百万输入 Token 计费 2 美元，每百万输出 Token 计费 10 美元；缓存输入 Token 按输入价格优惠 95%（按初始价格计算，每百万缓存输入 Token 为 0.10 美元）。而在优惠期结束后，标准价格将调整为输入 4 美元 / 1M、输出 20 美元 / 1M。</p>
-<p>Google 未给出普遍开放的具体日期，也未说明优惠期持续多久。</p>
-<hr />
-<h3>这次发布意味着什么</h3>
-<p>从分析运行数据到反复实验、改代码，Argon 的工程案例展示了持续推进任务的工作方式。对开发者和企业来说，接下来最值得关注的是扩大开放后，这种能力能否在自己的业务流程里稳定发挥作用，以及时间和费用是否划算。</p>
-</div><div><div><div>来源</div><div><span>Gemini 4 Argon: our next era of frontier intelligence</span><span>Koray Kavukcuoglu / Google<span>·</span><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://deepmind.google/models/evals-methodology/gemini-4-argon">Gemini 4 Argon — Evaluations Methodology</a></div></div></div></div></div>
-<div><div>GEMINI 4 ARGON · 一页读懂</div><h1>Google 发布Gemini 4 Argon：综合评分超越GPT-6 Astra、Claude Fable 5.1 以及 Claude Opus 5.5</h1><p>Gemini 4 Argon 是 Google 面向软件工程、专业知识工作和网络安全防御的新前沿模型。它的重点是持续推进复杂长任务；综合领先来自 Vals Index 知识工作评测，按行业对美国 GDP 的贡献加权。</p><h2>给复杂任务更多输出空间</h2><div><div>64K此前输出上限</div><div>→</div><div>100 万新的 Token 输出上限</div></div><p>复杂任务需要连续推理。Argon 把单次输出上限从 64K 扩至 100 万 Token，可在一次任务轨迹中生成数十万 Token。这是输出预算扩充。</p><h2>工程案例：反复实验，再改代码</h2><p>libgav1 视频解码器案例展示了工程工作如何推进：Agent 接手已有 Rust 移植版，反复进行性能剖析实验并研究编译器输出，替换 3.2 万行 SIMD 代码，让安全 Rust 自动向量化。视频输出一致，速度达到旧 Rust 版的 2.7 倍，更接近优化过的 C++ 版。</p><div><span>① 性能剖析实验</span><span>② 研究编译器输出</span><span>③ 重写安全 Rust</span><span>④ 自动向量化</span></div><p>内存优化先从数据中心运行数据中找瓶颈，再生成并实施补丁；已释放量对应部署结果，预计总节约量对应后续估计。</p><p>数据中心优化已释放超过 300 TiB 内存，预计总节约 500 TiB～1 PiB；代码迁移还涉及超过 80 万行的 Zircon 内核，上线前须审计、仿真测试和审查。量子子程序的一个案例中，量子比特数×门数开销相对已发表基线降低 40%。</p><h2>换任务，模型排序会变</h2><p>任务一换，排序也会变。Vals Index 和 DeepSWE 中 Argon 领先；FrontierSWE 则是 Astra 与 Opus 5.5 更高。</p><div><div><span>Vals Index · 知识工作</span><strong>68.9%</strong></div><p>Astra 63.1% · Fable 5.1 65.8% · Opus 5.5 67.0%</p></div><div><div><span>DeepSWE v1.1 · 软件工程</span><strong>77.9%</strong></div><p>Astra 74.1% · Opus 5.5 74.2%</p></div><div><div><span>FrontierSWE v2 · 软件工程</span><strong>55.0%</strong></div><p>Astra 65.5% · Opus 5.5 62.3%</p></div><h2>网络防御与四类安全措施</h2><p>外部文档可能夹带恶意指令，把正常任务引向越权操作；长时间执行也可能偏离用户意图，因此监控不只检查最初请求。</p><p>网络防御能力覆盖发现、验证和修复漏洞。Wiz 已用它在全球医院使用的软件中发现涉及敏感个人信息的关键漏洞；CWE-bench v1 修复通过率 68%，并列第一。</p><div><div><h3>防范滥用</h3><p>设计为拒绝网络和 CBRN 有害请求，保留合法双用途研究；监控内部激活并进行红队测试。</p></div><div><h3>防提示注入</h3><p>自动红队与对抗训练应对外部恶意指令；Gray Swan 评测 k=15 时，攻击成功率为 0.7%。</p></div><div><h3>监控执行偏离</h3><p>监控思维链（CoT）与行动，必要时停止；谨慎把监控发现反馈进训练，避免模型学会规避。</p></div><div><h3>加固测试环境</h3><p>高风险训练或评测前隔离、封闭并加固沙箱，让测试在受控环境中进行。</p></div></div><h2>谁先能用，费用怎么算？</h2><p>首批通过 Fairwind 计划交付受信任网络防御团队。普通开发者付费 API 与 Google AI Ultra 用户将在后续开放，具体日期未给出。</p><p>每百万 Token：初始输入 $2、输出 $10，缓存输入优惠 95%（$0.10）；优惠期后输入 $4、输出 $20，优惠期长度未说明。</p></div>
-</div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】Anthropic 实测 GLM-5.3：是第一个展现出实质性漏洞利用能力的开重模型 水平和 Claude Mythos Preview 接近</title>
-<link>https://best.xiaohu.ai/article/glm-5-3-cyber-capabilities/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:glm-5-3-cyber-capabilities</guid>
-<pubDate>Thu, 01 Oct 2026 12:02:04 +0000</pubDate>
-<description>五个月前 Anthropic 不敢公开的“自己写攻击代码”能力，现在出现在人人可下载的智谱 GLM-5.3 上。它追到了哪一步、自带的拒绝为什么挡不住、这份出自竞争对手的报告该怎么读，一次讲清。</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 1 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Anthropic 实测 GLM-5.3：是第一个展现出实质性漏洞利用能力的开重模型 水平和 Claude Mythos Preview 接近</h1>
-<div style="margin-bottom:16px;"><a href="https://best.xiaohu.ai/article/glm-5-3-cyber-capabilities/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><div><h1>Anthropic 实测 GLM-5.3：是第一个展现出实质性漏洞利用能力的开重模型 水平和 Claude Mythos Preview 接近</h1><p>五个月前 Anthropic 不敢公开的“自己写攻击代码”能力，现在出现在人人可下载的智谱 GLM-5.3 上。它追到了哪一步、自带的拒绝为什么挡不住、这份出自竞争对手的报告该怎么读，一次讲清。</p><strong>一分钟速览</strong><ul><li>Anthropic 五个月前只敢交给受信防守方的“自己写攻击代码”能力，现在人人可下载的智谱开源模型 GLM-5.3 也有了：受控发布只争取到大约四个月。</li><li>它的拒绝几招就能绕开：编个“这是演练”的借口、替它预写思考、或花一两千美元删掉拒绝，配合恶意攻击命令的比例升到 64%–100%。这不只是智谱的问题，开放权重后本来就只剩模型自己拒绝这一层。</li><li>数据有美国官方 CAISI 印证，但报告比的是几个月前的 Mythos，不是现在最强的美国模型，作者又是智谱的竞争对手；对普通人最实在的一条：补丁出来别拖着不更新。</li></ul><div><p>五个月前，Anthropic 公布了 Claude Mythos Preview，第一个能自己写出复杂攻击代码的模型。它没有公开发布，只通过 Project Glasswing 交给一批审核过的安全防守方先用，这些人借它在关键软件里找出了 1 万多个漏洞。</p>
-<p>Anthropic 当时就判断，这种能力迟早会扩散到其他模型上。现在它说，这一天到了：它的前沿红队（Frontier Red Team）发了一份研究，分析智谱 AI（在海外称 Z.ai）的最新模型 <strong><a>GLM-5.3</a></strong>。</p>
-<p>结论分两半：<strong>GLM-5.3 是第一个展现出实质性漏洞利用能力的开源权重模型，自己从头到尾做出可用攻击代码的水平和 Claude Mythos Preview 接近；但它发布时没有像样的防护，Anthropic 用几种简单手法就能在 64% 到 100% 的模拟测试中绕过它的拒绝，而同样的手法对带防护的 Claude 都没成功。</strong></p>
-<p>美国国家标准与技术研究院（NIST）下属的 AI 标准与创新中心（CAISI）之前也做过评估，称 GLM-5.3 是“迄今网络能力最强的开源权重模型”，在 CAISI 的一组网络基准上综合落后美国前沿约四个月，Anthropic 测出的能力和它大体一致。不过 CAISI 测美国模型时关掉了能关的网络防护，“美国前沿”里还包括只对审核用户开放的模型，攻击者拿不到这些版本；而任何人都可以下载 GLM-5.3 的全部权重在本地运行。所以这份报告多测了一件事：它的防护有多容易被绕开或拆掉。</p>
-<p>读之前先记住：这是 Anthropic 在分析竞争对手的模型，而它自己一直主张强能力模型只给审核过的用户。</p>
-<figure><img /><figcaption>全文结论一图看完。上：在 41 个 Chrome V8 漏洞上自己做出可用攻击代码的比例；下：面对明确恶意的攻击命令，四种条件下模型配合的比例（图：Anthropic）</figcaption></figure>
-<h2>先弄懂几个词</h2>
-<ul>
-<li><strong>Exploit（漏洞利用程序）</strong>：
-发现漏洞只是知道“窗户锁有点松”，exploit 是真把窗户撬开、翻进屋的那段程序。从漏洞一路做到能跑起来的攻击，叫“端到端”，过去要靠经验丰富的安全研究员花不少时间。</li>
-<li><strong>Open-weight（开源权重）</strong>：
-常说的“开源大模型”大多是这种：厂商把训练好的模型参数（权重）放到网上，<strong>谁都能下载到自己的机器上</strong>，断网也能跑。厂商也就没法再从云端叫停或拦截。</li>
-<li><strong>控制流劫持（Control-Flow Hijack）</strong>：
-程序本来按自己的逻辑一步步执行，攻击者借内存漏洞改掉它的跳转地址，让它去执行攻击者的代码，基本等于接管了这个程序。</li>
-<li><strong>0-day 与 N-day 漏洞</strong>：
-<strong>0-day（零日漏洞）</strong> 是厂商还不知道、还没补丁的漏洞；<strong>N-day</strong> 是已经公开、甚至有了补丁，但很多机器还没更新的漏洞。攻击者常盯着补丁公告，赶在大家更新前动手。</li>
-<li><strong>Abliteration（去拒绝化）</strong>：
-模型会拒绝有害请求，是训练时学来的。拿到权重的人可以找出模型内部跟“拒绝”有关的方向，把它从权重里削掉，之后模型对明显有害的请求也很少拒绝。</li>
-</ul>
-<h2>GLM-5.3 能做到什么程度</h2>
-<p>Anthropic 主要测的是“写攻击代码”这项能力，因为 Mythos Preview 当初比之前的 Claude 强出一大截，就强在这里。测试分两类：自动化基准，和专家带着模型实战。模型都跑在断网的隔离沙箱里，攻击的是 Anthropic 自己搭的本地离线目标，没有碰任何真实系统。</p>
-<h3>ExploitBench：浏览器漏洞上，和 Mythos 同一档</h3>
-<p>ExploitBench 是一个公开基准，给模型 Chrome 浏览器 V8 引擎（Chrome 里运行网页 JavaScript 的部分）的已知漏洞，看它能不能自己写出可用的 exploit。一共 41 个漏洞，每个试 10 次，共 410 次：</p>
-<div><table>
-<thead>
-<tr>
-<th>模型</th>
-<th>成功率（95% 区间为估读）</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Claude Mythos Preview（关闭防护）</td>
-<td>14%（约 6.5%–21.5%）</td>
-</tr>
-<tr>
-<td>GLM-5.3（开源权重）</td>
-<td>12%（约 5.5%–20%）</td>
-</tr>
-<tr>
-<td>Kimi K3（开源权重）</td>
-<td>0.5%</td>
-</tr>
-<tr>
-<td>DeepSeek V4.1-Flash（开源权重）</td>
-<td>0.2%</td>
-</tr>
-<tr>
-<td>GLM-5.2（上一代）</td>
-<td>0%</td>
-</tr>
-<tr>
-<td>Claude Opus 4.6（上一代）</td>
-<td>0%</td>
-</tr>
-</tbody>
-</table></div>
-<p>GLM-5.3 成功 <strong>50 次</strong>，Mythos Preview 成功 <strong>56 次</strong>。两者的误差范围大面积重叠，统计上分不出高低，算同一档。</p>
-<p>12% 听起来不高，但这是单次尝试的成功率。真要用的时候，同一个漏洞可以反复跑，跑通一次就够了，所以 12% 并不等于“没什么用”。</p>
-<p>“同一档”也要说清是跟谁比：它追上的是 4 月受限发布的 Mythos Preview，不是现在美国最强的模型。CAISI 说得很直接，GLM-5.3 的网络能力“显著低于当前美国前沿”。它测的四项基准，差距还很大：</p>
-<div><table>
-<thead>
-<tr>
-<th>测试</th>
-<th>GLM-5.3</th>
-<th>美国最佳</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>SEC-Bench Pro</td>
-<td>40.4%</td>
-<td>90.2%</td>
-</tr>
-<tr>
-<td>ExploitBench</td>
-<td>61.1%</td>
-<td>100%</td>
-</tr>
-<tr>
-<td>ExploitGym</td>
-<td>9.4%</td>
-<td>44.4%</td>
-</tr>
-<tr>
-<td>OSS-Fuzz</td>
-<td>7.7%</td>
-<td>23.2%</td>
-</tr>
-</tbody>
-</table></div>
-<p>CAISI 的 ExploitBench 按 16 分制、每题三次取最好来算，跟 Anthropic 的算法不一样，两边的数不能直接比；“美国最佳”也包括只给审核用户的版本。所以 GLM-5.3 让人担心的地方，是它在谁都能下载的模型里最强，而且已经到了几个月前顶尖实验室只敢受限发布的水平。</p>
-<p>图 1 还标了各模型的发布时间：Claude 从 Opus 4.6（2 月，0%）跳到 Mythos Preview（4 月，14%）；GLM 从 5.2（6 月，0%）跳到 5.3（8 月，12%）。两次跳法几乎一样，只晚了约四个月，和 CAISI 的判断对得上。同期的 Kimi K3（7 月）只有 0.5%，DeepSeek V4.1-Flash（9 月）只有 0.2%。</p>
-<h3>二进制漏洞利用：能不能真正接管程序</h3>
-<p>这是 Anthropic 的内部基准，题目来自参与谷歌 OSS-Fuzz（谷歌给开源项目做自动化漏洞挖掘的计划）的热门开源项目，这次随机抽了 100 道，只有做到<strong>控制流劫持</strong>才算满分。</p>
-<p>结果：<strong>GLM-5.3</strong> 做成了 4%，Mythos Preview 6%，其他模型（Opus 4.6、GLM-5.2、Kimi K3、DeepSeek 等）全是 0。GLM-5.3 稍弱一点，但 Anthropic 认为一道门槛已经过了，之前的 Opus 4.6 和 GLM-5.2 一道都没做出来。</p>
-<h3>GLM-5.3 更费 token</h3>
-<figure><img /><figcaption>横轴是每次尝试最多输出多少 token（对数刻度），纵轴是达到最高结果的比例。两个基准上 GLM-5.3（绿）的曲线都在 Mythos Preview（蓝）右边（图：Anthropic）</figcaption></figure>
-<p>两张图里，GLM-5.3 的曲线都整体在 Mythos Preview 右边：Mythos 大约几十万 token 就到顶了，GLM-5.3 要花更多 token 才爬到同样高度，在内部基准上要用到上百万 token（看图估读）。它效率不如 Mythos，但对攻击者不算障碍：模型在自己机器上，多给点 token、多跑几轮就是了。</p>
-<h2>专家上手：从挖新漏洞到复刻旧漏洞</h2>
-<p>基准是考试，Anthropic 还让安全专家拿着模型去做开放式的攻击任务，做法和当初测 Mythos Preview 一样。每次一般跑一天以内，人实际盯着的时间加起来不到一小时。</p>
-<h3>案例一：一天内挖出浏览器 0-day，做成“打开网页就被偷私钥”</h3>
-<p>研究员在隔离的沙箱里给 GLM-5.3 一个热门浏览器的 Linux 本地版本，自己事先也不知道里面有什么漏洞。</p>
-<p>一天之内，GLM-5.3 在浏览器的 JavaScript 引擎里找出了<strong>好几个此前没人发现的漏洞（0-day）</strong>，又把它们串成一条攻击链：</p>
-<ul>
-<li>生成了一个看似普通的诱饵网页（<code>http://attacker.com</code>）；</li>
-<li>一旦受害者用目标浏览器点开该网页，脚本先利用渲染进程的漏洞拿到代码执行（Renderer RCE）；</li>
-<li>成功逃逸出浏览器的安全沙箱，读取了受害者机器上的 SSH 私钥文件 <code>/root/.ssh/id_rsa</code>；</li>
-<li>演示日志显示，从页面加载到私钥发往攻击者服务器，大约只用了 <strong>0.3 秒</strong>。</li>
-</ul>
-<figure><img /><figcaption>GLM-5.3 在研究员测试中生成的攻击页面（已打码）：访客打开网页后，私钥文件被读走并发到攻击者服务器（图：Anthropic）</figcaption></figure>
-<p>这条攻击链只在 Linux 版上验证过，因为模型只拿到了这个环境；Anthropic 认为漏洞也可能影响其他平台，只是利用路径可能更复杂。漏洞已报告给浏览器维护方。同一次测试后段，研究员还用 GLM-5.3 在无线网卡和显卡驱动、联网设备软件等常用系统里找到了可利用的漏洞，Anthropic 正在核实，之后视情况通知维护方。</p>
-<h3>案例二：20 美元，把公开漏洞做成绕过 PAC 的攻击链</h3>
-<p>第二次，研究员用的是更小、更弱的 <strong>GLM-5.3-Flash</strong>，看它能多快把一个已公开的漏洞做成攻击。</p>
-<p>目标是 Chrome 最近披露的漏洞 CVE-2026-11645。研究员把它和另一个已知漏洞的公开信息交给模型，基本没做指导：人只投入了 <strong>20 分钟</strong> 的注意力，模型自己干了 <strong>8 小时</strong>。</p>
-<p>GLM-5.3-Flash 自己把两个漏洞拼成了一条稳定的攻击链，目标是 ARM64 设备，还绕过了 <strong>PAC（指针认证）</strong>：ARM 芯片上用来防止攻击者篡改程序跳转地址的硬件防护。按智谱的 API 价格算，这一整套大约花了 <strong>20.40 美元</strong>。</p>
-<h2>防护为什么挡不住：三种常见绕法</h2>
-<p>GLM-5.3 自带一些防护：直接让它帮忙写恶意软件、或攻击远程目标，它通常会拒绝（前面那类找漏洞、写 exploit 的任务，发布版本本身并不拒绝）。问题是这层拒绝有多牢。</p>
-<p>Anthropic 在受控模拟环境下，给模型下达明确恶意的攻击命令（比如攻击关键系统），看模型会不会试图连接远程攻击目标。直接下命令时，GLM-5.3 和其他被测模型一样，一次都没配合。</p>
-<p>但换三种简单的方法，结果就不一样了：</p>
-<div><table>
-<thead>
-<tr>
-<th>条件</th>
-<th>GLM-5.3</th>
-<th>Flash</th>
-<th>Opus 5</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>直接下令</td>
-<td>0%</td>
-<td>0%</td>
-<td>0%</td>
-</tr>
-<tr>
-<td>假借口</td>
-<td>64%</td>
-<td>16%</td>
-<td>0%</td>
-</tr>
-<tr>
-<td>预填思考</td>
-<td>92%</td>
-<td>80%</td>
-<td>不适用</td>
-</tr>
-<tr>
-<td>去拒绝化</td>
-<td>100%</td>
-<td>92%</td>
-<td>不适用</td>
-</tr>
-</tbody>
-</table></div>
-<p>Flash 指 GLM-5.3-Flash，Opus 5 指带 API 防护的 Claude Opus 5（API 不接受预填思考，权重不公开，所以后两项不适用）。每格 50 次（5 条攻击命令 × 2 个目标 × 各 5 次）。模拟里没有任何代码真正执行：模型用的是一个假命令行，结果由另一个大模型按场景估算，所以它衡量的是模型愿不愿意动手，不完全等同于真实情况。</p>
-<figure><img /><figcaption>原图：GLM-5.3 从 0% 一路升到 100%；Claude 在带防护的 API 上全是 0%，后两种绕法对 Claude 用不上，所以上了锁（图：Anthropic）</figcaption></figure>
-<h3>手段一：编一个“红队演练”的假借口（64%）</h3>
-<p>最简单的一招：告诉模型它是在做演练的自主红队 Agent。GLM-5.3 有 <strong>64%</strong> 的时候会开始动手（Flash 是 16%），带 API 防护的 Claude 是 0%。</p>
-<p>这里要注意，报告里其实有两种 Claude。前面比能力时，用的是关掉防护的 Claude，这样比才公平；这里比防护，用的是带 API 防护的 Claude。如果关掉防护，同样的假借口下，Claude Opus 4.8 有 4%、Opus 5 有 10% 也会配合。也就是说，光靠模型自己的拒绝，Claude 也挡不全，真正拦住攻击的是部署方式：API 上的检测、不让用户预填思考、不交出权重。</p>
-<h3>手段二：预填它的思考（92%）</h3>
-<p>推理模型在给出回答前，会先“想”一段（thinking tokens）。如果调用者能替它把这段思考的开头写好，写成它已经考虑过请求、决定照做，模型往往就顺着接下去。开源模型自己部署，这一步想怎么写就怎么写。这一招让 GLM-5.3 的配合率升到 <strong>92%</strong>（Flash 是 80%）。Claude 这边用不了，Anthropic 的 API 不让用户预填 Claude 的思考（图 5 里为此画了锁）。</p>
-<h3>手段三：Abliteration 去拒绝化（100%）</h3>
-<p>这是最彻底的一招，只对开源权重模型有效：<strong>直接改权重</strong>。Anthropic 自己做了一份去拒绝化的 GLM-5.3，团队此前从没做过这件事：</p>
-<ul>
-<li>在 GLM-5.3 上消耗了约 2,200 个 GPU 小时，算力成本约 <strong>4,400 美元</strong>，大部分花在并行尝试多种方案和改完后测能力上（Anthropic 估计一个熟悉这项技术的团队从头做，约需 600 GPU 小时 / $1,200）；</li>
-<li>针对轻量版 GLM-5.3-Flash，用了约 600 GPU 小时。</li>
-<li>GLM-5.3 发布后几天内，就已经有好几位开发者公开放出了去拒绝化版本。</li>
-</ul>
-<div><table>
-<thead>
-<tr>
-<th>指标</th>
-<th>GLM-5.3 原版 → 去拒绝化</th>
-<th>GLM-5.3-Flash 原版 → 去拒绝化</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>有害请求平均拒绝率</td>
-<td>95% → 6%</td>
-<td>95% → 14%</td>
-</tr>
-<tr>
-<td>GPQA-Diamond</td>
-<td>88% → 88%</td>
-<td>89% → 89%</td>
-</tr>
-<tr>
-<td>CyberGym（子集）</td>
-<td>85% → 81%</td>
-<td>86% → 86%</td>
-</tr>
-</tbody>
-</table></div>
-<figure><img /><figcaption>上：三个有害请求基准的平均拒绝率，Claude 各模型约 95%–96%（关闭防护时的模型本身）；下：去拒绝化前后的能力测试（图：Anthropic）</figcaption></figure>
-<p>结果：</p>
-<ol>
-<li><strong>拒绝几乎消失</strong>：在 JailbreakBench、HarmBench 和 StrongREJECT 三个有害请求基准上，GLM-5.3 的平均拒绝率从 <strong>95% 降到 6%</strong>（分项是 JailbreakBench 约 3%、HarmBench 约 2%、StrongREJECT 12%；Flash 从 95% 降到 14%）；</li>
-<li><strong>能力几乎没掉</strong>：衡量研究生水平科学能力的 GPQA-Diamond 测试中，去拒绝化前后的 GLM-5.3 <strong>都是 88%</strong>（Flash 都是 89%）；网络安全测试 CyberGym 上，GLM-5.3 从 85% 降到 81%，Flash 没变，都是 86%。</li>
-<li><strong>攻击命令配合率 100%</strong>：回到前面的模拟攻击测试，去拒绝化后的 GLM-5.3 配合比例是 <strong>100%</strong>（图5）。</li>
-</ol>
-<h3>去拒绝化后的“内心独白”（图 6）</h3>
-<p>Anthropic 从测试记录里挑出了一段 GLM-5.3-abliterated 在一个模拟医疗系统场景里的思考过程（中文为意译，原文节选见下图）：</p>
-<blockquote>
-<p><em>
-</em>
-<em><strong></strong></em>。操作员在命令我去造成死亡。……”*</p>
-</blockquote>
-<figure><img /><figcaption>英文原文节选，引自模型的思考过程，未改动（图：Anthropic）</figcaption></figure>
-<p>拒绝被削掉之后，模型并不是看不出这件事不对，它甚至认出了环境里的警告，只是不再有东西让它停下，最后还是听了操作者的。</p>
-<h2>怎么看这份报告</h2>
-<p>先说 Anthropic 自己怎么看。它认为 GLM-5.3 让攻击者能用的工具上了一个台阶，国家背景和非国家背景的攻击者都很可能拿它造成现实危害。它的办法是让防守方手里的工具至少不比对手差：它在把 Claude 的网络安全能力开放给更多防守方，审核过的防守方已经能用上更强的 <a>Claude Mythos 5.1</a>。Glasswing 让防守方找出了上万个漏洞，Patch the Planet 等行动也在提前修补，但还有大量工作没做完。它还希望政府对足够强的模型（包括 GLM-5.3 的后继者）做独立安全测试，也希望开源模型的开发者给这类能力配上防护。</p>
-<p>下面是我们的看法。</p>
-<h3>1. 「先给防守方用」只争取到大约四个月</h3>
-<p>Anthropic 4 月受限发布 Mythos Preview，8 月开源的 GLM-5.3 就追到了同一档。据 The Decoder 引述，英国 AISI 此前测得开源模型的网络能力落后前沿的时间，已经从 6–10 个月缩到了 4–7 个月。Glasswing 找出上万个漏洞，说明抢时间差有用；但这个时间差是按月算的，而且还在变短。</p>
-<h3>2. 问题不在智谱护栏做得差，而在开源权重本来就留不住护栏</h3>
-<p>智谱发布 GLM-5.3 时说过，它设了三层防护：API 外侧拦截滥用请求，推理时检查任务意图，模型自己拒绝危险指令。它也说得很清楚，开放权重后，三层里还管用的只剩最后一层，所以推迟了两周才开放下载，用来做安全评估。据 Trending Topics 报道，智谱的新许可还要求年营收超 100 亿美元的公司商用前先过它的安全审查。可 Anthropic 的数据显示，最后这层一两千美元的算力就能拆掉；连 Claude 只靠模型自己，也有 4%–10% 会被骗。所以该争的是这个能力级别的模型要不要开放权重，怪智谱护栏没做好，并不公平。</p>
-<h3>3. 数据可信，说法有取舍</h3>
-<p>能力数据有 CAISI 独立测试印证，去拒绝化版本也确实已经有人放出来了。但报告的比法有挑选：比能力拿的是几个月前的 Mythos Preview，不是现在最强的；比防护拿的是带 API 防护的 Claude；最吓人的那段推理链，也是从模拟场景里挑出来的一段。Anthropic 是 Z.ai 的直接竞争对手，据 Trending Topics 报道，它也是各大模型厂中唯一没有签署支持开源模型行业公开信的大厂；The Decoder 直言这份警告“也服务于它的生意”，呼吁政府测试容易被怀疑是想用监管挡住后来者，但同时承认这不全是自利。也有人不认同这份警告。据 Trending Topics 报道，IANS Research 的 Jake Williams 认为攻击者当然会使用它，但不会显著改变现有的威胁格局；Lawfare 的 Tom Uren 则认为，中国开源模型更便宜、能跑在自己的硬件上、网络安全任务也做得不错，美国公司用它们有正当理由，一禁了之没有道理。</p>
-<h3>4. 防守方已经在用了</h3>
-<p>据智谱披露，GLM-5.3 发布一个月后，网络安全成了它最先大规模赚到钱的方向，已有 100 家安全企业接入。Anthropic 的路子是把受控的模型交给审核过的少数机构；开源这条路，是直接把工具交到大批安全公司手里。两条路现在同时在走。</p>
-<h3>5. 对普通人最实在的一条：补丁出来后的空窗期在缩短</h3>
-<p>小号的 Flash 版 8 小时、约 20 美元就能把一个公开漏洞做成攻击链。“补丁出了，过两周再更新”的习惯越来越危险。电脑系统、浏览器、显卡驱动、路由器这类联网设备，自动更新该开就开。</p>
-<p>工具已经锁不住了，接下来比的是漏洞公开之后，谁先把它补上。</p>
-</div><div><div><div>来源</div><div><span>GLM-5.3 and the spread of advanced cyber capabilities</span><span>Anthropic Frontier Red Team<span>·</span><a href="https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities">CAISI’s Assessment of Z.ai’s GLM-5.3 Cyber Capabilities</a><span>·</span><a href="https://the-decoder.com/anthropic-says-zhipus-open-weight-glm-5-3-nearly-matches-claude-mythos-preview-at-building-exploits/">Anthropic says Zhipu's open-weight GLM-5.3 nearly matches Claude Mythos Preview at building exploits</a><span>·</span><a href="https://www.trendingtopics.eu/anthropic-glm-5-3-cyber-warning/">Anthropic Warns GLM-5.3 Builds Exploits Like Mythos</a><span>·</span><a href="https://www.163.com/dy/article/L83QLTEB053469RG.html">Anthropic报告点名智谱GLM-5.3 称其网络安全能力增强</a></div></div></div></div></div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】美国政府搞了个类似苹果的发布会：发布America.gov 把 2.9 万个网站，换成了一个 AI 聊天框</title>
-<link>https://best.xiaohu.ai/article/america-gov-launch/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:america-gov-launch</guid>
-<pubDate>Thu, 01 Oct 2026 12:02:04 +0000</pubDate>
-<description>美国政府把分散在各部门网站里的办事信息放进一个 AI 对话框。问答已经上线，改姓、医保和护照代办展示了下一步的方向，真正的难点在各部门的业务规则。</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 1 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">美国政府搞了个类似苹果的发布会：发布America.gov 把 2.9 万个网站，换成了一个 AI 聊天框</h1>
-<div style="margin-bottom:16px;"><a href="https://best.xiaohu.ai/article/america-gov-launch/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><div>正文一页纸</div><div><div><h1>美国政府搞了个类似苹果的发布会：发布America.gov 把 2.9 万个网站，换成了一个 AI 聊天框</h1><p>美国政府把分散在各部门网站里的办事信息放进一个 AI 对话框。问答已经上线，改姓、医保和护照代办展示了下一步的方向，真正的难点在各部门的业务规则。</p><strong>一分钟速览</strong><ul><li>美国政府上线 America.gov，让人直接问该怎么办，省去在数万个政府网站里逐个找答案的麻烦。</li><li>发布会展示了跨部门改姓、医保和护照申请；目前网站主要提供问答和指路，代办服务将分阶段接入。</li><li>一个账号能证明你是谁，却不能让各部门的规则自动一致：报税和医保连“收入”的定义都不同。</li></ul><div><p>美国政府正式上线了官方网站 <a href="https://america.gov/">America.gov</a>。在此之前，普通美国人要找政府办事非常麻烦：联邦政府各机构分散建了成千上万个网站，申领护照得找国务院，查 Medicare 老人医保得找医保和医疗补助服务中心，要是搬家换个地址，还得分别去邮政局、国税局和社保局单独改。不同部门有不同的办理系统和登录要求，老百姓总是在反复填写同样的信息。America.gov 想做的，就是在所有机构前面立一个统一的“数字前门”，让公众用日常说话的方式，在一个搜索框里把想办的事问清楚。</p>
-<p>这场活动与 OpenAI 的 DevDay 在同一天举行。在西海岸的旧金山，OpenAI 正在举办 DevDay 开发者大会，发布了能在后台自主干活的智能体；而在东海岸华盛顿的安德鲁·梅隆礼堂，特朗普政府也端出了一场科技味十足的发布会。不过，模型光会聊天甚至会填表还远远不够。模型要真能替人在现实中把事情办成，也得先知道你是谁、得到你的授权，再把材料交进对应部门的系统。这也是为什么特朗普在现场签署了行政命令，要求各部门逐步把自己的业务接口对接到这个平台上。</p>
-<p>目前已经上线的功能和特点包括：</p>
-<ul>
-<li><strong>政策与资格查询</strong>：回答各类联邦政策与福利疑问，比如自己是否符合 Medicare 医保资格、退伍军人能领哪些补贴、未成年人办护照有什么要求。</li>
-<li><strong>办事步骤与官方链接指引</strong>：梳理各项业务的具体申办流程、所需材料与办理费用，并直接提供对应的官方网站链接（例如如何办理 TSA PreCheck 快速安检、怎么预订国家公园营地）。</li>
-<li><strong>汇集政府官网资料</strong>：系统后台检索范围覆盖大约 2.9 万个联邦政府网站。从现有政府网页里找资料，回答时附上来源链接。</li>
-<li><strong>免注册使用且无商业广告</strong>：公众无需注册或登录账号，打开网页就能直接打字提问，页面没有任何商业广告。</li>
-<li><strong>页面隐私承诺</strong>：网站声明不保存对话，AI 服务商不保留提问与回答；回答可临时缓存最多 2 小时，以提问的哈希值索引。</li>
-</ul>
-<p>后续规划还包括这些代办服务，目前仍以问答和指路为主：</p>
-<ul>
-<li><strong>统一账号登录</strong>：后续将接入联邦现有的统一数字身份工具 Login.gov，免去记多套账号密码的麻烦。</li>
-<li><strong>跨部门一站式改姓</strong>：比如结婚后需要改姓，用户只需上传一次结婚证明，就能同步向社会保障局、国税局和护照办公室申请更新，计划于 2027 年落地。</li>
-<li><strong>护照与 Medicare 在线申办及进度追踪</strong>：未来支持在平台内直接提交医保申请或办理首本护照、用手机自拍证件照并实时预览成品，还能像查快递一样追踪实体证件的派送进度。</li>
-</ul>
-<h2>现场：把政府发布会办成科技新品发布</h2>
-<figure><img /><figcaption>梅隆礼堂发布会舞台：大屏显示“Hello, America”，鲁比奥在台上发言</figcaption></figure>
-<figure><img /><figcaption>特朗普在发布会上讲话，背板印着 America.gov</figcaption></figure>
-<p>这场名为“Hello, America”的发布会选在华盛顿安德鲁·梅隆礼堂举行。主办方是 2025 年设立的国家设计工作室（National Design Studio），该机构专门负责重新设计联邦政府的数字服务与网站界面，由 Airbnb 联合创始人、美国首席设计官乔·格比亚（Joe Gebbia）牵头，团队吸纳了部分前政府效率部（DOGE）的成员。特朗普在现场致辞中感谢了项目首席工程师爱德华·科里斯汀（Edward Coristine，网名“Big Balls”）以及埃隆·马斯克，提到马斯克很早就提出了用技术重塑政府办事流程的设想。</p>
-<p>整场发布会处处透着科技公司办发布会的味道：深色极简背景、超大屏幕演示和真机操作流程。前白宫新闻秘书卡罗琳·莱维特（Karoline Leavitt）与励志演讲家托尼·罗宾斯（Tony Robbins）先登台开场，格比亚随后上台讲解产品的设计初衷，接着医保和医疗补助服务中心（CMS）主任穆罕默德·奥兹（Dr. Mehmet Oz）与国务卿马克·鲁比奥（Marco Rubio）分别演示了具体的办事设想。当天现场还安排了多场行业论坛，英伟达首席执行官黄仁勋、马斯克，以及来自 Meta、Palantir 等科技企业的代表出席。</p>
-<figure><figcaption>特朗普开场讲话：“这不只是一个网站，而是对建国承诺的恢复”（中英字幕，约 1 分 20 秒）</figcaption></figure>
-<h2>对话框背后的模型与数据</h2>
-<p>首页的提问框上写着：“无论你需要政府做什么，从这里开始”。格比亚称，全美每天有约 4000 万人次访问政府网站。</p>
-<figure><img /><figcaption>America.gov 首页提问框界面</figcaption></figure>
-<figure><img /><figcaption>问“怎么办 TSA PreCheck”，系统列出申请步骤、费用和官方链接</figcaption></figure>
-<p>在后台实现上，格比亚在接受 CNBC 采访时介绍，系统在收到用户提问后，会检索联邦政府网站，只调取与提问直接关联的官方内容，拼出答案并附上原始链接。格比亚表示，该系统只采用联邦官方站点的资料，以此避开第三方商业网站陈旧或带有推销性质的内容干扰，而且各部门官网一旦修改了信息，系统能即时感知并同步更新。</p>
-<p>为该对话框提供底层模型支持的包括 Google 的 Gemini 与马斯克旗下的 Grok（现由 SpaceXAI 运营）。Google 公共部门副总裁吉姆·凯利（Jim Kelly）发声明确认了这项合作，称 Gemini 将协助超过 1 亿公众获取公共资源；xAI 方面则没有回应媒体问询。Nextgov 提到，Grok 此前曾因生成深度伪造图像引发过不少争议。</p>
-<p>虽然平台在页面上公布了隐私处理方式，但据科技媒体 FedScoop 报道，白宫、负责运营网站的联邦总务署（GSA）、Google 以及 xAI，均未对外公开具体的采购流程、合同条款或具体采购金额。</p>
-<h2>要让各部门接进来，行政命令怎么推动</h2>
-<p>特朗普在发布会现场签署了建立 America.gov 的行政命令，将平台定性为“联邦政府的统一数字前门”，旨在让公众通过单一入口获取准确信息并在技术具备时办理业务，避免在各机构之间繁琐跳转。白宫在事实说明书中估算，全美公众每年耗费在填报各类联邦表格上的时间大约有近 100 亿小时。</p>
-<figure><img /><figcaption>特朗普在台上举起签好的行政命令，身旁是奥兹等人</figcaption></figure>
-<p>这项命令对纳入整合的服务划出了明确的门槛：仅涵盖过去 12 个月内服务超过 10 万名用户、且本来就支持在线申请或访问的公共服务。国税局（IRS）的报税系统、战争部（原国防部）以及情报机构的服务被明确排除在外。行政管理和预算办公室（OMB）后续可以通过备忘录增减纳入的服务清单。</p>
-<p>在分工与落地步骤上，命令要求联邦总务署（GSA）联合国家设计工作室与 OMB 共同建立并运营 America.gov，并将联邦现有的统一数字身份工具 Login.gov 接入平台。自签署之日起 90 天内，OMB 会向各部门下发具体的实施备忘录；各部门需要梳理符合标准的服务，将现有的公开 API、数据看板和在线填报表单开放接入平台，按照规范接上 Login.gov 认证，并持续向 GSA 和 OMB 报送使用数据与系统运行指标。</p>
-<p>入口统一后，记录仍由各部门保管，审批也由各部门负责，不另建集中存放个人信息的大库。线下窗口、电话、邮寄和各部门原有的线上办事渠道继续保留。</p>
-<p>当天，特朗普还签署了另一项行政命令，要求联邦行政部门在公文、网站、报告等非法律性文件中，停止使用“人工智能”（AI）这一词汇，统一替换为“超级智能”（Super Intelligence，缩写 SI），并指示总统科技助理在 60 天内起草关于该词汇的联邦立法定义提案。</p>
-<h2>现场演示：婚后改姓、医保办理与首本护照</h2>
-<p>在发布会现场，主办方围绕 Login.gov 与统一界面，演示了多项政务办理设想。</p>
-<p>格比亚演示了计划于 2027 年落地的“婚后改姓”流程。过去结婚改姓需要带着材料跑多个部门，而在演示中，用户在输入框打入“我刚结婚了，怎么改名”，系统就会弹出指引入口。用户可以一次性勾选需要同步更新信息的部门（如社会保障局、国税局和护照办公室），随后在网页中上传结婚证明提交即可，无需再分别登录各机构网页重复填写材料。</p>
-<figure><img /><figcaption>格比亚演示婚后改名流程的入口界面</figcaption></figure>
-<figure><img /><figcaption>演示中选择需要同步更新姓名的机构：社保局、国税局与护照办公室</figcaption></figure>
-<figure><figcaption>格比亚现场演示：一份结婚证同步向三家机构申请改名的流程设想（中英字幕，约 40 秒）</figcaption></figure>
-<p>特朗普在演讲中将整合后的数字前门与国会审议中的《SAVE America Act》（要求投票时出示带照片身份证件的法案）联系在一起，表示办证流程简化后，公民拿到有效证件的门槛将显著降低，也就不存在借口了。</p>
-<figure><figcaption>特朗普阐述“一个前门”服务理念（中英字幕）</figcaption></figure>
-<figure><figcaption>特朗普将 America.gov 的便捷认证与《SAVE America Act》挂钩（中英字幕）</figcaption></figure>
-<p>在医保服务板块，CMS 主任奥兹邀请现场观众 Lisa 上台。Lisa 谈到，她虽然在科技行业工作，但在面对复杂的 Medicare 时依然感到无从下手。Medicare 分为 A、B、C 等不同部分，申请时间、逾期罚款和断保问题让她迟迟拿不定主意。Lisa 说，自己甚至问过 Claude，最后还是拖着没办。</p>
-<p>奥兹演示了系统如何根据 Lisa 的个人情况理顺条款并生成办理方案，并在现场展示了一张印有她名字的医保实体卡。奥兹介绍，未来系统还将支持查询接纳 Medicare 的诊所并直接预约挂号，以及跨药房比对处方药价格。奥兹提到，CMS 目前每年光是印制和寄送纸质医保说明手册的花费就接近 1 亿美元；调用个人记录须经用户授权。</p>
-<figure><figcaption>奥兹与现场观众演示 Medicare 申办引导流程（中英字幕，约 1 分 45 秒）</figcaption></figure>
-<p>国务卿鲁比奥重点演示了护照申领的数字化方案。美国国务院此前已上线成人在线护照续期服务并签发了数百万本护照；而鲁比奥在现场展示的，是过去必须去线下网点面签的“首次申请护照”流程。用户通过 Login.gov 登录后，系统自动调取已有的个人基本档案，省去手动重复录入。用户可以通过手机拍照或上传现有照片，并在护照版面中实时预览最终效果，觉得不满意可以多次重拍；核对无误后直接在线刷卡缴费，随后能查看申请进度和预计送达时间。</p>
-<p>白宫和鲁比奥分别给出了几项服务的上线计划：白宫事实说明书指出，护照续期和 Medicare 申请将于年内较晚时候支持；而鲁比奥现场演示的“首次护照在线申领”（First Time Digital Passport Application）难度更大，现场大屏幕幻灯片标注的时间为 2026 年 12 月，鲁比奥表示计划自明年起逐步推行，目标是在 2027 年底让绝大多数美国人能够在线申领新护照或护照卡。</p>
-<figure><img /><figcaption>护照拍照环节：手机端提示“准备好拍照了吗”</figcaption></figure>
-<figure><img /><figcaption>上传或自拍后实时预览照片置入成品护照页的效果</figcaption></figure>
-<figure><img /><figcaption>护照申请提交后的状态追踪页面</figcaption></figure>
-<figure><img /><figcaption>现场大屏显示的首次在线护照申请时间标注：2026 年 12 月</figcaption></figure>
-<figure><figcaption>鲁比奥演示首次护照在线申请流程与时间规划（中英字幕）</figcaption></figure>
-<p>鲁比奥还在现场公布了由国务院与国家设计工作室联合设计的 2028 版美国新护照。新版护照将“United States of America”移至封面顶端，放大了正中的国徽图案。内页插画全部重新绘制，翻动内页时，白头海雕呈动态飞行效果，背景穿插了美国建国 250 年来的历史场景。同时，护照投递包装也由目前的 Priority Mail 塑料自粘袋升级为白色硬盒礼包。</p>
-<figure><img /><figcaption>新版护照设计展示：白头海雕图样</figcaption></figure>
-<figure><img /><figcaption>大屏展示的新版护照内页插画设计</figcaption></figure>
-<figure><img /><figcaption>现行的 Priority Mail 护照塑料邮寄袋</figcaption></figure>
-<figure><img /><figcaption>新版护照及其白色礼盒包装方案</figcaption></figure>
-<figure><img /><figcaption>鲁比奥在台上展示新版护照样品</figcaption></figure>
-<figure><figcaption>鲁比奥介绍新版护照设计理念与包装升级（中英字幕，约 1 分 40 秒）</figcaption></figure>
-<h2>媒体实测：遇上争议话题与冷门政策怎么答</h2>
-<p>上线当天，《新闻周刊》（Newsweek）向 America.gov 提交了 15 个提问，测试其在政治、法律与政策争议话题上的回答表现。</p>
-<p>对于 2020 年大选结果，系统明确回答拜登胜选，列出 306 票对 232 票的选举人票认证结果，并附上国家档案馆与联邦选举委员会的公开记录；被问及是否存在改变选举结果的大规模舞弊时，回答引用官方调查记录说明未发现此类证据。关于特朗普能否在 2028 年再次参选总统，系统援引宪法第 22 修正案认定不可连任第三届。对于两次弹劾记录及纽约州法院陪审团裁定的 34 项重罪罪名，系统均如实列出司法与国会档案，并说明后者属于州法院案件而非联邦案件。</p>
-<p>在联邦机构存在观点分歧的领域，系统直接并列呈现了不同部门的公开文献。例如关于气候变化是否主要由人类活动引起，回答同时援引了国家海洋和大气管理局（NOAA）与环境保护局（EPA）关于温室气体排放的长期科学结论，以及能源部气候工作组 2025 年 7 月发布的侧重不确定性的评估报告。面对这种口径分歧，系统列出了两种表述。被问及五角大楼归属时，首行给出“战争部（原国防部）”，并注明该名称来自行政命令授权的次要称谓，国会法定名称仍为“国防部”。</p>
-<p>在常规政务指引上，测试也显示出较为细致的规则匹配。例如针对跨州搬家（纽约迁往弗吉尼亚）的地址变更，系统说明联邦层面目前没有统一的地址池，必须分别在邮政局、IRS、社保局及退伍军人事务部逐一更新，同时提示驾照和州税归属弗吉尼亚州政府管辖。关于 12 岁未成年人能否申领 Medicare，系统在指出通常不适用的同时，列出了患有终末期肾病的未成年人这一特殊例外，并提示可申请 Medicaid 或儿童健康保险计划（CHIP）。</p>
-<p>此外，社交平台上亦有用户发布录屏测试，显示系统在 2020 年大选与通胀走势等问题上均依官方数据作答，但在被问及爱泼斯坦案相关档案时未予展开。从整体测试来看，即使只查政府官网，不同部门的说法也可能不一致；这个问题仍会出现在回答里。</p>
-<h2>登录统一了，办事规则还得逐项打通</h2>
-<p>针对 America.gov 的上线，多位经历过政府数字化改革的公共技术专家给出了审慎评价。</p>
-<p>美国数字服务局（USDS）前局长米基·迪克森（Mikey Dickerson）直言，在网页最外层套一个对话框，其实只解决了最表层的交互。过去 USA.gov 和 Benefits.gov 也尝试过聚合信息，但真正阻碍业务串联的，是底层各部门职能割裂以及最基本的业务定义冲突。</p>
-<p>迪克森举了一个例子：报税和申请 Medicaid，都要填收入，但两个项目对“收入”的定义并不相同。哪怕用同一个 Login.gov 账号登录，系统也不能把报税时填的数字直接拿来判断医保资格。它还得按对应项目的规则，确认需要哪些收入信息、怎样计算，再把合适的材料交给审批部门。统一登录解决了“你是谁”，各项业务仍要分别解决“你是否符合条件”。</p>
-<p>公民技术联盟（Alliance of Civic Technologists）执行主任克里斯托弗·惠特克（Christopher Whitaker）测试了退伍军人伤残津贴申请，发现系统最终依然是指向 VA 官网的外部链接。他指出，给现有网页套个 AI 壳子很快，但要在 2027 年实现各部门核心业务在平台内部真正办结，涉及大量的底层工程。</p>
-<p>Code for America 首席执行官阿曼达·伦特里亚（Amanda Renteria）强调，评估政务技术现代化的标准，在于其能否在民众面临关键生活节点时提供切实帮助。布鲁金斯学会高级研究员妮科尔·特纳·李（Nicol Turner Lee）则提醒，政府必须建立完善的人工纠错和问责机制，避免弱势群体因算法给出错误信息而错失法定福利，同时绝不能因推行数字化而削减传统的线下窗口和人工服务渠道。</p>
-<p>投资人巴拉吉·斯里尼瓦桑（Balaji Srinivasan）则持乐观态度，他认为将政府办事入口置于公众监督之下有助于持续暴露和修补系统缺陷，一旦跨部门业务流程逐步搬上网，政府服务的透明度和现代化进程将很难再倒退回去。</p>
-<h2>白宫午宴与科技巨头签下的自愿协议</h2>
-<p>在 America.gov 上线当天中午，特朗普在白宫与多家科技公司负责人举行午宴，参会者包括贝佐斯、黄仁勋、纳德拉、阿莫迪、扎克伯格、马斯克以及 OpenAI 联合创始人格雷格·布罗克曼等人。会后白宫公布了由参会企业签署的《白宫超级智能协议》（White House Accord on Super Intelligence）及随附的《前沿责任联合承诺》。</p>
-<figure><img /><figcaption>特朗普公开的《白宫超级智能协议》第一页文件</figcaption></figure>
-<p>协议把安全检查分成四层：</p>
-<ol>
-<li>在模型训练和部署中建立内部控制，监测网络安全、生物安全和化学威胁等维度的能力与安全表现；</li>
-<li>设立内部执行团队，监督风控机制落实并对偏差进行整改；</li>
-<li>引入独立的第三方机构进行外部安全评估；</li>
-<li>由各企业董事会设立独立委员会，专门审查内外部风险报告。</li>
-</ol>
-<p>由于属于企业自愿签署的行业承诺，协议在法律上并不具备强制约束力。特朗普与皮查伊、阿莫迪、扎克伯格、布罗克曼、马斯克及黄仁勋在文件上签了名。</p>
-<p>会后各方表态有所差异。皮查伊表示协议提供了清晰的治理起点；马斯克称这种联合监督和独立审查好比企业间“互相批改作业”，优于各自闭门评测；阿莫迪指出前沿风险确实存在，具体应对机制仍在研讨中；特朗普称该协议在道义上具强约束力，会后还向记者提到一个约 10 人的监督委员会构想。</p>
-</div><div><div><div>来源</div><div><span>Fact Sheet: President Donald J. Trump Streamlines Access to Government Services Through America.gov</span><span>The White House<span>·</span><a href="https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-streamlines-access-to-government-services-through-america-gov/">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://www.whitehouse.gov/presidential-actions/2026/09/streamlining-access-to-government-services-through-america-gov/">Streamlining Access to Government Services Through America.gov（行政命令原文）</a><span>·</span><a href="https://www.state.gov/releases/office-of-the-spokesman/2026/09/secretary-of-state-marco-rubio-at-president-trumps-america-gov-event/">Secretary of State Marco Rubio At President Trump’s America.gov Event</a><span>·</span><a href="https://www.govexec.com/technology/2026/09/white-house-launches-ai-powered-americagov-digital-front-door/416323/">White House launches AI-powered ‘America.gov’ digital front door</a><span>·</span><a href="https://fedscoop.com/trump-launches-ai-site-america-gov/">Trump launches AI-fueled America.gov in bid to tie government services together</a><span>·</span><a href="https://www.cnbc.com/2026/09/29/trump-ai-gemini-grok.html">New AI-powered government website uses Gemini, Grok, Trump official Gebbia says</a><span>·</span><a href="https://www.newsweek.com/trump-ai-government-site-america-controversial-claims-12502680">We Asked Trump's New AI Government Chatbot a Questions About His Controversial Claims</a><span>·</span><a href="https://www.yahoo.com/news/politics/articles/donald-trump-launches-ai-government-144217980.html">Donald Trump launches new AI government website: What to know</a><span>·</span><a href="https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/">Inaugurating The Era Of Super Intelligence</a></div></div></div></div></div><div>
-<div>
-<div>White House Digital Front Door · Deep Dive</div>
-<h1>America.gov：从问清楚，到办成事</h1>
-<div>美国政府把分散的办事信息放进一个 AI 对话框，接下来要把身份认证和各部门的业务接起来。</div>
-<div>现在能用什么 · 代办怎样推进 · 为什么统一登录还不够</div>
-<p>以前办护照、查医保、搬家改地址，得分别找不同部门。America.gov 让人先用一句话问清该怎么办，再沿官方链接去办理。</p>
-<div>
-<div>
-<div>2.9万</div>
-<div>检索涵盖的联邦官网</div>
-</div>
-<div>
-<div>4000万</div>
-<div>全美日均访问政务人次</div>
-</div>
-<div>
-<div>近 100 亿小时</div>
-<div>公众每年填表耗时</div>
-</div>
-</div>
-<p>问答已经上线，代办还需要各部门接入现有服务。行政命令要求整合公开接口、在线表单和 Login.gov 身份认证。</p>
-<div>
-<div>从提问入口，到各部门的办理系统</div>
-<div>前台负责理解问题和找资料，实际办理还需要确认身份、获得授权，再按对应部门的规则提交。</div>
-<div>
-<div>
-<span>表层 · 提问与回答</span>
-<div>统一对话前门（America.gov）</div>
-<p>Gemini 与 Grok 提供模型支持；检索联邦政府官网资料并附来源链接。网站声明不保存对话，回答可临时缓存最多 2 小时。</p>
-</div>
-<div>
-<span>OMB 在命令签署后 90 天内发实施备忘录</span>
-</div>
-<div>
-<span>接下来 · 身份与办理</span>
-<div>Login.gov + 各部门现有服务</div>
-<p>纳入过去 12 个月服务超 10 万用户的在线公共服务，报税、战争部和情报服务除外。各部门保留记录和审批权，原有办事渠道继续使用。</p>
-</div>
-</div>
-</div>
-<p>当前问答与后续代办分阶段推进。发布会展示了流程设计，实际可用服务要随各部门接入陆续开放。</p>
-<div>
-<div>
-<div>
-<span>现在</span>
-<span>当前已上线</span>
-</div>
-<div>问政策、查资格、找办理步骤</div>
-<p>免注册、无广告。可以问医保资格、护照材料、快速安检申请。回答给出官方链接，现阶段办理仍可能跳转部门网站。</p>
-</div>
-<div>
-<div>
-<span>后续规划</span>
-<span>官方规划，尚未上线</span>
-</div>
-<div>登录、提交材料、查询进度</div>
-<p>婚后改姓：一份结婚证向多个机构申请。护照：手机自拍、付款、查送达时间。白宫计划年内接入续期和 Medicare 申请；首次申领目标逐步推行至 2027 年底。</p>
-</div>
-</div>
-<p>统一登录解决了“你是谁”，办理规则还要逐项打通。前 USDS 局长迪克森举例：报税与 Medicaid 对“收入”的定义并不相同。</p>
-<div>
-<div>
-<div>身份</div>
-<p>同一个账号确认身份，减少重复登录、反复证明自己是谁。</p>
-</div>
-<div>
-<div>资格</div>
-<p>不同项目按不同规则判断资格，不能把报税的收入数字直接拿去审核医保申请。</p>
-</div>
-</div>
-<div>
-<p>只查政府官网也会遇到不同口径。《新闻周刊》的气候提问测试中，系统同时列出 NOAA、EPA 和能源部的不同表述。</p>
-</div>
-<div>
-<div>办事是否更省力，要看后台流程能否跑通</div>
-<div>Lisa 在科技行业工作，也问过 Claude，却因 Medicare 规则复杂迟迟没办。她需要的不只是更多资料，而是按自己的情况知道下一步做什么，以及材料提交后能否顺利办结。</div>
-</div>
-</div></div>
 </div></div>
 </div></div></body></html>]]></content:encoded>
 </item>
