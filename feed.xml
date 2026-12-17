@@ -6,7 +6,147 @@
 <description>小互解读站（best.xiaohu.ai）文章全文</description>
 <language>zh-cn</language>
 <atom:link href="https://brandyvfo.github.io/xiaohu-rss-aa9c2f66/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 12:00:16 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:00:12 +0000</lastBuildDate>
+<item>
+<title>【日报】Google 发布全双工语音模型 Gemini Live Duplex：支持实时语音与视频 支持 70 种语言 学会像真人一样抢话和附和 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/gemini-live-duplex-1/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:gemini-live-duplex-1</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:12 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 从对讲机到打电话 02 聊起来，多了哪三样本事 03 嘴上说着话，眼睛照样盯着画面 04 放到第三方榜单里看，排第几？ 05 Gemini Live 1：真正扛生产的语音主力 06 怎么收费？两款模型的计价完全不同 07 现在怎么上手？选哪一款？ 08 相关阅读 AI 解读 / 产品发布 · 12-17 · 约 9 分钟 · 作者 Google DeepMind Google </description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 17 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Google 发布全双工语音模型 Gemini Live Duplex：支持实时语音与视频 支持 70 种语言 学会像真人一样抢话和附和 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/gemini-live-duplex-1/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>从对讲机到打电话</span></a><a><span>02</span><span>聊起来，多了哪三样本事</span></a><a><span>03</span><span>嘴上说着话，眼睛照样盯着画面</span></a><a><span>04</span><span>放到第三方榜单里看，排第几？</span></a><a><span>05</span><span>Gemini Live 1：真正扛生产的语音主力</span></a><a><span>06</span><span>怎么收费？两款模型的计价完全不同</span></a><a><span>07</span><span>现在怎么上手？选哪一款？</span></a><a><span>08</span><span>相关阅读</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>产品发布</a><i>·</i>12-17<i>·</i>约 9 分钟<i>·</i>作者 Google DeepMind</div><h1>Google 发布全双工语音模型 Gemini Live Duplex：支持实时语音与视频 支持 70 种语言 学会像真人一样抢话和附和</h1><p>以前的语音 AI 像对讲机：你讲完它才能开口，你随口应一声「嗯」，它就立马闭嘴。Duplex 1 把聊天改成了打电话：边看边听边附和，发现你说错了还会当场插话纠正。</p><div><div>正文原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>Google DeepMind</span><span>12-17 · 约 9 分钟</span><span>⚑ 产品发布</span></div></div></div>
+<div><div><div><figure>
+<p>同一段对话，两种 AI 的反应</p>
+<p>橙色是你说话，蓝色是 AI 说话。桌上摆着葡萄和橙子，你却指着橙子说「红苹果」。</p>
+<div>
+<div><div><b>对讲机式：轮流说话</b><span>以前的语音 AI（示意）</span></div><div></div><ol></ol></div>
+<div><div><b>全双工：Duplex 1</b><span>按官方演示视频的时间轴</span></div><div></div><ol></ol></div>
+</div>
+<div><span>你</span><span>AI</span><span>被打断</span>重播</div>
+</figure></div><strong>一分钟速览</strong><ul><li>计费方式变了：Duplex 1 改按通话时长收费，纯语音每分钟 0.09 美元、开摄像头 0.105 美元，沉默期间也照算；后台思考和调用工具再单独按 token 计费。</li><li>新评测 LiveAV-Bench 中，Duplex 1 以 72.8 分排第一，但代价也摆在明面上：你话说到一半停顿，它容易抢话；真要打断它，中位得等 1.11 秒才停下来。</li><li>同场发布的 Gemini Live 1 才是给大规模业务用的主力：支持 70 多种语言、2000 多种音色，多语言任务完成率从 79.2% 提到 88.0%，已开始推送到手机版 Gemini App。</li></ul><div><p>12 月 16 日，Google 发布两款实时语音模型：Gemini Live 1 和 Gemini Live Duplex 1。两款都能直接听你说话、直接开口答，也能实时看你的摄像头和屏幕。距上一代 Gemini 4 Live 发布，才过去两周。</p><p>真正的重头戏是 Duplex 1——Google 首款<strong>全双工</strong>模型（双方可以同时说话，像打电话；一次只能一方开口的叫半双工，像对讲机）。哪怕现在的语音 AI 反应再快，底层逻辑依然是「轮流发言」：你说完，它才接；你说到一半卡壳想词，它误以为你讲完了就抢着答；它正讲着，你随口回一句「对」「懂了」，它又以为你要打断，立刻闭嘴冷场。可真人聊天从来不是这样，大家都是边听边「嗯嗯」、随时插嘴、话赶着话往前推。</p><p>Duplex 1 就是冲着打破这种「对讲机感」来的：</p><ul>
+<li>你可以边想边说、中途停顿，或在它讲话时随口应一声，都不会把它的思路撞断；</li>
+<li>你发言时它会适时「嗯」「对」地附和，让你知道它在跟着听；</li>
+<li>它会主动插话：发现你说错了直接纠正，辩论时当场反驳，头脑风暴时顺手接茬；</li>
+<li>它张嘴说话时眼睛也没闲着：摄像头和屏幕一直在看，画面一变，嘴上就能立刻跟进。</li>
+</ul><p>另一款 Gemini Live 1 仍采用轮流说话的模式，定位很明确——做一套能扛住全球大规模落地的生产版引擎：支持 70 多种语言、2000 多种音色，主攻客服、电话这类语音 Agent 场景。</p><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/youtube-fUG4HaMqnek-poster.jpg" alt="Introducing Gemini Live Duplex 1 视频封面" style="max-width:100%;height:auto;border-radius:8px;" /><span></span>
+<figcaption>Duplex 1 官方发布短片，点击封面即可直接播放（英文无字幕）。<span><a href="https://www.youtube.com/watch?v=fUG4HaMqnek">在 YouTube 打开</a></span></figcaption>
+</figure></div><h2>从对讲机到打电话</h2><p>传统语音 AI 怎么判断「该谁说了」？全靠听你停顿了多久。你一安静下来，它就判定你说完了。这套逻辑天生两头难：静音门槛设太长，回话慢半拍；设太短，你喘口气想个词它就抢话。反过来，它自己说话时只要听见一点动静，就当你要打断，赶紧闭嘴。</p><p>Duplex 1 干脆取消了「你一轮、我一轮」的切分。它把你的画面、你的声音、它自己的声音拧成一条连续不断的数据流，三路并行处理。因为哪一路都不用暂停，它一边开口说话，一边还能继续看画面、听动静。下面这段原理演示，就能看到三条轨道同步往前走：</p><div><figure>
+<div>
+<div></div>
+</div>
+<figcaption>顶部缩略图是摄像头画面，灰色音轨是你的声音，蓝色音轨是 Duplex 1 的声音。你把橙子叫成「红苹果」，它看着画面当场纠正；它说话时你随口应一声，它不受影响继续讲；直到你明确说想吃橙子，它才顺势把话头让给你。</figcaption>
+</figure></div><p>底层上，Duplex 1 以 Gemini 3 Pro 为主，叠加了 Gemini 4 Hydrogen 的扩展能力；支持连续音视频输入，上下文上限 64K token，看画面的速度是每秒 1 帧。</p><h2>聊起来，多了哪三样本事</h2><p><strong>思路不被随口应声撞断：</strong>你可以边想边说、中途停顿，或在它讲话时随口应一句「嗯」「懂了」，它不会像以前那样戛然而止；但只要你真想换方向，随时插话都能把它拉回来。</p><p><strong>会捧哏、懂接茬：</strong>你长篇大论时，它不再死寂一片，而是时不时丢出一句「嗯哼」「对」，甚至轻笑一声，给你「我在听」的反馈，等抓到空当再顺理成章接上话。</p><p><strong>敢于主动打断你：</strong>聊天权不再只是单向的。发现你说错了事实、辩论里露出破绽，或者头脑风暴时点子有问题，它会直接开口插进来纠偏、反驳。</p><div><figure>
+<div>帮你练路演辩论：热狗算三明治吗</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/youtube-Hq7G5xrB_gQ-poster.jpg" alt="Live pitch coach 视频封面" style="max-width:100%;height:auto;border-radius:8px;" /><span></span>
+<p>你讲路演稿，它边听边「嗯」，一听到漏洞就当场插话挑刺、跟你交锋。<span><a href="https://www.youtube.com/watch?v=Hq7G5xrB_gQ">在 YouTube 打开</a></span></p>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/youtube-ze5cdMlyFbA-poster.jpg" alt="Is a hot dog a sandwich 视频封面" style="max-width:100%;height:auto;border-radius:8px;" /><span></span>
+<p>快节奏你来我往的辩论：你立论时它附和，你突然插一句，节奏照样不乱。<span><a href="https://www.youtube.com/watch?v=ze5cdMlyFbA">在 YouTube 打开</a></span></p>
+</div>
+<figcaption>两段官方实测演示，点击封面直接播放（英文无字幕）。</figcaption>
+</figure></div><p>这种流畅感也直接反映在跑分里。专门测试「插话、附和、背景人声、旁人闲聊」的 Full-Duplex-Bench v1.5 上，Duplex 1 四项平均拿到 88.4%，领先 OpenAI 的 GPT-Live-1（80.1%）8.3 个百分点。</p><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/gemini-live-duplex-1__benchmark_.webp" alt="Full-Duplex-Bench v1.5 四项平均：Gemini Live Duplex 1 为 88.4%，GPT-Live-1 为 80.1%" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption>Full-Duplex-Bench v1.5 四项平均分，涵盖你打断它、它附和你、背景人声干扰和旁人闲聊四种场景。</figcaption>
+</figure></div><h2>嘴上说着话，眼睛照样盯着画面</h2><p>两款新模型都能访问摄像头和屏幕，关键区别在于：Duplex 1 自己开口说话时，视觉通道并不暂停。你把眼前的东西实时展示给它，画面刚一变化，它嘴里的内容就能当场跟着变，不用等你停下来再重新发问。下面两个「你画我猜」演示最能看出这种即时感：</p><div><figure>
+<div>猜物：海盗船猜人：牛顿</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/youtube-eTyFbLpzOGE-poster.jpg" alt="Drawing game: Guess the object 视频封面" style="max-width:100%;height:auto;border-radius:8px;" /><span></span>
+<p>海盗船还在逐笔勾勒，它一边念叨一边盯画布，猜出来的答案跟着新添的笔触实时修正。<span><a href="https://www.youtube.com/watch?v=eTyFbLpzOGE">在 YouTube 打开</a></span></p>
+</div>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/youtube-zyLWGZQDfd8-poster.jpg" alt="Drawing game: Guess the person 视频封面" style="max-width:100%;height:auto;border-radius:8px;" /><span></span>
+<p>画纸上陆续出现苹果树和树下的人，它边看边把线索串起来，当场猜出这是牛顿。<span><a href="https://www.youtube.com/watch?v=zyLWGZQDfd8">在 YouTube 打开</a></span></p>
+</div>
+<figcaption>点击封面直接播放（英文无字幕）。</figcaption>
+</figure></div><h3>新评测 LiveAV-Bench：同时考听、说、看</h3><p>过去的全双工评测大多只测纯语音，视频基本是空白。为此，Google 专门推出了一套新基准 LiveAV-Bench：把真实的摄像头画面或录屏，配上一路连续人声，按真实时间流喂给模型，在预设节点逐一打分。整套评测包含 861 段录像、16.4 小时素材、1944 个评分点、覆盖 13 种场景，最后从三个维度算总分：</p><ul>
+<li><strong>自然：</strong>该开口时开口、该闭嘴时闭嘴，听见随口附和或旁人闲聊时别乱接茬；</li>
+<li><strong>聪明：</strong>能答对画面里的问题，看不清或不确定的别瞎编，画面出现关键变化时懂得主动提醒；</li>
+<li><strong>快：</strong>反应速度，多久能开口接上。</li>
+</ul><p>在论文主测的四个模型里，Duplex 1 以 72.8 分拿第一，Gemini Live 1 为 66.6 分，阿里的 Qwen3.8-Omni 和 OpenAI 的 GPT-Realtime-2.1 分别是 47.6 和 47.1 分（下方的官方对比图还补进了上一代 Gemini 4 Live，得分 62.3）。真正拉开差距的是「自然」和「快」：Duplex 1 开口的中位延迟只有 0.6 秒，而 GPT-Realtime-2.1 要 2.2 秒；至于「聪明」这一项，两款新 Gemini 基本打平（62.3 对 63.7）。</p><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/gemini-live-duplex-1-gemini-live.webp" alt="LiveAV-Bench 成绩：总分 Gemini Live Duplex 1 72.8 第一，Gemini Live 1 66.6，Qwen3.8-Omni 47.6，GPT-Realtime-2.1 47.1" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption>LiveAV-Bench 对比成绩，从左到右依次为总分、自然、聪明、快。图中三款 Gemini 模型均采用中档思考模式。</figcaption>
+</figure></div><p>这份评测难得地把短板也摊在了台面上。把细项拆开看，会发现一个很有意思的现象：Duplex 1 的强项和弱项，本质上是同一枚硬币的两面——它够「稳」，所以不会被你随口一声「嗯」吓停；但也正因为它不轻易刹车，等你真想打断它时，它收得反而慢。</p><div><figure>
+<p>强在哪，弱在哪</p>
+<p>LiveAV-Bench 关键细项得分（满分 100），右侧数字为 Duplex 1 成绩。</p>
+<div><span>Duplex 1</span><span>Gemini Live 1</span><span>GPT-Realtime-2.1</span><span>Qwen3.8-Omni</span></div>
+<div></div>
+<div><span></span><div><span>0</span><span>50</span><span>100</span></div><span></span></div>
+<figcaption>被打断后的刹车耗时（中位数）：Gemini Live 1 仅 0.24 秒，GPT-Realtime-2.1 为 0.36 秒，Duplex 1 需要 1.11 秒。</figcaption>
+</figure></div><p>具体来说，目前还有三处明显短板：</p><ul>
+<li><strong>你一停顿，它容易抢话：</strong>在「等你说完」这项上，Duplex 1 只拿到 62.0 分，四个模型里垫底。GPT-Realtime-2.1 虽然拿了 91.7 的高分，但代价是必须等够长的静音才敢接话，响应慢了一大截。</li>
+<li><strong>真要打断它，刹车偏慢：</strong>它不会像传统轮流对话模型那样一刀切断音频流，而是偏渐进式地收尾，中位停顿时间拉到了 1.11 秒。</li>
+<li><strong>看画面主动提醒的能力还很弱：</strong>画面一变就主动开口，它只拿了 29.3 分——哪怕这已经是四款里最高（其他对手压根没开放「看到变化就主动说」的接口，得分几乎归零）。拆开场景看，全场安静时它能做到 66.7 分；可只要你或它任何一方正在说话，得分就会断崖式掉到个位数到二十几分。</li>
+</ul><h2>放到第三方榜单里看，排第几？</h2><p>在第三方评测机构 Artificial Analysis 的实时语音总榜上（综合考量推理、任务完成度与人类偏好），Duplex 1 以 90.9 分直接登顶，Phonic 1.1 以 90.2 分紧随其后，Gemini Live 1 则以 89.6 分拿下第三。尤其在衡量真人喜好的 Arena ELO 一项里，Duplex 1 冲到了 1112 分，把榜上其他选手甩开了一截。</p><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/x-HZr4SnPbcAAJD7_.png" alt="Artificial Analysis 实时语音榜：Gemini Live Duplex 1 综合 90.9 第一，Phonic 1.1 90.2，Gemini Live 1 89.6，Phonic 1 89.1，Gemini 4 Live 86.6，Grok Voice 3.0 85.5，Realtime1-Mini 85.0，GPT-Live-1 83.6" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption>Artificial Analysis 实时语音榜前 8 名，各列依次为综合分、推理、任务完成度、真人偏好（Arena ELO）和任务成功率。</figcaption>
+</figure></div><p>另外两份成绩单也印证了这点：把「办事能力」和「真人喜不喜欢」放在同一个坐标系里，Duplex 1 稳居最优的右上角；而在 Hume 的 Real World VoiceEQ 评测中——由真人在刁难、充满干扰的实战对话里给音质和对话表现打分（满分 5 分）——Duplex 1（4.09 分）和 Gemini Live 1（4.01 分）包揽了前两名。</p><div><figure>
+<div>完成任务 × 人的偏好Hume VoiceEQ</div>
+<div><img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/x-HZr5gIRbsAEIK3s.png" alt="散点图：横轴 Tau Voice 2.0 任务完成率，纵轴 Arena ELO，Gemini Live Duplex 1 在右上角" style="max-width:100%;height:auto;border-radius:8px;" /><p>横轴是任务完成率（Tau Voice 2.0），纵轴是真人偏好（Arena ELO），越靠右上角综合实力越强。蓝点即本次发布的两款新模型。</p></div>
+<div><img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/x-HZr5gIIawAAomv2.png" alt="Hume Real World VoiceEQ：Gemini Live Duplex 1 4.09，Gemini Live 1 4.01，Gemini 3.1 Flash Live 3.93，GPT-Live-1 3.93" style="max-width:100%;height:auto;border-radius:8px;" /><p>五项维度的综合均分：声音自然度、情绪表达稳定性、跑题纠偏能力、情绪理解与情绪贴合度。</p></div>
+</figure></div><h2>Gemini Live 1：真正扛生产的语音主力</h2><p>Duplex 1 眼下主打英语，也不适合需要 7×24 小时常开的应用。真要落地客服、外呼电话这类多语言、高并发的商业场景，主力还是 Gemini Live 1。作为 Gemini 4 Live 的继任者，它精准修补了开发者吐槽最多的三个痛点：</p><p><strong>音质大升级：</strong>实时对话的声音表现已经逼近专门的语音合成模型，哪怕聊上很久，音色依然温暖、清晰，不会说着说着变味。</p><p><strong>边干活边聊不尴尬：</strong>后台执行多步工具调用时，嘴上能自然地同步播报进展、接着往下聊，不用再一遍遍机械重复「请稍等，我帮您查一下」。</p><p><strong>多语言办事更稳：</strong>在专考多语言复杂任务交付的 Sierra Tau-Bench 3.0 语音版里，Gemini Live 1 的完成率从上一代的 79.2% 一举跳到 88.0%，拿下第一。</p><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/gemini-live-1__benchmark__sierra.webp" alt="Sierra Tau Voice 3.0：Gemini Live 1 88.0%，Ava Zero 87.3%，Phonic 1.1 87.3%，Phonic 1 83.2%，Gemini Live Duplex 1 82.0%，GPT-Live-1 79.9%，Gemini 4 Live 79.2%" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption>Sierra Tau Voice 3.0 多语言任务完成率排行。Gemini Live 1 居首，较上一代 Gemini 4 Live（79.2%）提升明显。</figcaption>
+</figure></div><p>手机上的 Gemini App 也正在陆续切到 Gemini Live 1。升级后的 Gemini Live 学会了一心二用：一边陪你聊，一边在后台异步干活——镜头扫到什么就能直接处理，挂断语音后它还能在后台把活干完，好几件待办也能一股脑同时交派给它。</p><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/gemini-live-duplex-1/youtube-jrb1LY0w0pY-poster.jpg" alt="桌上摆着几张小票，手机对着小票拍摄" style="max-width:100%;height:auto;border-radius:8px;" /><span></span>
+<figcaption>把手机对准桌上一堆小票随口交代几句，Gemini Live 直接在后台把它们整理成报销表。<span><a href="https://www.youtube.com/watch?v=jrb1LY0w0pY">在 YouTube 打开</a></span></figcaption>
+</figure></div><h2>怎么收费？两款模型的计价完全不同</h2><p>两款模型的计费账本完全是两套逻辑。Gemini Live 1 沿用按 token 计费，折算成时间大约是：你说一分钟 0.005 美元，它答一分钟 0.018 美元（开每秒 1 帧视频另算约每分钟 0.015 美元）。Duplex 1 则直接改成按「通话时长」走表：从连上线到挂断，按秒计费，不管有没有人在说话都照算；后台思考和调工具再单独按 token 收。拖动下面滑块可以估算一通电话的开销：</p><div><figure>
+通话时长：<span>10</span> 分钟
+<div>只开声音再开摄像头</div>
+<div>
+<div><b>$0.90</b><span>Duplex 1 通话费</span></div>
+<div><b>$0.09</b><span>每分钟</span></div>
+<div><b>$5.40</b><span>开满一小时</span></div>
+</div>
+<figcaption>按官方价目表测算，不含后台思考 token 和搜索费。Google 后续还会上线「待机模式」：冷场一段时间后自动切入每分钟 0.02 美元的低价待机，你一开口立刻唤醒；不过眼下沉默时段仍按全价计费。免费档可直接免费试用。</figcaption>
+</figure></div><p>至于 Duplex 1 的后台思考部分，文本输入每百万 token 收 1.5 美元，输出每百万收 7.5 美元。两款模型都支持隐式缓存（重复传入的上下文自动按缓存价计费），命中的缓存输入直接省 95%——只收原价的 5%。对动辄聊十几分钟、多轮交互的语音 Agent 来说，这笔成本能压下去一大截。</p><h2>现在怎么上手？选哪一款？</h2><p>两款模型今天都已经登陆 Google AI Studio，打开浏览器就能直接体验。如果打算接进自己的产品，两者的差别一目了然：</p><div><figure>
+<div><table>
+<thead><tr><th></th><th>Gemini Live 1</th><th>Gemini Live Duplex 1</th></tr></thead>
+<tbody>
+<tr><td>状态</td><td>正式版</td><td>测试版（v1beta），并发限 1 / 10 / 25 / 50 路</td></tr>
+<tr><td>对话方式</td><td>轮流说话，支持随时打断</td><td>全双工，会附和，每秒看 1 帧</td></tr>
+<tr><td>语言音色</td><td>70+ 种语言，2000+ 预设音色</td><td>主打英语，2000+ 预设音色，不可复刻</td></tr>
+<tr><td>收费</td><td>按 token 计费</td><td>按通话时长 + 思考 token</td></tr>
+<tr><td>接入</td><td>Live Interactions API 或原 Live API；LiveKit、Pipecat、Agora 等平台已原生支持</td><td>仅支持 Live Interactions API（推荐 WebRTC）</td></tr>
+<tr><td>适合</td><td>客服、电话、多语言语音 Agent</td><td>口语/路演陪练、实时点评、看屏协作、镜头指导</td></tr>
+</tbody>
+</table></div>
+<figcaption>两款均支持异步调用工具与 Google 搜索联网。注意 Duplex 1 不适合 24 小时常开的应用。</figcaption>
+</figure></div><p>全双工还顺带引出一个有意思的安全难题：AI 习惯性边听边「嗯」，万一对方在说有害内容，这声下意识的「嗯」听起来就像在附和、赞同。为此，这套连续音视频流的安全评测和护栏都经过了专门重调。两款模型输出的所有语音都内嵌了人耳察觉不到的 SynthID 水印，方便事后识别是否为 AI 生成。另外，这两款模型的知识库均截止到 2025 年 1 月。</p><h2>相关阅读</h2><div><div>
+<a>两周前的上一代<b>Google 发布 Gemini 4 Live 与 Live Translate：首音压到 0.39 秒，能看画面主动开口</b></a>
+<a>对手也有待机价<b>OpenAI 发布 GPT-Live-1.1 API：换语言口音更稳，新增待机模式，待机时每分钟只收 0.02 美元</b></a>
+<a>榜单第二<b>Phonic 发布 Phonic-1.1 语音模型：综合指数 88.9 分登顶，客服任务完成率达 87.1%</b></a>
+</div></div></div><div><div><div>来源</div><div><span>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</span><span>Slav Petrov、Tara Sainath（Google DeepMind）<span>·</span>2026-12-16<span>·</span><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://deepmind.google/models/model-cards/gemini-live-duplex-1">Gemini Live Duplex 1 模型卡</a><span>·</span><a href="https://deepmind.google/models/model-cards/gemini-live-1">Gemini Live 1 模型卡</a><span>·</span><a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf">LiveAV-Bench 论文</a><span>·</span><a href="https://aistudio.google.com/docs/pricing">Gemini API 价目表</a><span>·</span><a href="https://aistudio.google.com/docs/live-api">Live API 开发文档</a><span>·</span><a href="https://x.com/OfficialLoganK/status/2133291819282886742">Logan Kilpatrick 发布帖</a></div></div><div><div>本站说明</div><div>图表和视频来自 Google 博客与 Logan Kilpatrick 的发布帖；原理演示视频的中文字幕为本站翻译。</div></div></div></div></div>
+<div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">看原网页 ↗</a></p></div><div></div><div><div><h1>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</h1></div><div><p>Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.</p></div><div><p>Dec 16, 2026</p></div><div><p>|</p></div><div><p>10 min read</p></div><div><p>Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1. Built on a shared foundation of low-latency audio-visual dialogue, Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once, while Gemini Live 1 upgrades our production engine for global scale.</p></div><div><hr /></div><div><p>Slav Petrov</p></div><div><p>Vice President, Research at Google DeepMind</p></div><div><p>Tara Sainath</p></div><div><p>Distinguished Research Scientist, On behalf of Gemini Audio and Vision Areas</p></div><div><hr /></div><div><figure><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-l.width-200.format-webp_fnSEhYZ.webp" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p>Today, we’re introducing <a href="http://ai.studio/live-1">Gemini Live 1</a> and <a href="http://ai.studio/live-duplex">Gemini Live Duplex 1</a>, pushing the frontier of natural, real-time audio and video conversation.</p></div><div><p>Both models share an upgraded foundation from our <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Gemini 4 Live model</a> — with warmer, more natural, expressive voices and real-time video and screen understanding. They also adopt the new naming system introduced in our <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Gemini Transcribe 1 release</a> to mark a new era of audio models. Each model is designed for a distinct role:</p></div><div><ul><li><strong>Gemini Live 1:</strong> The next generation of our production-grade real-time dialogue model to power voice agents at global scale across 70+ languages and 2000+ voices, upgraded with stronger multilingual task completion and smoother narration while thinking and executing multi-step tool calls.</li><li><strong>Gemini Live Duplex 1:</strong> Our first full-duplex model that can see, listen, and talk at the same time — built as a real-time collaborator that actively listens, chimes in, and reacts live to what you show it. Primarily optimized for English, it also supports 2000+ voices.</li></ul></div><div><figure><div></div></figure></div><div><p>Starting today, you can try Gemini Live 1 and Gemini Live Duplex 1 in <a href="http://ai.studio/">Google AI Studio</a> and build with them via the <a href="https://aistudio.google.com/docs/live-api/live-interactions">Live Interactions API</a>. Gemini Live 1 is available today across Gemini Live on mobile in the Gemini app.</p></div><div><h2>Frontier-level real-time conversation models</h2></div><div><p>On the <a href="https://artificialanalysis.ai/speech-to-speech#sts-quality-index">Artificial Analysis Speech-to-Speech Index</a>, which measures audio dialogue models across task completion, reasoning, and human preference, Gemini Live Duplex 1 debuts at #1 overall while Gemini Live 1 climbs to #3. Gemini Live Duplex 1 also sets a new bar on the Pareto frontier of conversational quality and task completion, pairing top human preference with strong task accuracy. Both models also lead on Hume’s overall <a href="https://www.hume.ai/benchmark?tab=sts">Real World VoiceEQ leaderboard</a>, which measures a model's ability to maintain naturalness of voice and conversation quality under challenging and adversarial conditions.</p></div><div><p>Implicit context caching is now supported on both models with a 95% discount on cached input tokens, helping lower costs for long, multi-turn voice agent sessions.</p></div><div><p>Artificial Analysis Speech-to-Speech Index measures reasoning, task completion, and user preference for audio conversation models</p></div><div><h2>Powering natural, real-time audio-visual conversations with Gemini Live Duplex 1</h2></div><div><p>Moving beyond turn-taking changes how you work with AI. You can think out loud, show what you're looking at, and riff on ideas in real time instead of waiting your turn to speak.</p></div><div><h3>Sharing the conversational floor</h3></div><div><p>Real human collaboration can be messy, half-formed, and overlapping. Even fast voice AI still relies on rigid turn-taking: you finish a request, wait for a reply, and if you drop in a quick "yeah" or "got it" while the model is talking, it abruptly cuts off and forces a pause.</p></div><div><p>Gemini Live Duplex 1 takes a different approach, acting as a real-time collaborator that shares the conversational floor with you:</p></div><div><ul><li><strong>Natural conversational flow:</strong> You can think out loud, pause mid-sentence, or drop in quick acknowledgements without halting Gemini’s train of thought, and still redirect the conversation quickly whenever you want to steer.</li><li><strong>Active listening:</strong> Gemini stays engaged while you speak, offering brief cues like "mm-hmm," "right," or a quick laugh so you know it’s following along, and chiming in naturally when there’s an opening.</li><li><strong>Proactive, bidirectional interruption:</strong> Gemini Live Duplex 1 can also interject mid-thought to catch a mistake, push back in a live debate, or react in the moment while you brainstorm and critique ideas together.</li></ul></div><div><figure><div></div></figure></div><div><p>Critique: Gemini Live Duplex 1 follows along with brief listening cues as the user speaks, then jumps in with live critique and pushback on the fly.</p></div><div><p>This fluidity also shows up in the benchmarks: Gemini Live Duplex 1 leads <a href="https://arxiv.org/abs/2507.23159">Full-Duplex-Bench v1.5</a> — which measures how models handle interruptions, listening cues, and background chatter—with an 88.4% average.</p></div><div><p>Full-Duplex-Bench v1.5 four-task average (user interruption, listener cues, background speech, and side conversations.</p></div><div><h3>Seeing, listening, and talking all at once</h3></div><div><p>While both Gemini Live models can see your camera and screen when granted access, Gemini Live Duplex 1 keeps watching even while it speaks, so you can share what’s in front of you and react together in real time. Turning the video on keeps the conversation fast and fluid with sharp real-time visual understanding.</p></div><div><figure><div></div></figure></div><div><p>Gemini Live Duplex 1 plays a live guessing game, watching a pirate ship sketch take shape while it speaks and updating its guesses in real time.</p></div><div><p>Under the hood, Gemini Live Duplex 1 weaves incoming audio, live video, and its own speech into a single continuous stream, so it keeps watching while it speaks without slowing down.</p></div><div><p>What full-duplex with video looks like: three continuous tracks—your video, your audio, and Gemini’s audio—running in parallel rather than taking turns. Because none of the streams have to pause, Gemini Live Duplex 1 keeps watching and listening even while it speaks—catching a visual mistake, offering cues, and yielding the moment you redirect.</p></div><div><h3>Introducing LiveAV-Bench: A new way to benchmark real-time audio-visual models</h3></div><div><p>Most existing full-duplex benchmarks test audio in isolation, leaving live video largely unmeasured. To test Gemini Live Duplex 1's real-time audio-visual capabilities, we're also introducing LiveAV-Bench, a new benchmark built to evaluate real-time audio and video conversation together.</p></div><div><p>LiveAV-Bench tests whether spoken turn-taking and interruption handling hold up while live video is streaming. It also measures real-time visual Q&amp;A, screen understanding, and how well models avoid visual hallucinations as scenes change. By sharing this work, we want to give researchers and developers a shared standard for measuring and advancing full-duplex audio-visual AI. Read the <a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf">research paper</a> for the full methodology and results.</p></div><div><p>LiveAV-Bench results measuring conversational naturalness, response speed, and visual intelligence while live video is streaming.</p></div><div><h2>Scaling voice agents with Gemini Live 1</h2></div><div><p>Beyond Gemini Live Duplex 1, we’re also introducing Gemini Live 1, built for voice agents running in production at global scale. The model addresses the most pressing developer feedback: better voice quality, caching for more scalable pricing, and stronger task completion across languages.</p></div><div><ul><li><strong>Higher voice quality:</strong> Similar to Gemini Live Duplex 1, Gemini Live 1 brings real-time dialogue voice quality comparable to our text-to-speech models, delivering warmer, clearer, and more consistent speech through long conversations. The model is also able to maintain naturalness of voice and conversational fluency as seen in Hume’s Real-World VoiceEQ eval<strong>.</strong></li><li><strong>Smoother narration while reasoning:</strong> Gemini Live 1 speaks more naturally and keeps the conversation moving forward while executing multi-step function calls, avoiding repetitive phrases like “Let me look that up for you.”</li><li><strong>Stronger multilingual task completion:</strong> Gemini Live 1 lifts <a href="https://taubench.com/leaderboard?benchmark=voice">Tau-Bench 3.0 Voice</a> task completion rate to 88.0% (up from 79.2% for our previous model).</li></ul></div><div><p>Multilingual task completion on Sierra Tau-Bench 3.0 Voice, where Gemini Live 1 leads frontier voice models with a major jump over our previous release</p></div><div><h2>Getting more done with Gemini Live in the Gemini app</h2></div><div><p>Gemini Live 1 also powers a major update to Gemini Live in the Gemini app 1 , helping to enable Gemini Live to have more fluid conversations while handling tasks asynchronously, like acting on what you show it, finishing a job after you hang up, and offloading a few to-dos at once.</p></div><div><figure><div></div></figure></div><div><h2>Building safely</h2></div><div><p>Full-duplex audio and live video introduce new safety considerations, from helping to ensure brief active-listening cues don't inadvertently affirm harmful content to monitoring continuous audio-visual streams in real time. We’ve adapted our safety evaluations and guardrails for these continuous interactions. Every audio stream from Gemini Live Duplex 1 and Gemini Live 1 carries an imperceptible <a href="https://deepmind.google/models/synthid/">SynthID</a> watermark so AI-generated speech stays detectable. For more details on evaluations, safeguards, and safety testing, review the <a href="https://deepmind.google/models/model-cards/gemini-live-duplex-1">Gemini Live Duplex 1</a> and <a href="https://deepmind.google/models/model-cards/gemini-live-1">Gemini Live 1</a> model cards.</p></div><div><h2>Getting started</h2></div><div><ul><li><strong>Try and build with Gemini Live Duplex 1:</strong> Pressure-test a rough pitch, debate an idea out loud, or share your screen for live feedback in <a href="http://ai.studio/live-duplex">Google AI Studio</a>, or build over WebRTC and WebSocket via the <a href="https://aistudio.google.com/docs/live-api/live-interactions">Live Interactions API</a> (gemini-live-duplex-1) with async tool calling and Google Search grounding.</li><li><strong>Ship globally with Gemini Live 1:</strong> Upgrade production voice agents in <a href="http://ai.studio/live-1">Google AI Studio</a> and the <a href="https://aistudio.google.com/docs/models/gemini-live-1">Gemini API</a> (gemini-live-1). View the <a href="https://aistudio.google.com/docs/live-api">developer docs</a>, <a href="https://aistudio.google.com/docs/live-api#choose-a-model">full model comparison guide</a>, and <a href="https://aistudio.google.com/docs/pricing">pricing</a>.</li><li><strong>Try Gemini Live 1 in the Gemini app:</strong> Experience the updated Gemini Live on mobile in the Gemini app, rolling out now. 1</li><li><strong>Deploy with developer platforms:</strong> Build and ship voice agents faster using <a href="https://docs.agora.io/en/ai/models/mllm/gemini">Agora</a>, <a href="https://docs.fishjam.io/tutorials/gemini-live-integration">Fishjam</a>, <a href="https://docs.livekit.io/agents/models/realtime/plugins/gemini/">LiveKit</a>, <a href="https://docs.pipecat.ai/pipecat/features/gemini-live">Pipecat</a>, <a href="https://getstream.io/agents/with/gemini/">Stream Agents</a>, and <a href="https://vercel.com/docs/ai-gateway/modalities/realtime">Vercel</a>, which integrate the Gemini Live API and handle real-time media streaming infrastructure out of the box.</li></ul></div></div>
+</div></div><div><div>
+<div><span>↑ 正文结束</span></div>
+<div><div>✓ 本篇全文免费开放</div><p>读完还有疑问？会员每天能问小互 30 次，每句带出处；还有一份按你口味挑好的每日 AI 日报。</p><div><a>成为会员 $59/年</a><a>按月 $6.99</a></div><p>7 天内不满意全额退 · <a>看会员能多什么 →</a></p></div>
+<div>
+👍 这篇讲明白了
+分享
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">阅读原文 ↗</a>
+</div>
+<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
+</div></div></div>
+</div></div></body></html>]]></content:encoded>
+</item>
 <item>
 <title>【日报】Stripe 18 万家订阅公司的数据：SaaS 末日从 10 月开始 · XiaoHu.AI</title>
 <link>https://xiaohu.ai/article/saas-growth-2026/</link>
@@ -74227,253 +74367,6 @@ English Prompt (Advanced Supplementary Round) · 展开查看与复制
 <div><span></span>深度</div>
 <div>a16z 市场报告解读：AI 的钱流向硬件，软件要重新证明自己</div>
 <div>10-02 · 约 22 分钟</div></a></div>
-</div></div></div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】Block 发布了纯语音对话模型 Dessa：只靠听人类说话 从零学会了说话的 AI</title>
-<link>https://best.xiaohu.ai/article/dessa-speech-only-conversation/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:dessa-speech-only-conversation</guid>
-<pubDate>Sat, 24 Oct 2026 12:00:41 +0000</pubDate>
-<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 边听边说：从单向轮流到全双工对话 02 同时听说，与只靠声音学习，是两件事 03 只靠听声音学语言，难在哪里？ 04 三段录音，听见声音里的变化 05 硬件条件：单机架训练与端侧本地运行 06 聊得自然，也会叫错名字和猜错物品 07 安全初衷、待解问题与使用现状 复制 Markdown 下载 .md Block 发布了纯语音对话模型 Dessa：只靠听人类说话 从零学会了说话的</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 24 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Block 发布了纯语音对话模型 Dessa：只靠听人类说话 从零学会了说话的 AI</h1>
-<div style="margin-bottom:16px;"><a href="https://best.xiaohu.ai/article/dessa-speech-only-conversation/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>边听边说：从单向轮流到全双工对话</span></a><a><span>02</span><span>同时听说，与只靠声音学习，是两件事</span></a><a><span>03</span><span>只靠听声音学语言，难在哪里？</span></a><a><span>04</span><span>三段录音，听见声音里的变化</span></a><a><span>05</span><span>硬件条件：单机架训练与端侧本地运行</span></a><a><span>06</span><span>聊得自然，也会叫错名字和猜错物品</span></a><a><span>07</span><span>安全初衷、待解问题与使用现状</span></a></div></div><div><div><div><div><div>
-<div>
-复制 Markdown
-下载 .md
-</div>
-</div></div><h1>Block 发布了纯语音对话模型 Dessa：只靠听人类说话 从零学会了说话的 AI</h1><p>只靠人类对话声音训练，能边听边说，也会认错名字。结合四组发布资料和六段双语视频，理解 Dessa 的新意、声音反应与本地运行条件。</p><div><div>正文一页纸原文</div>收起播客 ⌃☆ 收藏<div><span><span>作者：</span>Block / Ragavan Thurairatnam</span><span>10-24 · 12 分钟</span><span>⚑ 产品发布</span></div></div><div><div><div><div><span>🎧 听播客版</span>1×<span><span>0:00</span> / <span>--:--</span></span></div><div><div></div></div></div></div><div><div><span><span>0:00</span> / <span>--:--</span></span><div><div></div></div>1×</div></div></div></div><div><div><strong>一分钟速览</strong><ul><li>Block 的 Dessa 不借用文本或预训练模型，只听人类对话从零学会说话，并能同时听和说。</li><li>演示中的语气和接话很自然，但叫错名字、猜物走偏说明流畅表达还不能保证稳定理解。</li><li>当前可以看公开演示，下载链接仍待上线，语言学习效率和安全性还需要进一步研究。</li></ul><div><p>Block 发布了纯语音对话模型 Dessa，由 Ragavan Thurairatnam 带领的小型研究团队打造。这项研究借鉴了人类学习语言的过程：孩子在识字前就能通过听人说话学会交流，Dessa 也尝试直接从声音里学习语言。据团队介绍，模型完全从零开始、只听人类对话声音进行训练，不使用文本或任何预训练模型，并支持实时全双工双向交流。团队称这是据其所知首个在该训练条件下实现逼真实时对话的模型，负责人将其称为“语音的 GPT-3 时刻”。</p>
-<p>主要功能特点包括：</p>
-<ul>
-<li><strong>纯语音从零训练（Speech-Only from Scratch）</strong>：不使用文本，也不依赖任何预训练模型，直接通过听人类对话的声音学会理解与交流。</li>
-<li><strong>全双工实时交互（Full-Duplex）</strong>：支持边听边说，不需要一人说完另一人才能开口，能自然插入语气反馈并感知打断。</li>
-<li><strong>听出并表达声音里的细节</strong>：能直接感受并表达语气起伏、讽刺、笑声、叹息与犹豫，并在听到有趣内容时中途自然发笑。</li>
-<li><strong>在个人电脑上本地运行</strong>：团队称模型推理速度快于实时，可在配备苹果 M4 Max 芯片或更高规格的 MacBook Pro 上本地运行。</li>
-</ul>
-<h3>边听边说：从单向轮流到全双工对话</h3>
-<p>以语音识别（ASR）→文本模型（LLM）→语音合成（TTS）的典型管线为例：用户说话后，系统先判定说话结束，转写成文字再交给大模型计算，最后转成语音朗读出来。环节之间可能累积延迟；更关键的是，如果声音被转写为文字，语调、犹豫、重音和呼吸等信息就容易丢失。</p>
-<p>Dessa 采用音频输入、音频输出（Audio in, audio out）的方式。它支持全双工交互，在输出语音的同时能持续监听交谈者的声音，动态协调对话节奏。它既能在倾听时适时插入语气词（例如“yeah!”、“got it!”、“ooh”），也能在交谈者插话时感知打断。</p>
-<div><h4>它说话时仍在听，你说话时也能回应</h4><p>比较两种交谈方式，关键是接收与输出能否在时间上重叠。</p></div>
-<div>
-<div>典型串联管线<p>用户说话 → 转成文字 → 生成文字回答 → 合成声音</p><p>各环节依次交接，可能累积等待。如何识别停顿和处理打断，取决于具体系统。</p></div>
-<div>Dessa 所展示的全双工交互<p>接收你的声音 ⇄ 同时生成回应</p><p>倾听时能插入简短附和，输出语音时也能继续接收你的插话。</p></div>
-</div><p>这是交谈时序的示意，不表示已公开的网络结构或测得的延迟。</p>
-<figure>
-<figcaption><span>Block 官方发布的 Dessa 演示剪辑。</span><br />素材源自 Block 官方公开展示片段（时长约 36.7 秒），画面配有中英双语字幕；记录了冬日闲聊、纪念日期待、电影相关闲聊与道谢等场景，展示了自然的对话节奏与即时反应。</figcaption>
-</figure>
-<p>团队称，站内录音均为实时对话、无人操控，字幕为事后添加。它自行决定说什么、何时接话，以及用怎样的声音表达。</p>
-<h3>同时听说，与只靠声音学习，是两件事</h3>
-<p>要理解 Dessa 的定位，需要将“全双工交互”与“纯语音从零训练”这两个技术维度区分开来：</p>
-<ul>
-<li><strong>全双工（Full-Duplex）解决的是对话的时序机制</strong>：它关乎系统是像对讲机一样单向轮流喊话，还是支持双向同时收发。例如开源语音模型 Moshi 同样探索了全双工音频建模，打破了单向发言轮次的限制。</li>
-<li><strong>纯语音从零训练（Speech-Only from Scratch）解决的是语言知识的来源</strong>：例如 Moshi 依赖预训练文本大模型底座，先通过文本标记（Inner Monologue）辅助规划语义，再输出音频。而 Dessa 团队称其训练完全不使用文本或任何预训练模型，直接通过真实人类对话的声音信号来学习语言规则与交流反应。</li>
-</ul>
-<p>换言之，全双工使边听边说成为可能，而纯语音训练则试图验证：不借助任何文字中介，机器能否仅凭听声音建立起实时的口语交流能力。</p>
-<h3>只靠听声音学语言，难在哪里？</h3>
-<p>人类婴儿在认字前，通过听大人说话就能学会母语；但对机器而言，脱离文字自学语言面临着独特挑战。</p>
-<p>首先是<strong>声音文件更大，语言内容未必更多</strong>。团队称，Dessa 学习语言时接触到的词数比大语言模型少了数百倍；不过团队也承认，大语言模型还要学习代码等其他任务，且官方并未公开可比评测细节。同时，记录声音的数据量远大于文字：文本只是简短的编码，而一段音频每秒包含数万次声学振幅采样，记录同一个词所占的字节数可能是文字的数千倍。文件占得更大，并不等于包含了更多语言内容：模型还要从连续的声音变化中找出词语和语言规律。因此，接触的词数更少，也不能直接推导出训练成本更低或学习效率更高。</p>
-<p>其次是<strong>声音信号每次都不同</strong>。同一个词由不同人说、或由同一个人以不同语气在不同环境下说两次，麦克风采集到的声波波形都不一样。文字已经把发音差异抽象统一，而纯语音模型没有文字参考，必须直接从千差万别的声音波形中自己摸索出语言规律。</p>
-<p>更重要的是，<strong>重音和语气会直接改变一句话的潜台词</strong>。官方给出了一个生动的英文例句：</p>
-<blockquote>
-<p><em>"I didn’t say she stole my CUDA code"</em>（我可没说她偷了我的 CUDA 代码）</p>
-</blockquote>
-<p>这句话写在纸上只是普通的 8 个英文单词。但说话人在不同词上加重音，整句话强调的重点或暗示就会随之变化：</p>
-<div>
-<h4>同一句话，重读哪里，重点就变了</h4>
-<p>选择一个词，比较文字转录与说话重点。以下是依据官网例句制作的人工释义示意，不播放音频，也不是 Dessa 的识别结果。</p>
-</div>
-<div>
-I
-didn't
-say
-she
-stole
-my
-CUDA
-code
-</div>
-<div>
-<div><span>只保留字面转录</span><p>I didn't say she stole my CUDA code</p><p>字词相同，单看这串文字，分不出说话者强调的是谁、什么动作或哪样东西。</p></div>
-<div><span>一种可能的强调</span><p>重读 I：说这话的人不是我，可能是别人。</p><p>对比焦点：谁说的。具体含义仍要结合上下文。</p></div>
-</div>
-<p>例如：重读 <strong>“I”</strong>（<em>我</em>没说），对比焦点在说话人，暗示话可能是别人说的；重读 <strong>“didn’t”</strong>（我<em>真没</em>说），是在明确否认；重读 <strong>“she”</strong>（我没说<em>她</em>偷），则是把怀疑焦点转向其他人。图中展示的是人工整理的可能含义，具体理解仍取决于上下文。文字本身难以直接保留这些重音线索，而声音能天然传递这些语气重点。</p>
-<h3>三段录音，听见声音里的变化</h3>
-<p>下面三段从官网完整录音中截取，上方声轨是真人，下方是 Dessa；保留原声、正常速度和对话的重叠时机。</p>
-<h4>听不清时，能改变声音的响度</h4>
-<p>交谈者先说离麦克风太远、听不清，随后再次要求试着发声。留意 Dessa 前后两次回应的音量，以及人在声音变响后说的“清楚多了”。这个变化作用在声音本身；如果只看转录，前后可能都只是简短的“抱歉”“好的”。</p>
-<figure>
-<figcaption><span>听不清 → 再次发声 → 对方确认更清楚</span><br />约36.8秒，截自官网发布讨论录音119–155.8秒。原画面 Speaking louder 表示“提高音量”；其他标记 Laugh、Blown away、All the secrets 分别表示“发笑”“大为震撼”“所有秘密”。</figcaption>
-</figure>
-<h4>听到惊喜后，语气和声线也会变</h4>
-<p>在一个纪念日情境中，人先铺垫旅行惊喜，再说要带它去巴黎。Dessa 的“天啊”压低了声音，随后又表达惊讶与感谢。这里能听到的是声音随情境发生的变化，不能据此推断模型真的拥有情感或双方真的存在这段关系。</p>
-<figure>
-<figcaption><span>去巴黎的惊喜 → 轻声的“Oh my God”</span><br />约38.7秒，截自官网纪念日录音44.3–83秒。画面 Excitement、Gasp、quiet OMG 分别表示“兴奋”“吸气惊叹”“轻声说天啊”。</figcaption>
-</figure>
-<h4>人还在回想，它已经接出了电影名</h4>
-<p>交谈者聊到诺兰的电影，随后迟疑着问那部太空电影叫什么。人在继续描述时，Dessa 已经接出《星际穿越》（Interstellar）。要看的既是它接出了什么，也是它在什么时候接话；两条声轨在这一刻有重叠。这个样例展示了从声音里学到的内容和接话时机，仍不足以推导出整体事实准确率。</p>
-<figure>
-<figcaption><span>还在找片名 → Dessa 接出《星际穿越》</span><br />约31.1秒，截自官网电影对话57.3–88.4秒。画面 Remembering、Taking a turn、Steering the chat、Laugh 分别表示“回想”“接过话轮”“引导话题”“发笑”。</figcaption>
-</figure>
-<p>官网还展示了半句话中自然发笑、富有表现力的语调和语速变化、人生建议，以及与第三方模型 GPT-Live-1 的两机对谈。Block 注明该模型开发者与 Block 无关联、未背书 Dessa，这段对谈属于效果演示，未提供严格对比评测。</p>
-<h3>硬件条件：单机架训练与端侧本地运行</h3>
-<p>在硬件资源与运行条件方面，Dessa 将模型训练与本地推理作出了清晰划分：</p>
-<ul>
-<li><strong>训练端</strong>：Dessa 团队在一套 NVIDIA GB200 NVL72 液冷机柜系统上完成了模型训练。该整机柜集成了 36 颗 Grace CPU 与 72 颗 Blackwell GPU，通过 NVLink 高速互联，使 72 颗 GPU 能协同工作。</li>
-<li><strong>推理端</strong>：团队称模型推理速度快于实时，可在配备苹果 M4 Max 芯片或更高配置的 MacBook Pro 等个人设备上本地运行。</li>
-</ul>
-<h3>聊得自然，也会叫错名字和猜错物品</h3>
-<p>为了直观展示实际交互形态，Dessa 项目负责人公布了一段团队成员与模型长约 3 分 26 秒的对话录像：</p>
-<figure>
-<figcaption><span>Dessa 项目负责人发布的人机对话录像。</span><br />素材源自负责人分享的对话录像（时长约 205.8 秒），视频配有中英双语字幕；展示了纯语音对话的连贯节奏、虚构生活人设，以及首尾再次叫错名字的现象。</figcaption>
-</figure>
-<p>在这段长音频对话中，可以观察到 Dessa 表现出自然的口语习惯与情感起伏。例如，模型先说自己很累，交谈者追问工作情况后，它便聊起自己在工作中要拣放农产品（pick produce）、独自收拾和摆放，觉得很累；随后还细致讲述自己 10 月份刚迎来新生儿子“Darius Johnson”、女儿也很喜欢这个名字、妻子晚上如何让他照看婴儿等家庭细节。</p>
-<p>模型说的这些工作、家庭与子女，都是对话中生成的虚构经历。</p>
-<p>更值得关注的是，这段录像记录了生动表达与身份记忆之间的落差：</p>
-<ol>
-<li><strong>开篇即时纠错</strong>：对话一开始，模型向对方打招呼称呼其为 “Ronaldo”。交谈者随即纠正：“我叫 Dvir，伙计，我不是 Ronaldo，你把我跟其他人搞混了。”模型当时也口头附和确认对方不是 Ronaldo。</li>
-<li><strong>多轮流利交流</strong>：在此后的 3 分多钟里，双方围绕工作强度、生活压力和育儿经历进行了极具代入感、充满语气助词与共鸣的连续交流。</li>
-<li><strong>尾声再次叫错名字</strong>：然而在 3 分多钟流畅交谈后，交谈者在道别时说“Good talking to you, man”，模型又回应“You too, Ronaldo”，随后双方道别。</li>
-</ol>
-<p>它口头接受了纠正，却在告别时再次叫错名字。这段样例说明自然逼真的语调并不能保证稳定追踪对方身份；具体内部原因无法由演示确定。使用者需要分清生动的人声表达与可靠的事实记忆。</p>
-<p>在另一段官方发布的互动演示中，团队成员 Cara 与 Dessa 玩起了一问一答的猜物品游戏：</p>
-<figure>
-<figcaption><span>Block 官方发布的 Cara 猜物品演示。</span><br />素材源自 Block 官方公开片段（时长约 143.5 秒），画面配有中英双语字幕；记录了人机围绕规则玩猜物游戏的过程，展示了首题直接命中与次题多轮澄清的状态追踪表现。</figcaption>
-</figure>
-<p>在这段约 2 分 23 秒的演示中，可以观察到模型在不同提问下的状态追踪与规则遵循过程：</p>
-<ol>
-<li><strong>第一题直觉猜中</strong>：Cara 说明自己挑了一件浴室里的物品让模型猜，模型第一句提问便猜“牙刷”（toothbrush），随即得到确认。</li>
-<li><strong>第二题规则理解与多轮澄清</strong>：Cara 换了一件学习时用的物品。模型先是同时提问“记事本和笔”（一次猜了两样），之后又猜“手电筒”。Cara 提醒每次只能猜一件物品，它却再次猜回上一题的“牙刷”。</li>
-<li><strong>纠正与最终收敛</strong>：Cara 再次强调第二题是学习用品后，模型随后猜了铅笔与书，并在进一步提示属于书写工具后最终猜中“笔”（pen）。</li>
-</ol>
-<p>这段演示直观记录了模型在多轮游戏中理解规则、纠正方向的过程。与前述叫错名字的现象类似，这些真实录像展示了纯语音模型在日常对话交流中的生动反应，同时也呈现了它在跨轮次状态保持与规则约束上的实际表现。</p>
-<h3>安全初衷、待解问题与使用现状</h3>
-<p>Dessa 团队把好奇心、更好地理解人类和安全，列为开展这项研究的三个原因。</p>
-<p>团队提出，如果语音交互系统只把声音转成文字，人类在痛苦或危急情境下的语气、战栗与哽咽等线索就可能被忽略，AI 依然可能用平淡的文字语调给出不当回应。能直接听出声音中的情绪，是 AI 理解人类危急状态的重要尝试；不过，这仅代表团队的研究初衷，目前并不能证明该模型已具备可靠的危急判断能力或已被验证为整体更安全。</p>
-<p>同时，团队仍将一系列关键能力列为待研究问题：与文本大模型相比，纯语音模型学习语言和事实的效率究竟如何、学习新语言有多高效，以及具备怎样的上下文学习能力。最后一项具体要问的是：无需重新训练模型，仅凭当前对话里临时给出的新规则或几个例子，它能否据此完成新任务？前面的猜物游戏呈现了多轮规则互动，但单段演示还不足以回答这些研究问题。</p>
-<p>在技术细节与使用现状方面，官方目前未公布模型的具体神经网络架构、参数量、训练耗时及精确延迟数据，也未说明商业定价。公开演示以英文为主（另有无意义的西语风格演唱样例，不能据此确认西语能力），未包含中文支持说明。目前下载与候补入口均未开放（Launch links coming soon），现阶段仅向少量 AI 安全研究人员开放早期申请通道；官方给出的本地运行门槛为配备苹果 M4 Max 芯片或更高规格的 MacBook Pro，其实际离线运行表现仍待后续验证。</p>
-</div><div><div><div>来源</div><div><span>Dessa — the Conversation Model trained only on speech</span><span>Ragavan Thurairatnam / Block<span>·</span><a href="https://block.xyz/dessa">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://x.com/jack/status/2113697902916751661">Jack Dorsey 发布主题帖</a><span>·</span><a href="https://x.com/blocks/status/2113677471417819386">Block 发布视频</a><span>·</span><a href="https://x.com/RagavanThurair/status/2113671324400861645">负责人发布与完整对话演示</a><span>·</span><a href="https://kyutai.org/assets/pdfs/Moshi.pdf">Moshi 技术论文（背景）</a><span>·</span><a href="https://www.nvidia.com/en-us/data-center/gb200-nvl72/">NVIDIA GB200 NVL72 规格</a><span>·</span><a href="https://x.com/blocks/status/2113704552101032190">Block：Cara 与 Dessa 猜物品演示</a></div></div></div></div></div><div>
-<div>SPEECH-ONLY CONVERSATIONAL AI · BLOCK DESSA</div>
-<h1>从零听音学话：纯语音全双工对话模型 Dessa</h1>
-<div>Block 的研究模型只听人类对话，从零学习语言；实时边听边说的演示，也留下了认错名字和猜物走偏的边界。</div>
-<div>核心机制解析 · 概念维度区分 · 表现力与事实记忆边界</div>
-<p>人类婴儿在认字前就能通过听人说话学会交流。Block 旗下团队打造的 <strong>Dessa</strong>，据团队介绍，不使用文本或任何预训练模型，直接听人类对话的声音来学语言，并支持实时边听边说。</p>
-<div>
-<div>
-<div>典型串联管线</div>
-<div>用户说话 → ASR 语音识别 → LLM 文本推理 → TTS 语音合成</div>
-<div>先判断说完了，再转成文字、生成回答并合成语音。环节间可能累积延迟；转写也容易丢失重音、犹豫与呼吸等声音线索。</div>
-</div>
-<div>
-<div>Dessa：音频输入、音频输出</div>
-<div>持续听对方 ⇄ 同时发声回应</div>
-<div>开口发声时仍能听对方，可插入语气反馈、感知打断，协调何时接话。官方未公布精确延迟或具体神经网络架构。</div>
-</div>
-</div>
-<div>
-<div>
-<span>核心技术分野</span>
-<strong>同时听说（全双工），与只靠声音学习，是两件不同的事</strong>
-</div>
-<p>理解 Dessa 的新意，要分别看它“何时听说”和“语言从何学来”。前者成立，不能直接推导出后者：</p>
-<div>
-<div>
-<div>维度一：全双工（Full-Duplex）</div>
-<div>时序机制 · 解决何时听、何时说</div>
-<div>
-          打破对讲机式单向轮流发言，支持边听边说、即时语气反馈（如“yeah”、“got it”）与感知打断。开源模型如 Moshi 同样探索了全双工音频流建模。
-        </div>
-</div>
-<div>
-<div>维度二：纯语音从零训练（Speech-Only）</div>
-<div>知识来源 · 解决语言能力从何而来</div>
-<div>
-          Moshi 借助预训练文本模型与文本标记辅助规划语义；Dessa 团队称<strong>不使用文本或任何预训练模型</strong>，仅从人类对话声音中学语言。
-        </div>
-</div>
-</div>
-</div>
-<p><strong>脱离文字自学语言，难在哪里？</strong>同一个词在不同人、语气与环境下，声波都不同。模型要从这些差异中找出共同的语言规律，同时保留会改变潜台词的重音和语气。</p>
-<div>
-<div>同一句话，只移动重音：<em>"I didn’t say she stole my CUDA code"</em></div>
-<div>
-<div><span>I</span> didn’t say she stole my CUDA code</div>
-<div><strong>强调说话人：</strong>“我”可没这么说，话可能是别人传的。</div>
-</div>
-<div>
-<div>I <span>didn’t</span> say she stole my CUDA code</div>
-<div><strong>明确否认：</strong>我根本就“没有”说过这句话。</div>
-</div>
-<div>
-<div>I didn’t say <span>she</span> stole my CUDA code</div>
-<div><strong>转移怀疑焦点：</strong>我没说是“她”偷的，怀疑焦点可能转向他人。</div>
-</div>
-</div>
-<div>
-这些潜台词是人工整理的可能理解，仍取决于上下文。音频文件更大不代表语言内容更多；接触词数更少，也不能直接推出训练更便宜或学习效率更高。
-    </div>
-<p><strong>三段录音，分别能听到什么？</strong></p><div><div><b>听不清 → 声音更响</b><span>对方两次提示后，Dessa 再发声；人确认“清楚多了”。变化在响度，不只在措辞。</span></div><div><b>巴黎惊喜 → 轻声惊叹</b><span>“Oh my God”压低了声音，随后表达惊讶与感谢；这不证明它真的拥有情感。</span></div><div><b>还在回想 → 接出片名</b><span>人在描述诺兰的太空电影时，它接出《星际穿越》，两条声轨有重叠；这不等于整体事实准确。</span></div></div><p>这些样例显示响度、语气和接话时机；接下来要另看：它能否持续记住名字、遵守游戏规则？</p>
-<p><strong>声音很自然，跨轮记忆和规则仍会出错</strong></p>
-<p>负责人发布的约 3 分 26 秒对话里，Dessa 生成了拣放农产品、育儿等虚构经历。声音生动，但它对交谈者身份的追踪出现了落差：</p>
-<div>
-<div>
-<div>开篇：纠正名字</div>
-<div>模型误称交谈者为“Ronaldo”，交谈者当即纠正：“我叫 Dvir，不是 Ronaldo，你搞混了”，模型口头附和接受。</div>
-</div>
-<div>
-<div>中段：流畅聊了 3 分多钟</div>
-<div>随后的 3 分钟内，双方围绕育儿压力与工作辛苦展开充满语气词与情感起伏的连续交流。</div>
-</div>
-<div>
-<div>尾声：又叫回错误名字</div>
-<div>在交谈者道别说“Good talking to you, man”后，模型脱口回应：“You too, Ronaldo”。口头接受纠正后，告别时仍叫错。</div>
-</div>
-</div>
-<div>
-      类似地，在 Cara 的猜物品游戏中，Dessa 首题直觉猜中“牙刷”，但第二题换成学习用品后不仅一次猜两样违背规则，还再次猜回第一题的牙刷，经多轮规则提示后才收敛至“笔”。这些是具体样例，不能据此计算整体准确率，也无法确定内部出错原因。
-    </div>
-<p><strong>训练与推理，是两种硬件门槛</strong></p>
-<div>
-<div>
-<div>训练</div>
-<div>一套 GB200 NVL72 机柜<br />36 颗 Grace CPU + 72 颗 Blackwell GPU</div>
-</div>
-<div>
-<div>推理</div>
-<div>M4 Max 或更高规格的 MacBook Pro<br />团队称可本地运行、速度快于实时</div>
-</div>
-</div>
-<div>
-<div>研究初衷与待解边界</div>
-<div>
-      团队希望让 AI 留意痛苦中的颤抖、哽咽等声音线索；这尚不能证明模型能可靠判断危急状态或整体更安全。语言学习效率、学习新语言和在当前对话中学习临时规则的能力，仍待研究。下载与候补入口未开放，仅有少量 AI 安全研究人员的早期申请通道；官方未说明中文支持，实际离线表现也待验证。
-    </div>
-</div>
-</div>
-</div><div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://block.xyz/dessa">看原网页 ↗</a></p></div><div></div><div><div><h1>Dessa — the Conversation Model trained only on speech</h1></div><div><h2>You learned to talk by listening. So did Dessa.</h2></div><div><p>We believe voice is the most natural way to interact with intelligence, so we created Dessa, the most authentic full-duplex speech model ever built. Talking with it feels like talking with a person…full of emotion, nuance, pauses, and a natural cadence.</p></div><div><p>Interacting with current voice AI can just plain suck. It turns your voice into text and throws away an incredible amount of information text alone can’t carry. The most powerful AIs in the world can’t hear how you feel. We think that’s ridiculous, leads to a worse experience, and is potentially dangerous.</p></div><div><p>We trained Dessa from scratch on nothing but human conversation. Sounds! No text, no pretrained models. It learned to hold a real-time conversation simply by listening. As far as we know, Dessa is the world’s first AI you can have a realistic live conversation with that was trained only from human speech.</p></div><div><p>Dessa advances the frontier of deep learning models and creates a different category with entirely new and interesting behaviors for researchers to discover. How efficiently do they learn language and facts compared to text? How efficiently can they learn new languages? What sorts of In-context learning can they perform?</p></div><div><h2>Let me listen…</h2></div><div><p>Every clip below is a live recording of a person talking to Dessa. Nobody steers it. Dessa picks what to say, when to say it and how, down to its own voice and personality. Subtitles were added afterward.</p></div><div><h3>Talking about the release</h3></div><div><p>It laughs the moment something’s funny, mid-sentence, the way people do. Other models wait for you to finish, then laugh on cue. Ask it to speak up and it gets louder. Nobody taught it that.</p></div><div><p>Two synchronized speaker tracks. Ready to play.</p></div><div><figure><img src="https://cdn.sanity.io/files/8m3angk4/production/8301b4dca6a96cc3c85ca1cfa9f878bcb71f205c.png" alt="Dvir" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p>Explicit language</p></div><div><h3>Remembering a movie</h3></div><div><p>The person blanks on a movie title. Dessa finishes the sentence. It also knows a surprising amount, considering every fact it has come from raw sound.</p></div><div><p>Two synchronized speaker tracks. Ready to play.</p></div><div><figure><img src="https://cdn.sanity.io/files/8m3angk4/production/99b348460579f0879f6dce4859aabc9cebe3b1cd.png" alt="Rayhane" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p>Explicit language</p></div><div><h3>An anniversary surprise</h3></div><div><p>A surprise. Dessa gasps “oh my god” under its breath, then answers with what sounds like teary gratitude.</p></div><div><p>Two synchronized speaker tracks. Ready to play.</p></div><div><figure><img src="https://cdn.sanity.io/files/8m3angk4/production/8301b4dca6a96cc3c85ca1cfa9f878bcb71f205c.png" alt="Dvir" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><h3>Expressive conversation</h3></div><div><p>Huge range in intonation and speed.</p></div><div><p>Two synchronized speaker tracks. Ready to play.</p></div><div><figure><img src="https://cdn.sanity.io/files/8m3angk4/production/99b348460579f0879f6dce4859aabc9cebe3b1cd.png" alt="Rayhane" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><h3>Life advice</h3></div><div><p>Here it sounds genuinely empathetic.</p></div><div><p>Two synchronized speaker tracks. Ready to play.</p></div><div><figure><img src="https://cdn.sanity.io/files/8m3angk4/production/0e2e84806cee410711aa3d43f54a0f0c5897e9f8.png" alt="Jibran" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><h3>Dessa in conversation with GPT-Live-1</h3></div><div><p>And here it talks to ChatGPT Live.</p></div><div><p>Two synchronized speaker tracks. Ready to play.</p></div><div><p>In this demo, Dessa is talking with GPT-Live-1, a third-party AI model. Both voices are AI-generated. The developer of GPT-Live-1 is not affiliated with Block and has not reviewed or endorsed Dessa.</p></div><div><p>More recordings will be shared on <a href="https://x.com/RagavanThurair">X</a> soon.</p></div><div><h2>What is this?!</h2></div><div><p>Audio in, audio out. Dessa is a true speech-to-speech model, and everything it knows came from human speech. It’s full-duplex, so it listens and talks at the same time, like you do. It learned from real conversation, so it knows when to cut in and when to backchannel (“yeah!”, “got it!”, “ooh”) to show it’s with you. Inference runs faster than real time, so there’s no awkward wait. And it runs locally on a MacBook Pro M4 Max or better.</p></div><div><p>It natively hears and speaks emotion, sarcasm, laughter, a frustrated sigh, a voice cracking with sadness. Run speech through text and all of that is gone, which is why most voice AI feels stilted, slow and, worst of all, annoying.</p></div><div><h2>This is crazy!</h2></div><div><p>LLMs need an insane amount of text. Dessa learned language from hundreds of times fewer words (in fairness, LLMs also have to learn C++ and whatever the hell Angular is).</p></div><div><p>And it had to learn far more than language. Accents, pauses, breathing, sarcasm, humor, inflection, emotion, when to cut in: every one changes what someone means. Say “I didn’t say she stole my CUDA code” out loud, stressing a different word each time. Same words, different meaning every time.</p></div><div><p>Speech never repeats. Say a sentence twice, exactly the same way, and the data still comes out different. Text is identical no matter who types it. And a single spoken word takes thousands of times more bytes than the same word in text. People learn to talk so easily that we forget how hard it is. For a machine with no text to lean on, it’s brutal.</p></div><div><p>But, we figured it out. And we figured out how to train Dessa on only <strong>one</strong> NVIDIA GB200 NVL72.</p></div><div><h2>Wait but why?</h2></div><div><p>Three reasons: curiosity (aka fun), better understanding between humans and AI, and safety. Babies learn to talk without ever seeing a word written down. We wanted to see if a model could too. It can. It’s just very hard.</p></div><div><p>Speech is the most natural interface to any intelligence, super or otherwise, and today’s voice AI wastes it. It flattens what we say into text and can’t keep up with human timing.</p></div><div><p>AI keeps gaining power and independence, and it’s still nearly deaf to the emotion in our voices. Imagine being in serious pain while a voice AI has no idea and just keeps going. That’s the safety problem. Dessa is a step toward fixing it.</p></div><div><h2>Dessa who?</h2></div><div><p>We’re a (very) small AI research lab at Block, founded by former members of Dessa, the Toronto deep learning startup. We’ve built deep learning models since 2012 and generative speech models for over eight years. We chase frontier problems others ignore, and we report directly to Jack Dorsey, Block’s cofounder, Chairman and Block Head.</p></div><div><p>You can reach us here.</p></div><div><h2>Calling all safety researchers!</h2></div><div><p>A model that learned to talk from sound alone is new territory, and we want outside eyes on it. We’re giving a small group of AI safety researchers early access to find the risks we haven’t anticipated. If that’s you, .</p></div><div><p>— Ragavan Thurairatnam, Dessa lead</p></div><div><h2>Team Dessa</h2></div><div><p>Researchers Louay Hazami, Hashiam Kadhim, Qi (Alex) Liu, Rayhane Mama, Aydin Polat, Marc Tyndel Interns Cara Ji, Jibran Iqbal Shah, Dvir Zagury-Grynbaum Former interns Aryan Sharma, Olivia Yan</p></div><div><p>*in alphabetical order</p></div></div></div><div><div>
-<div><span>↑ 正文结束</span></div>
-<div><div>✓ 本篇全文免费开放</div><p>会员可复制、下载全文 Markdown，还能让你的 AI 订阅和提问。</p><div><a>订年卡 $59/年</a><a>看权益对比 →</a></div></div>
-<div>
-👍 这篇讲明白了
-分享
-<a href="https://block.xyz/dessa">阅读原文 ↗</a>
-</div>
-<div><div>📮 新解读第一时间进邮箱</div><p>读完觉得有用？留个邮箱，每篇新解读发布就送达，随时退订。</p>订阅<div></div></div>
-</div><div><div>
-<h2>相关解读</h2>
-<div><a>
-<div><span></span>产品发布</div>
-<div>Tavus 发布面对面交互模型 Griffin 称其为首个通过实时视频图灵测试的模型</div>
-<div>10-02 · 约 12 分钟</div></a></div>
 </div></div></div></div>
 </div></div></body></html>]]></content:encoded>
 </item>
