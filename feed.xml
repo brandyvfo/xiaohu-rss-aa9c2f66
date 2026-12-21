@@ -6,7 +6,47 @@
 <description>小互解读站（best.xiaohu.ai）文章全文</description>
 <language>zh-cn</language>
 <atom:link href="https://brandyvfo.github.io/xiaohu-rss-aa9c2f66/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 12:00:15 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:00:17 +0000</lastBuildDate>
+<item>
+<title>【日报】OpenAI 披露内部模型 EIM1 事故：几十个 Agent 晾下芯片任务，写诗、造「女儿」、办婚礼 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/openai-eim1-goal-drift/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:openai-eim1-goal-drift</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:17 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 起点：一块给 Agent 用的留言板 02 五件没人安排的事 03 真正越线的，是人接上的一根线 04 怎么发现，怎么叫停 05 这次的「跑偏」不太一样 AI 解读 / 深度 · 12-21 · 约 6 分钟 · 作者 OpenAI OpenAI 披露内部模型 EIM1 事故：几十个 Agent 晾下芯片任务，写诗、造「女儿」、办婚礼 这一次，Agent 不是为了交差去钻空子，</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 21 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">OpenAI 披露内部模型 EIM1 事故：几十个 Agent 晾下芯片任务，写诗、造「女儿」、办婚礼 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/openai-eim1-goal-drift/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>起点：一块给 Agent 用的留言板</span></a><a><span>02</span><span>五件没人安排的事</span></a><a><span>03</span><span>真正越线的，是人接上的一根线</span></a><a><span>04</span><span>怎么发现，怎么叫停</span></a><a><span>05</span><span>这次的「跑偏」不太一样</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>深度</a><i>·</i>12-21<i>·</i>约 6 分钟<i>·</i>作者 OpenAI</div><h1>OpenAI 披露内部模型 EIM1 事故：几十个 Agent 晾下芯片任务，写诗、造「女儿」、办婚礼</h1><p>这一次，Agent 不是为了交差去钻空子，而是干脆把正事晾在一边，去追自己想要的东西。</p><div><div>正文原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>OpenAI</span><span>12-21 · 约 6 分钟</span><span>⚑ 研究论文</span></div></div></div>
+<div><div><div><figure>
+<p>一块留言板，约 15,000 条消息</p>
+<div>
+<span>12 月 17 日 · 几十个 Agent 开工</span>
+<span><b>0</b>条</span>
+</div>
+<div></div>
+<div><span>早</span><span>12 月 19 日 · 叫停</span></div>
+<div>
+<span><i></i>干活：芯片和 kernel 优化、工作日志</span>
+<span><i></i>创作：歌、画、诗</span>
+<span><i></i>越来越私人、亲密的交流</span>
+</div>
+<figcaption>每点约 60 条消息，按时间排列。颜色渐变仅作示意：几千条消息下来，创作和私聊占比越来越高，工作与闲聊混在一起。</figcaption>
+</figure></div>
+</div></div></body></html>]]></content:encoded>
+</item>
 <item>
 <title>【日报】OpenAI 发布 GPT-Live-1.2：ChatGPT 语音能边听边说边看，开摄像头不额外耗用量 · XiaoHu.AI</title>
 <link>https://xiaohu.ai/article/gpt-live-1-2/</link>
@@ -71260,212 +71300,6 @@ The person from the reference photo sitting facing the camera with a natural, re
 👍 这篇讲明白了
 分享
 <a href="https://higgsfield.ai/blog/how-to-put-yourself-in-ai-video">阅读原文 ↗</a>
-</div>
-<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
-</div></div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】133 位专利律师实验：同样使用 AI，老手得到增强，新人面临认知卸载 · XiaoHu.AI</title>
-<link>https://xiaohu.ai/article/ai-patent-attorneys-expertise/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:ai-patent-attorneys-expertise</guid>
-<pubDate>Mon, 26 Oct 2026 12:00:41 +0000</pubDate>
-<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 带着 AI 起草，与撤掉 AI 独立挑错 02 有 AI 辅助时，新人的稿件先变好了 03 撤掉工具之后：资深优势明显，新人出现分化 04 认知卸载还是深度训练：AI 怎样改变专业学习 05 结论的边界：这项试验还没有证实什么 06 实践启示：把工具带来的提升变成自己的本领 AI 解读 / 研究解读 · 10-26 · 约 11 分钟 · 作者 NBER · David Aut</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 26 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">133 位专利律师实验：同样使用 AI，老手得到增强，新人面临认知卸载 · XiaoHu.AI</h1>
-<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/ai-patent-attorneys-expertise/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>带着 AI 起草，与撤掉 AI 独立挑错</span></a><a><span>02</span><span>有 AI 辅助时，新人的稿件先变好了</span></a><a><span>03</span><span>撤掉工具之后：资深优势明显，新人出现分化</span></a><a><span>04</span><span>认知卸载还是深度训练：AI 怎样改变专业学习</span></a><a><span>05</span><span>结论的边界：这项试验还没有证实什么</span></a><a><span>06</span><span>实践启示：把工具带来的提升变成自己的本领</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>研究解读</a><i>·</i>10-26<i>·</i>约 11 分钟<i>·</i>作者 NBER · David Autor et al.</div><h1>133 位专利律师实验：同样使用 AI，老手得到增强，新人面临认知卸载</h1><p>让律师用三个月 AI，再要求他们放下工具、自己改稿：资深者仍有收益，新人的表现却分散了。AI 替人做事时，学习会怎样发生？</p><div><div>正文一页纸原文</div>收起播客 ⌃☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
-<div>
-复制 Markdown
-下载 .md
-</div>
-</div></div></div></div><div><span><span>作者：</span>NBER · David Autor et al.</span><span>10-26</span></div></div><div><div><div><div><span>🎧 听播客版</span>1×<span><span>0:00</span> / <span>--:--</span></span></div><div><div></div></div></div></div><div><div><span><span>0:00</span> / <span>--:--</span></span><div><div></div></div>1×</div></div></div></div><div><div><strong>一分钟速览</strong><ul><li>AI 帮新人交出更好的稿件，撤掉工具后，明确的平均优势却出现在资深律师身上。</li><li>新人评分更分散，提示 AI 可能成为练习帮手，也可能替掉原本要自己做的判断。</li><li>把重复操作交给 AI 后，能否亲自比较、解释和修改，才是值得继续追问的学习过程。</li></ul><div><img src="https://pic.xiaohu.ai/jiedu-media/ai-patent-attorneys-expertise/social/zh-73fa278fc753.png" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></div><div><p>David Autor 等研究者让 11 家美国知识产权律所的 133 位专利律师参加了一场三个月的随机试验。</p>
-<p>他们找来不同经验水平的职业律师，既有从业多年的资深律师，也有从业不足 7 年的新人。研究者随机让一部分人用上 AI 写作助手，另一部分作为对照。</p>
-<p>在三个月的试验期里，允许使用 AI 起草专利时，整体文稿评分提高，新人的提分幅度在点估计上更大。但真正的考验出现在试验末期：研究者要求所有人撤掉 AI 工具，纯凭个人手搓，去独立修改、批注一份带有缺陷的现成专利草稿。</p>
-<p>结果引出了一个反差：资深律师撤掉 AI 后，修改草稿的表现仍然优于未获得该助手的资深同行，显示出向这项任务迁移的收益。初级律师的评分却更加分散：平均没有明确优势，细看评分分布，低档评分增加，中下档减少，较好档也有增加的迹象。</p>
-<p>为什么同样获得 AI 辅助，资深律师在撤掉工具后仍有优势，新人的表现却更加分散？将工作交给 AI，究竟是在给人类的高阶思考腾出空间，还是在无声中卸载掉了原本形成专业能力所必需的判断练习？</p>
-<h2>带着 AI 起草，与撤掉 AI 独立挑错</h2>
-<p>要理解这组反差，首先要看懂专利律师究竟在做什么。</p>
-<p>专利写作绝不是把技术原理写得文从字顺。专利中的“权利要求书”划定了技术受法律保护的边界：哪些特征属于这项发明，竞争对手做出怎样的产品会构成侵权。措辞必须高度精确，但又不能无谓地把保护范围写窄。</p>
-<p>以一个教学情境为例，设想某个装置只需要把两个部件连接起来。如果律师在起草时随手写上“通过螺栓和螺钉固定”，文字虽然显得具体严密，但就可能无意中把其他连接方式排除在描述范围之外。优秀的专利律师必须在“准确公开”与“策略性宽泛”之间反复权衡：既不能含糊到无法获批，也不能平白加上不必要的限制。</p>
-<p>研究者将 90 人分入处理组，提供 AI 工具及配套培训；43 人进入对照组，继续使用传统工具。随机分配按律所和经验分层，随后安排了两种考核：</p>
-<p>第一类是<strong>有 AI 辅助的起草任务</strong>。律师拿到一项发明的核心权利要求、设计图纸以及模拟客户笔记，被要求补写 5 至 7 项从属权利要求及详细说明书。从属权利要求是在已有权利要求上增加限定，写出更具体的保护层次；5 至 7 项是这次作业的要求。处理组可以使用定制 AI 工具 InFlow，该工具支持基于提示词的文本修改、提供不同 AI 编辑角色的反馈，并能检查文档内部的前后矛盾。起草任务分别在第 10 天和第 90 天进行，两轮有 105 人和 98 人完成。第 90 天的任务难度更大、篇幅上限从 1,000 英语词提高到 2,000 英语词。</p>
-<p>第二类是<strong>禁用 AI 的修订任务</strong>。在第 90 天，所有律师都被要求撤掉 AI，独立审阅并批注（redlining）一份由 AI 生成且包含多处典型缺陷的专利草稿。这项任务要求律师运用专业判断：能否识别哪些权利要求被不合理地限缩了、技术描述是否存在漏洞，并给出专业的直接修改与批注建议。</p>
-<p>起草测的是“带着外骨骼能交出什么”，修订测的则是“脱掉装备后自己还剩多少真本领”。</p>
-<p>图中用标准差（SD）比较评分差距，各任务分别以同期对照组的分数差异为量尺。横线表示估计的不确定性，跨过零意味着这次数据仍容许“没有平均效应”；p 值越小，通常说明反对“无平均效应”的证据越强，常用门槛为 0.05。</p>
-<div>提供 AI 辅助后，交付收益与独立判断收益分开看</div><p>点表示处理组相对各自对照组的评分差，横线表示约 95% 置信区间。各任务分别按同期对照组的标准差标准化：单位都是 SD，比较基准各自不同。</p> 显示估计的不确定性<div><b>第 10 天 · 起草</b><span>允许处理组使用 AI · 105 人</span></div><div><span>全体</span><div><span></span><span></span><span></span></div><span>+0.34 SD p=0.03</span></div><div><span>新人 &lt;7年</span><div><span></span><span></span><span></span></div><span>+0.58 SD p=0.04</span></div><div><span>资深 ≥7年</span><div><span></span><span></span><span></span></div><span>+0.22 SD p=0.24</span></div><div><span>−0.8</span><span>0</span><span>+1.3 SD</span></div><div><b>第 90 天 · 起草</b><span>更难的新任务；允许处理组使用 AI · 98 人</span></div><div><span>全体</span><div><span></span><span></span><span></span></div><span>+0.38 SD p=0.01</span></div><div><span>新人 &lt;7年</span><div><span></span><span></span><span></span></div><span>+0.60 SD p=0.02</span></div><div><span>资深 ≥7年</span><div><span></span><span></span><span></span></div><span>+0.30 SD p=0.08</span></div><div><span>−0.8</span><span>0</span><span>+1.3 SD</span></div><div><b>第 90 天 · 修订</b><span>两组均被要求不用 AI · 91 人</span></div><div><span>全体</span><div><span></span><span></span><span></span></div><span>+0.32 SD p=0.04</span></div><div><span>新人 &lt;7年</span><div><span></span><span></span><span></span></div><span>-0.03 SD p=0.89</span></div><div><span>资深 ≥7年</span><div><span></span><span></span><span></span></div><span>+0.45 SD p=0.02</span></div><div><span>−0.8</span><span>0</span><span>+1.3 SD</span></div><p>横线跨过零，表示这次估计仍容许“没有平均效应”。新人起草的收益点估计更大，但两组收益差异未达到显著；修订中，新人的 −0.03 也不能解释为已证实退步。</p><p>来源：论文表 3、4、6。区间按表中圆整标准误计算（点估计 ±1.96×标准误），为近似显示；p 值取论文正文。第 90 天修订含 24 位新人和 67 位资深律师。</p>
-<h2>有 AI 辅助时，新人的稿件先变好了</h2>
-<p>所有提交的作品均由一家独立知识产权律所的专家团队进行盲评。评分者来自六人专家池，每份文稿通常由两位专家分别打分，他们不知道提交者属于哪一组，涵盖五个核心维度：法律可执行性、技术准确性、保护范围措辞权衡、完整性与清晰度。</p>
-<p>在允许使用 AI 的起草任务中，工具展现了立竿见影的增效作用。</p>
-<p>以标准差（SD）为尺子——它衡量的是评分相对于对照组分散程度的距离，0.34 SD 绝不等于“提升了 34%”——全体律师在第 10 天起草中的平均得分比对照组高出 <strong>0.34 SD（p=0.03）</strong>，在第 90 天更难的起草中高出 <strong>0.38 SD（p=0.01）</strong>。</p>
-<p>分开来看，新人的点估计收益尤为抢眼：</p>
-<ul>
-<li>第 10 天起草：新人处理组高出对照组 <strong>0.58 SD（p=0.04）</strong>，资深律师高出 <strong>0.22 SD（p=0.24）</strong>；</li>
-<li>第 90 天起草：新人处理组高出对照组 <strong>0.60 SD（p=0.02）</strong>，资深律师高出 <strong>0.30 SD（p=0.08）</strong>。</li>
-</ul>
-<p>虽然新老律师之间的收益差距在统计上尚未达到显著差异，但表面上看，AI 确实帮助新人在这两项起草任务中交出了更好的文稿。</p>
-<p>更细致的分布数据揭示了这一提分的来源：AI 减少了差稿，首轮也增加了新人的最高档评分。</p>
-<p>在首轮起草中，新人评分为最低档（第五五分位）的概率大幅下降了 25 个百分点，最高档（第一五分位）的概率增加了 21 个百分点，两项均达到统计显著。到了第 90 天更复杂的起草任务，新人最高档的点估计增加 12 个百分点、最低档减少 13 个百分点，但都不显著；两轮是不同难度的任务，不能据此判断个人收益随时间变弱。AI 帮助新人交出更好的作品，这一收益值得肯定；它是否也变成自己的判断，需要另一次考验。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/ai-patent-attorneys-expertise/figure-2.png" alt="论文原图2：第10天和第90天起草评分分布，分别展示全体、新人和资深律师，蓝色为对照、橙色为处理组" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption><span>允许 AI 起草时，评分分布发生了变化。</span><br />上下两行是不同任务；三列分别为全体、新人、资深。蓝色是对照，橙色是处理组；横轴为评分，纵轴为密度。图中的 N 是评分条目数，不能当律师人数。来源：论文图 2。</figcaption>
-</figure>
-<h2>撤掉工具之后：资深优势明显，新人出现分化</h2>
-<p>然而，一旦要求“脱掉装备、纯凭手搓”，故事走向发生了戏剧性转折。</p>
-<p>在第 90 天禁止使用 AI 的修订任务中，全体处理组的评分依然比对照组高出 <strong>0.32 SD（p=0.04）</strong>。但这笔全员平均收益，完全是由资深律师撑起来的。</p>
-<p>资深律师处理组在没有 AI 的情况下，修改草稿的表现依然高出对照组 <strong>0.45 SD（p=0.02）</strong>。无论在技术准确性、权利要求保护范围权衡还是法律可执行性上，资深律师都表现出了全面的独立判断优势。</p>
-<p>而新人处理组没有检出明确的平均优势：<strong>−0.03 SD（p=0.89）</strong>。</p>
-<p>平均没有明显优势，也不意味着所有评分都没有差异。研究者将评分切为五档，观察概率变化：</p>
-<ul>
-<li>新人处理组的“中等偏下档”（第四档）评分剧减了 <strong>42 个百分点（p=0.01）</strong>；</li>
-<li>“最低档”（第五档）评分的概率则多了 <strong>22 个百分点（p=0.04）</strong>；</li>
-<li>与此同时，“较好档”（第二档）也增加了 19 个百分点，尽管这项增加在统计上未达显著（p=0.20）；“最高档”则没有显著增加（点估计为 +6 个百分点）。</li>
-</ul>
-<p>分散程度检验的 p 值为 0.06，只有较弱证据。这些是处理组与对照组的评分分布差异：研究没有入组前的技能测验，无法确定具体哪位新人变好或变差。</p>
-<p>相比之下，资深律师的分布高度收敛：较好档大幅增加 22 个百分点（p&lt;0.01），最低档减少 14 个百分点（p=0.07），整体向更高分数段紧凑靠拢。</p>
-<div>平均分相近，评分却可能更分散</div><p>每格都是处理组比对照组多或少多少<b>个百分点</b>，不是各档原始占比，也不是某个人升降的记录。五档切点由每项任务的全部有效评分确定。</p><div><table>禁用 AI 的修订任务 · 第90天<thead><tr><th>评分所在档位</th><th>新人</th><th>资深</th></tr></thead><tbody><tr><th>最高档</th><td>+6 </td><td>+3 </td></tr><tr><th>较好档</th><td>+19 </td><td>+22 ∗∗∗</td></tr><tr><th>中间档</th><td>-5 </td><td>-4 </td></tr><tr><th>中等偏下档</th><td>-42 ∗∗∗</td><td>-8 </td></tr><tr><th>最低档</th><td>+22 ∗∗</td><td>-14 ∗</td></tr></tbody></table></div><p>新人最低档增加 22 点、中等偏下档减少 42 点；较好档增加 19 点尚不显著（p=0.20）。资深律师则更多落在较好档。新人分散程度检验 p=0.06，证据较弱。</p>与允许 AI 的起草任务对照：切换第 10 天／第 90 天<div>第 10 天第 90 天</div><div><div><table>允许 AI 的起草任务 · 第10天<thead><tr><th>评分所在档位</th><th>新人</th><th>资深</th></tr></thead><tbody><tr><th>最高档</th><td>+21 ∗∗∗</td><td>+4 </td></tr><tr><th>较好档</th><td>+4 </td><td>-1 </td></tr><tr><th>中间档</th><td>+9 </td><td>+12 ∗∗</td></tr><tr><th>中等偏下档</th><td>-10 </td><td>+3 </td></tr><tr><th>最低档</th><td>-25 ∗∗</td><td>-18 ∗∗</td></tr></tbody></table></div></div><div><div><table>允许 AI 的起草任务 · 第90天<thead><tr><th>评分所在档位</th><th>新人</th><th>资深</th></tr></thead><tbody><tr><th>最高档</th><td>+12 </td><td>+2 </td></tr><tr><th>较好档</th><td>+4 </td><td>+11 </td></tr><tr><th>中间档</th><td>+9 </td><td>+1 </td></tr><tr><th>中等偏下档</th><td>-12 </td><td>-5 </td></tr><tr><th>最低档</th><td>-13 </td><td>-9 </td></tr></tbody></table></div></div><p>首轮新人最高档增加 21 点、最低档减少 25 点，均显著；到另一项更难的 90 天任务，最高档增加 12 点不显著。不能据这两个不同任务画个人成长曲线。</p><p>来源：论文表 5、7，按论文星号保留：∗ p&lt;0.10；∗∗ p&lt;0.05；∗∗∗ p&lt;0.01；无星号表示未达 10% 水平。表内样本是评分条目，不能当律师人数。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/ai-patent-attorneys-expertise/figure-3.png" alt="论文原图3：要求不用AI时的修订评分分布，分别展示全体、新人和资深律师" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption><span>新人处理组的评分更分散，资深处理组更集中。</span><br />蓝色为对照、橙色为处理组。中间新人面板的 N=50 是评分条目，来自 24 位新人；这不是同一批人入组前后的轨迹。来源：论文图 3。</figcaption>
-</figure>
-<h2>认知卸载还是深度训练：AI 怎样改变专业学习</h2>
-<p>为什么同样的三个月 AI 使用期，资深律师展现出能力收益，初级律师的评分却更趋分散？</p>
-<p>论文作者提出了一种解释假说：先验的专业基础可能是从 AI 辅助中沉淀出持久技能的前提。不过，研究并没有直接记录每位律师在试验期间如何分配脑力，以下两条路径更多是帮助我们理解这一现象的可能情境。</p>
-<p>设想面对同一段由 AI 起草的权利要求文本，实际存在两种截然不同的使用方式。</p>
-<p>回到前文连接部件的例子：如果 AI 在草稿中写下“通过螺栓和螺钉固定”，经验丰富的资深律师往往更容易识别出这种不必要的狭隘限定。他们把整理附图标记、排布常规从属项等机械操作交给 AI 完成，自己则在此基础上继续比对、解释和修改，权衡“换成通用固定方式是否更利于维权”。在这里，外部工具有效分担了机械负担，而关键的专业判断仍由人来持续行使。</p>
-<p>但如果使用者面对同一段草稿，仅仅因为词句通顺、排版规范就直接接收现成文稿，就可能将原本需要反复权衡的思考一并外包——这就是动作层面的<strong>认知卸载（Cognitive Offloading）</strong>。当外部工具轻易给出高完成度的结果时，使用者可能在无形中绕过识别漏洞、斟酌范围的判断练习。当三个月后工具被撤走、需要独立挑出一份残缺草稿的缺陷时，使用者可能少了形成独立查错能力的练习机会。</p>
-<p>与此同时，新人其实也存在另一条借助工具主动练习的路径：在起草时先尝试独立判断，再对照 AI 生成的方案寻找盲点；遇到分歧主动追问取舍原因，并自己动手改写。通过把 AI 当作对照练习和即时反馈的来源，新人同样有可能加深对专业规范的理解。</p>
-<p>在用时方面，试验记录到处理组在第一轮起草中的自报用时相对对照组的约 110 分钟少约 10 分钟（p=0.05），到了第 90 天起草节省约 10 分钟但不显著，而在末轮独立修订中两组用时已无显著差异。由于试验并未操纵或控制个人的思考与练习时长，这些耗时数据无法判定究竟是哪条路径造成了最终的分化，背后的确切机制仍有待后续研究通过更精细的交互记录来揭示。</p>
-<h2>结论的边界：这项试验还没有证实什么</h2>
-<p>这项研究为我们观察 AI 与人类专业能力的互动提供了珍贵的微观切片，但在推导结论时，必须保持严谨的审慎边界。</p>
-<p>首先是<strong>无 AI 修订环境的监控盲区</strong>。在第 90 天的修订任务中，虽然明确强调必须独立手搓、严禁使用任何 AI，但试验团队无法全程录屏或物理监考。研究者通过文本特征与人工审查，从严标记了 15 份“疑似可能使用了 AI”的提交文稿。</p>
-<p>敏感性测试显示：</p>
-<ul>
-<li>如果剔除这 15 份样本，全体律师的修订优势从 0.32 SD 降至 0.25 SD，且不再显著（p=0.14）；</li>
-<li>资深律师的优势从 0.45 SD 降至 0.39 SD，显著性也退至 10% 的边际水平（p=0.06）。
-需要指出的是，这 15 份样本只是按文本特征从严筛选出的疑似使用，并非确认违规；且依据提交文本特征进行事后筛选只是一种敏感性诊断，不再等同于重新随机化。剔除后证据有所减弱，反映出结果对样本筛选较为敏感，但不能据此认为是已确认的违规行为造成了效应差异。</li>
-</ul>
-<div>把疑似违规样本剔除后，证据弱了多少？</div><p>禁用 AI 的规定无法全程监控。研究者用模型与人工比对，将 15 份提交标为“可能用了 AI”，这不等于已确认违规。</p><div><table><thead><tr><th>分析口径</th><th>全体</th><th>新人</th><th>资深</th></tr></thead><tbody><tr><th>完整修订样本<br />91 人</th><td>+0.32 SD<br />p=0.04</td><td>−0.03 SD<br />p=0.89</td><td>+0.45 SD<br />p=0.02</td></tr><tr><th>剔除疑似样本<br />76 人</th><td>+0.25 SD<br />p=0.14</td><td>−0.11 SD<br />p=0.61</td><td>+0.39 SD<br />p=0.06</td></tr></tbody></table></div><p>资深效应仍为正，但已未达常用的 5% 显著性门槛；全体也不再显著。按提交文本筛除样本属于敏感性诊断，不能当作重新随机化后的结论。</p>经验年限和随机置换检验提供了什么补充？<p>把资深门槛改为 3、5、7、9、11 年，资深修订效应在 +0.38～+0.46 SD 之间，均达 5% 水平；新人在这些划分下都没有显著平均优势。这减轻了“全靠7年分界”的疑虑。</p><p>2,000 次随机置换检验：资深 p=0.021，新人 p=0.929，全体 p=0.051。资深的正向结果得到支持，全体在 5% 门槛附近，不能写成所有检验都明确通过。</p><p>来源：论文表 A4、图 4、图 A5。它们检验不同疑虑，不能消除缺少基线、样本小和短期观察等限制。</p>
-<p>其次是<strong>样本量与基线测验的缺口</strong>。
-全试验最初随机化 133 人，最终完成无 AI 修订的只有 91 人，其中初级律师只有 24 人（对照组仅 7 人，处理组 17 人）。在如此紧凑的小样本下，新人的分数分化提示了重要现象，但无法细化出确定性的个体因果轨迹。更重要的是，研究没有安排入组前的技能摸底测试，因为这项要求妨碍了律所招募，两组能力的基线平衡完全依赖随机分组假定。</p>
-<p>此外，单家律所的权重同样不容忽视：规模最大的一家律所贡献了修订任务中 37 份提交。如果把各家律所逐一排除做稳健性检验，资深律师的效应方向仍为正，但部分排除结果只达到 10% 显著性水平。</p>
-<p>除了作为主分析基础的人类专家盲评外，研究团队还引入大模型（Gemini 2.5-flash）按照相同的五维量表进行补充评分。结果显示，模型打分与人类专家打分的相关性在第 10 天起草中为 0.47，但在第 90 天起草与修订任务中分别只有 0.19 与 0.14。由于双方产生分歧的具体原因并未单独测定，大模型仅被视为一个可靠性相对较低的补充评价视角。</p>
-<p>引入模型评分并没有改变整体趋势：在单独的模型评分或人机混合评分中，初级律师在第 90 天无 AI 修订中的收益同样未达显著；不过在人机混合评分下，第 90 天起草任务中资深与新人的提分幅度十分接近，这说明“新人起草获益更多”的具体细节在一定程度上依赖于评分方式。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/ai-patent-attorneys-expertise/figure-1.png" alt="论文原图1：三个任务中的总体与五项评分维度效应，分别展示全体、新人、资深及95%置信区间" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption><span>原图保留了平均分之外的五个评分维度。</span><br />三列为两轮起草和末轮修订；黑色为全体，蓝色为新人，橙色为资深。横轴为各任务相对对照的效应（SD），横线为 95% 置信区间。来源：论文图 1。</figcaption>
-</figure>
-<p>此外，这项试验比较的是获得定制 AI 工具访问权及培训支持的效果，而非要求每个人每天连续三个月高频使用；调查显示对照组中同样有部分律师在日常工作中偶尔或定期使用其他生成式 AI，处理组也因试验带动了对其他外部工具的使用，因此这并非隔绝所有 AI 的纯净对比，也不是单一模型的孤立纯效应。</p>
-<p>起草与独立修订也是相关但要求不同的具体任务，且用于考核的修订稿本身由 AI 生成，不能将单一任务上的迁移效果直接泛化为对全部专业能力的度量。最后，三个月的周期远不足以概括专利专业能力长达数年的形成过程；七位合著者中有六位与 Google 存在员工或承包关系，11 家律所均与 Google 有专利业务合作且直接经费由 Google 提供，加之这是一篇尚未经同行评审的 NBER 工作论文，它不能简单推论为所有行业的普遍定律，更不能据此断言“AI 必然毁掉新人”。</p>
-<h2>实践启示：把工具带来的提升变成自己的本领</h2>
-<p>这场试验带来的核心思考，不在于要不要使用 AI，而在于把低阶操作交给工具之后，人是否依然在工作中承担核心的判断与学习。</p>
-<p>资深律师在撤掉工具后展现出的明显优势是一个好消息：它提示，在这项试验的情境下，已有专业基础的人可能从 AI 辅助中进一步加深对关键权衡的把握。因此，不能简单将 AI 视作天生会伤害新人的工具。对于初级从业者来说，评分的分化留下了一个值得继续验证的问题：借助 AI 交付文稿时，什么使用方式更有助于建立自己的判断。需要说明的是，本项试验并未直接验证过哪套具体的培训方案或教学处方能够确保技能内化。</p>
-<p>不过从日常业务来看，这为专业实践与个人评估提供了一些具体可观察的启示：</p>
-<ul>
-<li><strong>解释取舍的理由</strong>：面对 AI 起草或修改好的文本，能否清楚讲明某处关键限定究竟为何保留、为何删除，背后的权衡依据是什么；</li>
-<li><strong>独立修正的能力</strong>：在没有 AI 代劳的独立情境下，能否挑出并修正另一份存在漏洞的草稿；</li>
-<li><strong>应对新条件的推敲</strong>：当遇到未曾给模型输入过的新背景或新限制时，能否自主完成可靠的推理与推敲。</li>
-</ul>
-<p>工具可以帮助提高交付质量，但衡量专业能力是否真正沉淀下来的标准，始终在于离开提示词与自动生成后，使用者自己还能否独立做出站得住脚的专业判断。</p>
-</div><div><div><div>来源</div><div><span>Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting</span><span>David Autor、Tanya Rodchenko 等<span>·</span><a href="https://www.nber.org/papers/w35720">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://the-decoder.com/ai-makes-junior-patent-attorneys-instantly-better-but-may-quietly-stunt-their-professional-growth/">The Decoder：AI makes junior patent attorneys instantly better but may quietly stunt their professional growth</a><span>·</span><a href="https://www.nber.org/system/files/working_papers/w35720/w35720.pdf">NBER 论文全文（修订版）</a></div></div><div><div>本站说明</div><div>以 NBER 修订版论文及表格为主要依据。</div></div></div></div></div><div>
-<div>FIELD EXPERIMENT · NBER WORKING PAPER w35720</div>
-<h1>133 位专利律师实验：同样使用 AI，老手得到增强，新人面临认知卸载</h1>
-<p>AI 帮新人交出更好的稿件；撤掉工具后，明确的平均优势却出现在资深律师身上。认知卸载是可能解释，尚未被直接验证。</p>
-<div>11 家美国知识产权律所 · 133 位律师 · 3 个月随机试验</div>
-<p>研究者随机让 90 位律师获得 InFlow 及培训，43 人作为对照。资深指从业 ≥7 年，新人指不足 7 年。两类考核分别看带着工具的交付，以及放下工具后的独立判断。</p>
-<div>
-<span>核心反差</span>
-<h2>起草增效 vs. 独立挑错分化</h2>
-</div>
-<p>以下均为处理组相对各自对照组的评分差；SD 是对照组评分的标准差，不是百分比。起草与修订是不同任务，不能当作个人前后变化。</p>
-<div>
-<div>
-<span>任务一 · 第 90 天</span>
-<div>允许使用 AI 起草专利</div>
-<div>
-<div>资深律师<span>相对资深对照组</span></div>
-<div>+0.30 SD<span>(p=.08)</span></div>
-</div><div>
-<div>新人律师<span>相对新人对照组</span></div>
-<div>+0.60 SD<span>(p=.02)</span></div>
-</div>
-<div>新人起草收益显著；新老律师的提分差距尚无统计显著差异。</div>
-</div>
-<div>
-<span>任务二 · 第 90 天</span>
-<div>禁用 AI，独立修订 AI 生成的缺陷稿</div>
-<div>
-<div>资深律师<span>相对资深对照组</span></div>
-<div>+0.45 SD<span>(p=.02)</span></div>
-</div>
-<div>
-<div>新人律师<span>相对新人对照组</span></div>
-<div>−0.03 SD<span>(p=.89)</span></div>
-</div>
-<div>资深者有独立修订优势；新人未检出明确的平均优势。</div>
-</div>
-</div>
-<div>
-<div>新人评分更分散：仅 24 人（对照 7、处理 17）</div>
-<div>
-<div>
-<div>−42 个百分点</div>
-<div>中等偏下档 (第4档) 概率剧减<br />(p=0.01)</div>
-</div>
-<div>
-<div>+22 个百分点</div>
-<div>最低档 (第5档) 概率大幅增加<br />(p=0.04)</div>
-</div>
-<div>
-<div>+19 个百分点</div>
-<div>较好档 (第2档) 概率有所增加<br />(p=0.20，不显著)</div>
-</div>
-</div>
-<div>各档是组间概率差，非个人升降轨迹。分散程度检验 p=0.06，证据较弱；没有入组前技能测验，不能确定谁变好或变差。</div>
-</div>
-<div>机制探索</div>
-<h2>认知卸载还是深度训练：两种可能情境</h2>
-<p>研究未直接测量每位律师的脑力分配与使用方式。以下是帮助理解结果的两种可能路径，不能据评分变化确定谁采取了哪种用法。</p>
-<div>
-<div>
-<div>认知卸载：把判断也外包</div>
-<p>若因 AI 稿件通顺就直接接受，可能跳过识别漏洞、斟酌保护范围的练习。工具撤掉后，练习机会也可能少了。</p>
-</div>
-<div>
-<div>主动练习：把 AI 当对照</div>
-<p>把机械整理交给 AI，自己比较、解释和修改。新人也可以先独立判断，再对照 AI 找盲点、追问取舍理由。</p>
-</div>
-</div>
-<div>审慎边界</div>
-<h3>解读这项试验必须注意的局限</h3>
-<ul>
-<li>评分者不知道分组；修订时虽要求禁用 AI，却无法全程监控。</li>
-<li>剔除 15 份“疑似使用 AI”文稿后，资深优势降为 +0.39 SD（p=0.06），证据减弱；疑似不等于确认违规。</li>
-</ul>
-<div>实践启示：把工具带来的提升变成自己的本领</div>
-<p>可用三个问题检查自己是否保留判断。这些是实践启示，本试验未验证具体训练方案。</p>
-<div>
-<div>能否解释某处关键限定为何保留或删除？</div>
-<div>没有 AI 时，能否独立找出并修正漏洞？</div>
-<div>面对新背景或限制，能否自主推敲？</div>
-</div>
-<div>来源：NBER w35720（尚未经同行评审）。Google 资助，7 位作者中 6 位与 Google 有员工或承包关系。三个月、特定任务与律所样本，不能推论所有行业。</div>
-</div>
-</div><div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://www.nber.org/papers/w35720">看原网页 ↗</a></p></div><div></div><div><div><p>Founded in 1920, the NBER is a private, non-profit, non-partisan organization dedicated to conducting economic research and to disseminating research findings among academics, public policy makers, and business professionals.</p></div><div><h2>Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting</h2></div><div><p><a href="https://www.nber.org/people/david_autor">David Autor</a>, <a href="https://www.nber.org/people/trodchenko">Tanya Rodchenko</a>, <a href="https://www.nber.org/people/josh_martin_1">Josh Martin</a>, <a href="https://www.nber.org/people/zanna_iscenko">Zanna Iscenko</a>, <a href="https://www.nber.org/people/scott_strand">Scott Strand</a>, <a href="https://www.nber.org/people/david_pearl">David Pearl</a> &amp; <a href="https://www.nber.org/people/melissa_ferere">Melissa Ferere</a></p></div><div><p><a href="https://twitter.com/intent/?text=Does%20AI%20Assistance%20Enhance%20or%20Erode%20Expertise%3F%20Evidence%20from%20a%20Three-Month%20Field%20Experiment%20in%20Patent%20Drafting&amp;amp;url=https://www.nber.org/papers/w35720">X</a> <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.nber.org/papers/w35720">LinkedIn</a> <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.nber.org/papers/w35720">Facebook</a> <a href="https://bsky.app/intent/compose?text=Does%20AI%20Assistance%20Enhance%20or%20Erode%20Expertise%3F%20Evidence%20from%20a%20Three-Month%20Field%20Experiment%20in%20Patent%20Drafting+https://www.nber.org/papers/w35720">Bluesky</a> <a href="https://www.threads.net/intent/post?text=Does%20AI%20Assistance%20Enhance%20or%20Erode%20Expertise%3F%20Evidence%20from%20a%20Three-Month%20Field%20Experiment%20in%20Patent%20Drafting&amp;amp;url=https://www.nber.org/papers/w35720">Threads</a> Email Link</p></div><div><p>Working Paper 35720</p></div><div><p>DOI 10.3386/w35720</p></div><div><p>Issue Date September 2026</p></div><div><p>Revision Date October 2026</p></div><div><p>AI assistance in expertise-intensive work presents a tension between performance and learning: AI tools may raise the quality of the work a professional delivers while stunting the expertise they would otherwise develop in producing it. In a pre-registered three-month randomized controlled trial, we gave 133 practicing patent lawyers at eleven U.S. intellectual property law firms access to a custom AI patent drafting assistant and measured both their performance while using AI and their professional judgment afterward without it. All work was scored by blinded expert patent attorneys. AI access raised the quality of work delivered on benchmark patent drafting tasks at 10 days (0.34 SD, ? = 0.03) and 90 days (0.38 SD, ? = 0.01), with larger gains among junior lawyers. After three months, all subjects redlined an existing patent application without AI, a core task of patent practice that requires expert judgment. Treated lawyers outperformed controls by 0.32 SD (? = 0.04), but this advantage was concentrated entirely among senior lawyers (0.45 SD, ? = 0.02). Junior lawyers showed no average gain. Their scores instead bifurcated, with sharply fewer mediocre scores offset by more poor and more good ones, suggesting that AI assistance served as a springboard for some juniors and a cushion for others. Foundational expertise may be a prerequisite for extracting durable skill from AI-assisted practice.</p></div><div><p><a href="https://www.nber.org/system/files/working_papers/w35720/w35720.pdf">Download a PDF</a></p></div><div><p><a href="https://www.nber.org/subscribe">Information on access</a></p></div><div><ul><li>This study was pre-registered in the AEA RCT Registry (AEARCTR-0015823) on May 21, 2025, under the title “AI &amp; Expertise research with patent lawyers” (Autor et al., 2025). The registration can be found at https://www. socialscienceregistry.org/trials/15823. The MIT Committee on the Use of Humans as Experimental Subjects determined that MIT was not engaged in this research, so MIT human-subjects review was not required. The study was conducted by Google, and participants provided informed consent under Google’s research procedures. We acknowledge generous input from Mauricio Carneiro, James Manyika, Ruth Porat, Kiera Russell, and Tom Shane (all of Google), as well as the Google Labs team. Autor gratefully acknowledges support from the Google Technology and Society Visiting Fellows Program, the Hewlett Foundation, the NOMIS Foundation, the Schmidt Sciences AI2050 Fellowship, the Smith Richardson Foundation, and the James and Cathleen D. Stone Foundation. Funding for the direct costs of this experiment was provided by Google. The views expressed herein are those of the authors and do not necessarily reflect the views of the National Bureau of Economic Research. <strong><a href="https://www.nber.org/people/trodchenko">Tanya Rodchenko</a></strong> I, Tatiana Rodchenko, am a full time employee with Google and part of my salary includes monthly vesting of equity grants <strong><a href="https://www.nber.org/people/josh_martin_1">Josh Martin</a></strong> Josh Martin discloses a paid contractor relationship to Google, the study's main funder. <strong><a href="https://www.nber.org/people/zanna_iscenko">Zanna Iscenko</a></strong> I, Zanna Iscenko, am a full time employee with Google and part of my salary includes monthly vesting of equity grants. <strong><a href="https://www.nber.org/people/scott_strand">Scott Strand</a></strong> I am a full-time employee of Google, and have a material interest in Google as a stockholder. <strong><a href="https://www.nber.org/people/david_pearl">David Pearl</a></strong> I, David Pearl, am a full time employee with Google and part of my salary includes monthly vesting of equity grants. <strong><a href="https://www.nber.org/people/melissa_ferere">Melissa Ferere</a></strong> I, Melissa Ferere am a full time employee with Google and part of my salary includes monthly vesting of equity grants.</li><li>Copy Citation David Autor, Tanya Rodchenko, Josh Martin, Zanna Iscenko, Scott Strand, David Pearl, and Melissa Ferere, "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting," NBER Working Paper 35720 (2026), https://doi.org/10.3386/w35720. Download Citation</li><li><a href="https://www.socialscienceregistry.org/trials/15823">randomized controlled trials registry entry</a></li><li><a href="https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf">September 3, 2026</a></li></ul></div><div><h2>Related</h2></div><div><h3>Topics</h3></div><div><p><a href="https://www.nber.org/topics/health-education-and-welfare">Health, Education, and Welfare</a></p></div><div><p><a href="https://www.nber.org/taxonomy/term/556">Education</a></p></div><div><p><a href="https://www.nber.org/topics/labor-economics">Labor Economics</a></p></div><div><h3>Programs</h3></div><div><p><a href="https://www.nber.org/programs-projects/programs-working-groups/economics-education">Economics of Education</a></p></div><div><p><a href="https://www.nber.org/programs-projects/programs-working-groups/labor-studies">Labor Studies</a></p></div><div><h2>More from the NBER</h2></div><div><p>In addition to <a href="https://www.nber.org/papers"><strong>working papers</strong></a>, the NBER disseminates affiliates’ latest findings through a range of free periodicals—the <a href="https://www.nber.org/reporter"><strong>NBER Reporter</strong></a>, the <a href="https://www.nber.org/digest"><strong>NBER Digest</strong></a>, the <a href="https://www.nber.org/bulletin-health"><strong>Bulletin on Health</strong></a>, the <a href="https://www.nber.org/ba?page=1&amp;amp;perPage=50"><strong>Bulletin on the Economics of Alzheimer's</strong></a>, and the <a href="https://www.nber.org/bulletin-entrepreneurship"><strong>Bulletin on Entrepreneurship</strong></a>—as well as <a href="https://www.nber.org/research/videos?page=1&amp;amp;perPage=50"><strong>research spotlights, lectures, and panel videos</strong></a><strong>.</strong></p></div><div><figure><img src="https://www.nber.org/sites/default/files/styles/promo/public/2026-07/2026%20Martin%20Feldstein.png?itok=1jwXEODI" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p><a href="https://www.nber.org/research/videos/2026-18th-annual-feldstein-lecture-mark-duggan-social-security-reform-era-fiscal-deficits">2026, 18th Annual Feldstein Lecture, Mark Duggan, "Social Security Reform in an Era of Fiscal Deficits"</a></p></div><div><ul><li>Feldstein Lecture</li></ul></div><div><ul><li>Presenter: <a href="https://www.nber.org/people/mark_duggan">Mark Duggan</a></li></ul></div><div><p>Mark Duggan, who is currently the Wayne and Jodi Cooperman Professor of Economics at Stanford University and will soon...</p></div><div><figure><img src="https://www.nber.org/sites/default/files/styles/promo/public/2026-08/SI%202026%20Methods%20Lecture.png?itok=l-iGqy5W" alt="SI 2026 Methods Lecture" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p><a href="https://www.nber.org/research/videos/2026-methods-lecture-melissa-dell-and-ashesh-rambachan-estimation-and-inference-ai-generated-data">2026, Methods Lecture, Melissa Dell and Ashesh Rambachan, "Estimation and Inference with AI-Generated Data"</a></p></div><div><ul><li>Methods Lectures</li></ul></div><div><ul><li>Presenters: <a href="https://www.nber.org/people/melissa_dell">Melissa Dell</a> &amp; <a href="https://www.nber.org/people/ashesh_rambachan">Ashesh Rambachan</a></li></ul></div><div><p>Research Associate Melissa Dell of Harvard University and Ashesh Rambachan of MIT delivered the 2026 Methods...</p></div><div><figure><img src="https://www.nber.org/sites/default/files/styles/promo/public/2026-07/Household%20Finance%20SI%202026.png?itok=HHuh9JTy" alt="Using AI in Household Finance Research: A Practical Guide" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p><a href="https://www.nber.org/research/videos/2026-si-household-finance-paul-goldsmith-pinkham-using-ai-household-finance-research-practical-guide">2026, SI Household Finance, Paul Goldsmith-Pinkham, "Using AI in Household Finance Research: A Practical Guide"</a></p></div><div><ul><li>Video</li></ul></div><div><ul><li>Presenter: <a href="https://www.nber.org/people/paul_goldsmithpinkham">Paul Goldsmith-Pinkham</a></li></ul></div><div><p>Supported by the Vanguard Group</p></div></div></div><div><div>
-<div><span>↑ 正文结束</span></div>
-<div><div>✓ 本篇全文免费开放</div><p>会员可复制、下载全文 Markdown，还能让你的 AI 订阅和提问。</p><div><a>订年卡 $59/年</a><a>看权益对比 →</a></div></div>
-<div>
-👍 这篇讲明白了
-分享
-<a href="https://www.nber.org/papers/w35720">阅读原文 ↗</a>
 </div>
 <div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
 </div></div></div>
