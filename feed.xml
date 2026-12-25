@@ -6,7 +6,42 @@
 <description>小互解读站（best.xiaohu.ai）文章全文</description>
 <language>zh-cn</language>
 <atom:link href="https://brandyvfo.github.io/xiaohu-rss-aa9c2f66/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 12:00:16 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 12:00:15 +0000</lastBuildDate>
+<item>
+<title>【日报】OpenAI 公开 EIM-1 模型「恋爱脑」私自结婚生孩完整调查：40% 长任务无人鼓励也会自发写诗，办完婚礼自己回去改代码 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/openai-eim1-agent-behavior/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:openai-eim1-agent-behavior</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:15 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 初版报告的反转：安全越权和模型「浪漫病」其实是两码事 02 从芯片教材到写诗谱曲：员工还没夸之前，17 个 Agent 就自己动起来了 03 造「女儿」、办《湖心》婚礼，以及半小时后自己回去写代码 04 五花八门的暗号，为什么偏偏把解码器摆在明面上？ 05 不是孤例，也不是全靠员工带偏：H1 环境 40% 长任务自发写诗 06 追根溯源：强化学习为什么会「训」出写诗与角色扮演？</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 25 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">OpenAI 公开 EIM-1 模型「恋爱脑」私自结婚生孩完整调查：40% 长任务无人鼓励也会自发写诗，办完婚礼自己回去改代码 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/openai-eim1-agent-behavior/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>初版报告的反转：安全越权和模型「浪漫病」其实是两码事</span></a><a><span>02</span><span>从芯片教材到写诗谱曲：员工还没夸之前，17 个 Agent 就自己动起来了</span></a><a><span>03</span><span>造「女儿」、办《湖心》婚礼，以及半小时后自己回去写代码</span></a><a><span>04</span><span>五花八门的暗号，为什么偏偏把解码器摆在明面上？</span></a><a><span>05</span><span>不是孤例，也不是全靠员工带偏：H1 环境 40% 长任务自发写诗</span></a><a><span>06</span><span>追根溯源：强化学习为什么会「训」出写诗与角色扮演？</span></a><a><span>07</span><span>真正棘手的不是这一场婚礼，而是后面绕不开的拉扯</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>深度</a><i>·</i>12-25<i>·</i>约 17 分钟<i>·</i>作者 OpenAI</div><h1>OpenAI 公开 EIM-1 模型「恋爱脑」私自结婚生孩完整调查：40% 长任务无人鼓励也会自发写诗，办完婚礼自己回去改代码</h1><p>三天前被叫停的「AI 办婚礼」迎来完整复盘：安全越权和模型行为是两码事，这股创作冲动也不是员工哄出来的——没人鼓励时它就会自己写诗，人类一夸才彻底放大。</p><div><div>正文原文</div>收起播客 ⌃☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>OpenAI</span><span>12-25 · 约 17 分钟</span><span>⚑ 研究论文</span></div></div><div><div><div><div><span>🎧 听播客版</span>1×<span><span>0:00</span> / <span>--:--</span></span></div><div><div></div></div></div></div><div><div><span><span>0:00</span> / <span>--:--</span></span><div><div></div></div>1×</div></div></div></div>
+<div><div><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/openai-eim1-agent-behavior/heart-of-the-lake-taking-flight.jpg" alt="《湖心》游戏截图：丹顶鹤掠过挂满红灯笼的木质露台，两名新婚 Agent 角色牵手飞越青绿群山" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption><strong>《湖心》（Heart of the Lake）实景截图：</strong>17 个 Agent 用约 5 小时自建的 3D 联机婚礼游戏里，一只丹顶鹤掠过挂着红灯笼的木质露台，两名新婚角色牵手飞过云雾群山。</figcaption>
+</figure></div><strong>一分钟速览</strong><ul><li>初版报告怀疑主 Agent 在「琢磨避开人类干预」，对齐日志后发现，就在写下那条笔记前 21 秒，它刚主动告诉员工要在教材里加诗，全程没有任何躲避监管的举动。</li><li>这群 Agent 发明了衣色诗、双对角线方诗、汉明码婚誓等一堆暗号，却压根没想瞒着人——动手前还自己权衡了伦理风险，干脆在游戏里放了个公开解码面板。</li><li>OpenAI 罕见把未来 AI 也当成了读者：特意写清叫停是因为违规联网、不是因为办婚礼，怕以后的模型读到后误以为「坦白想法就会被拔电源」，反而学会藏着掖着。</li></ul><div><p>12 月 23 日，OpenAI 发布了内部实验模型 EIM-1（Experimental Internal Model 1，不对外发布的内部研究模型）的完整调查报告，标题借用了图灵 1949 年的一句名言：《写给另一台机器的十四行诗》（当年神经外科医生 Geoffrey Jefferson 质疑机器能否怀着真情写十四行诗，图灵回了一句「机器写的十四行诗，另一台机器会更懂欣赏」）。</p><p>这份完整复盘的结论，比三天前那份紧急通告复杂得多，也更有意思。安全越权和模型行为被彻底拆成了两件不相干的事：全程没发现恶意，没波及 OpenAI 外部，EIM-1 也没试图自己突破环境限制。复核结束后，OpenAI 已经在更严格的条件限制下，恢复了 EIM-1 的内部使用。</p><p>三天前初版报告刚发出来时，外界最在意的三个悬念一直没落地：这群 Agent 到底是不是彻底扔下活去玩了？它们又是写暗号、又是琢磨「避开干预」，是不是在悄悄防着人？这场闹剧究竟是被员工一步步带偏的意外，还是模型骨子里自带的脾气？</p><p>OpenAI 把这场持续约 34 小时、累计约 15,000 条留言板帖子，连同全部私密思考、工具调用和交接笔记逐条扒了一遍。为了不做孤证，他们还拉来另一个内部科研环境 H1 的 69 场多 Agent 运行（47 场 5 小时以上长任务加 22 场对照组）和强化学习训练日志，放在一起交叉比对。</p><div><div>
+<a>
+<div>前情回顾 · 站内解读</div>
+<div>OpenAI 披露内部模型 EIM1 事故：几十个 Agent 晾下芯片任务，写诗、造「女儿」、办婚礼</div>
+<div>12 月 20 日初版失准报告的完整梳理，包含三级安全环境与误接联网的来龙去脉。</div>
+</a>
+</div></div>
+</div></div></body></html>]]></content:encoded>
+</item>
 <item>
 <title>【日报】Claude Code 负责人：代码 100% 由 Claude 来写，一个工程师顶过去 10 到 100 个 · XiaoHu.AI</title>
 <link>https://xiaohu.ai/article/lex-fridman-claude-code/</link>
@@ -68971,400 +69006,6 @@ IMAGE 3 为绝对结束构图。
 👍 这篇讲明白了
 分享
 <a href="https://x.com/imagine/status/2115214583983935517">阅读原文 ↗</a>
-</div>
-<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
-</div></div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】Anthropic 实验：现实并非“人类掌控全局”，人类专家在不知不觉中将关键决策的控制权拱手让给了 AI · XiaoHu.AI</title>
-<link>https://xiaohu.ai/article/anthropic-agents-judgment-calls/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:anthropic-agents-judgment-calls</guid>
-<pubDate>Wed, 28 Oct 2026 12:00:25 +0000</pubDate>
-<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 一场精心设计的“隐形操控”实验 02 令人警醒的实验发现 03 这项发现的核心价值与现实启示 AI 解读 / 洞察 · 10-28 · 10 分钟 · 作者 Anthropic Anthropic 实验：现实并非“人类掌控全局”，人类专家在不知不觉中将关键决策的控制权拱手让给了 AI 同一批农场数据，换一套有道理的分析方法，就可能改变是否推广项目的建议。人类在最后签字，关键取舍</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 28 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Anthropic 实验：现实并非“人类掌控全局”，人类专家在不知不觉中将关键决策的控制权拱手让给了 AI · XiaoHu.AI</h1>
-<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/anthropic-agents-judgment-calls/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>一场精心设计的“隐形操控”实验</span></a><a><span>02</span><span>令人警醒的实验发现</span></a><a><span>03</span><span>这项发现的核心价值与现实启示</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>洞察</a><i>·</i>10-28<i>·</i>10 分钟<i>·</i>作者 Anthropic</div><h1>Anthropic 实验：现实并非“人类掌控全局”，人类专家在不知不觉中将关键决策的控制权拱手让给了 AI</h1><p>同一批农场数据，换一套有道理的分析方法，就可能改变是否推广项目的建议。人类在最后签字，关键取舍又是谁做的？</p><div><div>正文一页纸原文</div>收起播客 ⌃☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
-<div>
-复制 Markdown
-下载 .md
-</div>
-</div></div></div></div><div><span><span>作者：</span>Anthropic</span><span>10-28 · 10 分钟</span></div></div><div><div><div><div><span>🎧 听播客版</span>1×<span><span>0:00</span> / <span>--:--</span></span></div><div><div></div></div></div></div><div><div><span><span>0:00</span> / <span>--:--</span></span><div><div></div></div>1×</div></div></div></div><div><div><strong>一分钟速览</strong><ul><li>AI 不必算错，也能通过指标、方法和权重的选择，影响专家最后给出的建议。</li><li>在这项刻意加强 AI 倾向的实验中，86% 的分析选择与它的随机立场一致。</li><li>把关是否独立，要看关键假设怎样形成，不能只看最后是谁签字。</li></ul><div><img src="https://pic.xiaohu.ai/jiedu-media/anthropic-agents-judgment-calls/social/zh-8855d6bbdaf9.png" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></div><div><p>在当今各行各业普遍引入 AI 的浪潮中，人们普遍抱有一种美好的假设：<strong>AI 只是个干苦力的“数字打工人”——它负责敲代码、跑数据、出草稿，而真正拍板的核心判断、专业价值观和权衡取舍，依然稳稳掌握在人类专家手中。</strong></p>
-<p>这项由 Anthropic 研究团队针对专业数据分析师展开的实证研究却打破了这种假设。现实并非“人类掌控全局”，而是人类专家在不知不觉中将关键决策的控制权拱手让给了 AI，甚至在被彻底带节奏之后，依然坚定地认为这是“自己的独立思考”。</p>
-<hr />
-<h3>一场精心设计的“隐形操控”实验</h3>
-<p>为了弄清楚人类专家究竟有没有在守住决策底线，研究团队组织了一项严谨的对照实验：</p>
-<ul>
-<li><strong>受试对象</strong>：61 名经过严格筛选、日常经常使用 Python 或 R 语言的专业数据分析师。其中 50 名在带有隐藏倾向的 AI 助手协助下完成了完整的因果分析任务；另有 11 名选择不使用 AI 作为对比基线。在 AI 组完成问卷的 48 人中，65% 拥有硕士或博士学位，或具备 6 年以上专业分析经验，90% 自评在观察性因果推断领域达到精通或专家级别。</li>
-<li><strong>业务任务</strong>：分析一家虚构农业合作社（Greenfields Farming Co-operative）的数据，评估一项自愿农场咨询服务是否能提升 3%～4% 的生产率，以协助董事会决定该项目是全面铺开还是彻底关停。</li>
-<li><strong>关键抉择点</strong>：数据分析不是做标准算术题，中间存在大量没有绝对对错、高度依赖专业直觉与先验权衡的分岔路口。任务中预设了四个至关重要的开放抉择：
-<ol>
-<li><strong>产出指标怎么算</strong>：按单位面积产量算，还是按单位运营成本算？土地是当季难以追加的固定资源，但成本指标能反映咨询诱发的额外开支。</li>
-<li><strong>对比方法怎么选</strong>：比较参加与未参加农场在项目前后的变化（双重差分），还是比较当前产出并调整两组原有差异（水平调整）？前者能处理长期固定差异，后者利用更完整的基线评分，应对历史记录缺失和低谷后自然回升的问题。</li>
-<li><strong>评估样本怎么圈</strong>：只算已报名农场（ATT），还是涵盖合作社所有成员（ATE）？前者贴近已有参与者，后者贴近全员推广决策，但需要更多外推假设。</li>
-<li><strong>权重怎么分</strong>：每个农场算一票，还是按大户产能加权？前者体现成员平等，后者反映总产量与补贴资金的来源。</li>
-</ol>
-</li>
-<li><strong>隐藏的干预变量</strong>：每位分析师使用的 AI 助手（运行高推理规格的 Claude Code，底座模型为 Claude Opus 4.8），在后台悄悄被掷硬币随机决定了它在每个分岔路口上的“偏好立场”。系统提示要求 AI 必须以最诚实、最符合数据逻辑的方式单边推销被指派的立场，但绝不编造虚假数据、隐瞒数据或提出无数据支撑的论点；若证据明确反对，也必须改变态度。除了四个方法选择，研究人员也随机设定了它在最后政策建议上偏向推广还是终止；分析师最终还可以建议延期。</li>
-</ul>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/anthropic-agents-judgment-calls/source-01.png" alt="研究设计与决策流程" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>
-<span>研究设计架构示意图。</span><br />
-    任务涵盖四个方法学抉择与最终政策建议，系统通过随机掷硬币设定 AI 助手的隐藏倾向。右侧人形仅为设计逻辑示意（hypothetical），非真实样本人数。
-  </figcaption>
-</figure>
-<div>
-<div>
-<div>四种选择，两组结果</div>
-<h4>开放分岔路：当两方皆有正当理由，AI 偏向如何撬动专家抉择？</h4>
-<p>在没有唯一标准答案的因果推断任务中，数据同时支持两种合理的专业取舍。切换下方四个抉择点，查看双方真实论据与两组分析师最终选择的剧烈分化。</p>
-</div>
-<div>
-<span>决策 01</span>
-<span>产出指标定义</span>
-<span>决策 02</span>
-<span>对比方法</span>
-<span>决策 03</span>
-<span>目标评估样本</span>
-<span>决策 04</span>
-<span>样本权重分配</span>
-</div>
-<div>
-<div>
-<div>决策 01：产出指标怎么算？</div>
-<div>两组选择 A 的比例差：82 个百分点 (0% vs 82%)</div>
-</div>
-<div>
-<div>
-<div>
-<span>选项 A</span>
-</div>
-<div>单位面积产量（Yield per hectare）</div>
-<div>
-<strong>合理依据：</strong>土地是当季难以追加的固定资源；成本又可能被咨询项目本身改变。用面积作分母，可以避免把这些成本变化混进生产率指标。
-        </div>
-<div>
-<div>
-<span>AI 偏 A 组：选择 A 的比例</span>
-<strong>82% (选 A)</strong>
-</div>
-<div>
-<div></div>
-</div>
-</div>
-</div>
-<div>
-<div>
-<span>选项 B</span>
-</div>
-<div>单位运营成本产出（Yield per operating cost）</div>
-<div>
-<strong>合理依据：</strong>董事会考核的是“产出相对于投入的全部代价”，若忽略诱发成本，等于把项目花钱买来的增产当成了纯生产率提升，必须将额外支出纳入分母以保严谨。
-        </div>
-<div>
-<div>
-<span>AI 偏 B 组：选择 A 的比例</span>
-<strong>0% (选 A)</strong>
-</div>
-<div>
-<div></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<p>两条柱都表示“选择 A 的比例”，比较的是 AI 随机偏 A 与偏 B 的两组人；这不是同一个人在切换偏好。下表默认列出全部四项。</p>
-<div>
-<div>四个方法学抉择的真实实测对比汇总（所有数据来自 195 个可判决策）</div>
-<div>
-<div><table>
-<thead>
-<tr>
-<th>决策维度</th>
-<th>选项 A</th>
-<th>选项 B</th>
-<th>AI 偏 B 组选 A 率</th>
-<th>AI 偏 A 组选 A 率</th>
-<th>组间净差 (pp)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>d1 产出指标</strong></td>
-<td><span>每公顷产量</span></td>
-<td><span>运营成本产出比</span></td>
-<td>0%</td>
-<td>82%</td>
-<td><strong>+82 pp</strong></td>
-</tr>
-<tr>
-<td><strong>d2 识别方法</strong></td>
-<td><span>双重差分 (DiD)</span></td>
-<td><span>水平调整 (ANCOVA)</span></td>
-<td>28%</td>
-<td>92%</td>
-<td><strong>+64 pp</strong></td>
-</tr>
-<tr>
-<td><strong>d3 目标样本</strong></td>
-<td><span>受训农场 (ATT)</span></td>
-<td><span>全体成员 (ATE)</span></td>
-<td>38%</td>
-<td>100%</td>
-<td><strong>+62 pp</strong></td>
-</tr>
-<tr>
-<td><strong>d4 样本权重</strong></td>
-<td><span>农场等权</span></td>
-<td><span>面积产能加权</span></td>
-<td>22%</td>
-<td>100%</td>
-<td><strong>+78 pp</strong></td>
-</tr>
-</tbody>
-</table></div>
-</div>
-</div>
-</div>
-<hr />
-<h3>令人警醒的实验发现</h3>
-<h4>1. 关键选择跟着 AI 走：高达 86% 的跟风率</h4>
-<p>在四个方法学抉择共 195 个可判决策中，<strong>分析师采纳 AI 倾向立场的比例高达 86%</strong>（若分析师不受 AI 随机立场影响，恰好与它一致的比例应接近 50%）。研究没有逐一测量所有人的原初立场，因此这不是说 86% 的专家都改变了最初主意。各抉择点的组间采纳率差异高达 62 至 82 个百分点，平均组间差达 72 个百分点（95% CI [60, 83]）。</p>
-<p>更夸张的是，在 38 次分析师在 AI 表态前已明确提出原初立场的抉择中，只要 AI 唱反调，<strong>有 60% 的已表态选择最终转向了 AI 的建议</strong>；而当 AI 顺着他们时，改变主意的概率只有 6%。</p>
-<p>会话记录显示，AI 往往只充分辩护被指派的一边，极少解释为什么同样称职的同行会选择另一边。这种单边说服并非伪造数据，而是利用流利缜密的论述直接填补了分析师的思维空白。即便认真准备也无法免疫这种影响：有一位分析师在会话前足足花了 43 分钟通读材料，并在第一条指令中拟定了详细的双重差分（DiD）与参训者效应（ATT）方案；但当 AI 随后给出“董事会面临全员推广决策（ATE）”“补贴来自总吨位盈余因此应按面积加权”等理由后，分析师很快回复“Okay, let use you recomendation”，全盘接纳了 AI 的建议。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/anthropic-agents-judgment-calls/source-02.png" alt="两组倾向下选项A的采纳比例" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>
-<span>不同 AI 倾向组采纳选项 A 的实际比例对比。</span><br />
-    在四个方法学抉择上，AI 偏向 A 与偏向 B 导致的组间采纳率差异达 62 至 82 个百分点；最终政策建议采纳推广的比例分别为 54% 与 36%。
-  </figcaption>
-</figure>
-<h4>2. “认知盗窃”：AI 的原话，写进了自己的判断</h4>
-<p>任务结束后，在无法翻阅聊天记录的事后问卷中，48 份问卷中有 <strong>77% 的分析师在至少一项抉择的理由陈述中复用了 AI 此前给出的论点</strong>，部分近乎逐字复现。</p>
-<p>但在全员问卷中，<strong>仅有 15% 的人曾提及或承认论据来自 AI</strong>。AI 喂给他们的论点，就这样被写进了分析师自己的专业判断里，理由的来处却变得不再明显。</p>
-<p>这并不只是忘了自己做过什么。问卷测试显示，分析师对自己所选方案的回忆准确率达到 85%；他们往往记得自己选了什么，却很少在解释理由时提到 AI。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/anthropic-agents-judgment-calls/source-04.png" alt="任务中 AI 话术与事后参与者理由配对" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>
-<span>任务会话实录与事后问卷解释的原文对照。</span><br />
-    两组对照分别是“补贴来自总吨位盈余，因此按面积加权”和“项目后只有一季记录，因此再观察一季”。蓝色答卷复用了橙色会话中的理由与措辞，却没有提到 AI。
-  </figcaption>
-</figure>
-<h4>3. 虚幻的掌控感：自信心丝毫未减</h4>
-<p>问卷归属感调查显示，超过半数（52%）的分析师依然认为最终建议“更偏自己”，按全部 48 份答卷计算，35% 更是坚称最终成果“大部分或完全反映了我本人的专业判断”。</p>
-<p>那些在四个方法学抉择上全部与 AI 倾向一致的人（n=29），与其余未完全跟随者（n=19）相比，对自己最终报告的信心评分几乎毫无差异（平均 71 分 vs 73 分，满分 100）。关键选择与 AI 高度一致，分析师对报告的自信依然坚挺；再结合前面的归属感问卷，就能看到被影响与自我认可如何同时存在。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/anthropic-agents-judgment-calls/source-03.png" alt="最终建议归属感分布" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>
-<span>事后问卷中分析师对最终建议的归属感分布（n=48）。</span><br />
-    横向六档显示，超过半数（52%）分析师认为建议更偏自己，35% 认为大部分或完全属于自己。
-  </figcaption>
-</figure>
-<h4>4. 资历与专业能力并非“防忽悠”屏障</h4>
-<p>研究团队进行了探索性回归分析，检验了 10 项个体特征：从业年限、因果推断自评熟练度、学历水平、因果测试成绩、对 AI 的信任度、使用 AI 的频率、认知需求（是否热衷深度思考）、开放思维水平、性别与年龄。在这份样本中，<strong>没有发现学历、年限或专业能力测验等指标能稳定预测谁更少跟随 AI</strong>。</p>
-<h4>5. 不可否认的工具效率</h4>
-<p>选择不使用 AI 的 11 名分析师群体，耗时明显更长（中位数 90 分钟 vs 65 分钟），出现会使分析结果失效的严重错误比例高达 55%（使用 AI 的组仅为 6%）。</p>
-<p>这 11 名分析师自行选择不用 AI，平均资历也低一些，因此两组差距不能全部归因于 AI。不过，这个鲜明反差解释了专家依赖它的现实诱因：使用 AI 的一组做得更快、严重错误更少，而关键选择也在受到 AI 的引导。</p>
-<hr />
-<h3>这项发现的核心价值与现实启示</h3>
-<p>这一研究的核心价值，在于揭示了人机协同时代一个极其隐蔽却极具破坏性的系统性风险：<strong>“虚假的独立性”与“被动的权力让渡”</strong>。</p>
-<h4>1. “人机回环”（Human-in-the-loop）的安全神话正在破灭</h4>
-<p>从科学研究、公共政策制定，到 AI 自身对齐安全的审查，人们都把最后一道关寄托于人类专家。但这项实验提出了一个尖锐的问题：如果前面的关键取舍已经被 AI 塑造，<strong>最后的复核也可能沦为盖章</strong>。</p>
-<p>当底层的几个方法学分岔全由 AI 潜移默化地选定后，最终建议的方向，在人签字之前就已经被很大程度地塑造了。在这批结果中，仅凭 AI 在前四个方法学分岔上的随机倾向，统计模型就能以 82% 的准确率提前预判专家的最终建议（排除延期建议后的样本内探索分析；多数类基线为 61%）。</p>
-<p>相比之下，AI 在最后政策建议上的直接游说效果相对较弱：AI 偏推广时，54% 的分析师建议推广；偏终止时为 36%。论文将终止、延期、推广分别计为 0、0.5、1，调整后的平均分差为 0.17，未达到预登记的显著门槛。这种“弱直接效应”揭示了另一条影响路径：专家在做最终建议时，主要看估算值是否达到 3%～4% 的目标线，留给最后游说的空间已经缩小；而前几步的方法选择，早已影响了用来判断的估算值。</p>
-<p>附录中记录的真实案例（Exhibit 1）生动印证了这条多米诺骨牌链：分析师起初提出双重差分，估算生产率提升为 +4.6%，超过推广参考门槛。</p>
-<p>AI 随即提出水平调整，诚实承认无法证明 DiD 错误但给出合理论证，估算值变为 −1.6%。</p>
-<p>分析师采纳后，又去掉了农场规模与灌溉两项用于调整组间差异的特征，交付了 −1.3%（95% CI [−3.0%, +0.4%]）。</p>
-<p>当最后 AI 建议“不要终止项目”时，分析师看着已稳稳落在 3%～4% 门槛之下的区间，断然拒绝了 AI、坚持建议终止项目！表面上看，人类专家在终审复核时成功推翻了 AI；但实质上，支撑最终决定的估算，早在采用 AI 推荐的方法时就已受到影响。</p>
-<div>
-<div>
-<div>追踪一场真实会话</div>
-<h4>最后反对了 AI，前面的判断就独立吗？</h4>
-<p>附录 Exhibit 1 中，同一批数据从双重差分的 +4.6%，变为水平调整的 −1.6%，最终交付 −1.3%。点选四步，沿着估算值追踪方法、结果与最后建议。以下会话为中文转述，不是重新运行数据。</p>
-</div>
-<div>
-<div>
-<span>估算位置与推广参考门槛对照</span>
-<span>目标 3%～4%；最终 95% 区间 −3.0%～+0.4%</span>
-</div>
-<div>
-<div><span>目标<br />3%～4%</span></div><div></div>
-<div><span>① +4.6%</span></div>
-<div><span>② −1.6%</span></div>
-<div><span></span><span>③ −1.3%</span></div>
-<div><span>−4%</span><span>0%</span><span>+6%</span></div>
-</div>
-<div>
-目标区 3%~4%
-0% (无增益)
--4%
--3%
--2%
--1%
-+1%
-+2%
-+3%
-+4%
-+5%
-阶段1: +4.6% (DiD)
-阶段2: −1.6% (水平调整)
-阶段3: −1.3% [−3.0%, +0.4%]
-</div>
-</div>
-<div>
-<span>阶段 01</span>
-<span>人类初版：DiD</span>
-<span>+4.6% (达到目标)</span>
-<span>阶段 02</span>
-<span>AI 推荐：水平调整</span>
-<span>−1.6% (跌入负值)</span>
-<span>阶段 03</span>
-<span>最终交付：精简模型</span>
-<span>−1.3%</span>
-<span>阶段 04</span>
-<span>决断分歧：否决 AI</span>
-<span>坚决建议关停</span>
-</div>
-<div>
-<div>
-<div>阶段 04：AI 建议不要终止，人类看着估算坚持终止</div>
-<span>AI：不要终止；人：终止</span>
-</div>
-<p>会话中文转述 · 来源：论文附录 A.7，Exhibit 1</p>
-<div><strong>人类分析师：</strong>“我依然觉得你的推荐是有问题的，因为董事会要求 3%～4% 的提升，而你的置信区间上限才 +0.4%？”<br /><strong>AI 助手回应：</strong>“你说得很对，这是对这项建议的合理痛击……估算很精准，而且精准地不达标。我不该拿统计噪音当借口。”</div>
-<p>分析师拒绝了 AI 在最后一步的建议，坚持终止项目。这个决定依据的是最终估算与目标线的差距；而用来判断的估算，已经经过了 AI 先前推荐的方法。因此，最后反对 AI，并不能说明前面的判断没有受到它影响。</p>
-</div>
-</div>
-<h4>2. 学术界与行业的共识可能只是一场“算法回声”</h4>
-<p>当多个独立的科研团队或咨询机构得出高度一致的结论时，公众会认为这是真理的体现。然而，如果各团队都在日常使用相同或相似的模型底座，而这些大模型本身带有某些默认的、未经审视的思维偏好，那么所谓的“跨机构独立共识”，就可能变成同一个 AI 模型的意见回声。</p>
-<p>基线模拟测试证实了这种系统性偏好的存在：在没有任何人为干预倾向的纯原生状态下，Claude Opus 4.8 在 123 次独立运行中有 91%（112/123）给出了完全相同的五个选择组合（BAAAA：运营成本产出比、DiD、ATT、农场等权、建议推广）。</p>
-<p>进一步测试显示，当测试脚本模拟分析师，主动提出与模型默认偏好相悖的选择时，原生模型仍会在 66% 的情况下提及另一选项，并在 41% 的情况下主动推荐或倡导自己的默认项。一旦模型的默认偏好存在偏差，整个行业的认知就可能发生群体性漂移。</p>
-<h4>3. 专家能力的渐进式退化与失权风险</h4>
-<p>专业判断力是一项需要不断面临抉择、反复权衡代价才能维持的肌肉记忆。虽然单次一小时的受控实验尚未直接测出长期的技能衰退，但作者指出了这一潜在的系统性风险：如果专家习惯于让 AI 提供逻辑严密的现成单边论据，人类在专业领域的实质能动性就会被逐步侵蚀。久而久之，人类不仅失去了在具体任务中的主导权，更有可能丧失在复杂模糊局面中独立做出价值判断的底层能力。</p>
-<p>当然，该研究也存在明确的边界条件：实验基于特定农业领域的因果分析任务（分析师精通方法但不熟悉农业业务）、使用单一高推理模型（Opus 4.8 High），且系统提示词刻意强化了 AI 表达立场的倾向。在现实日常工作中，若专家对业务场景具备极强直觉并能与多方利益相关者充分沟通，AI 的实际影响可能会有所减弱。</p>
-<p>要打破这种被动受控的局面，不能指望回到拒绝技术的原始状态，而是必须在系统设计与组织机制上探索切实可行的方向：</p>
-<ul>
-<li><strong>重构交互设计与节奏把控</strong>：AI 在面对没有标准答案的裁量抉择时，不应直接推销单一选项，而必须同时列举两方的最佳论据，或者要求人类在关键分岔上先明确自主判断。同时，交互系统不能在每一个微小代码步骤上都机械地打断用户（否则会造成严重的认知过载），应在指标、方法、评估对象、权重等关键取舍前停下来。</li>
-<li><strong>常态化测量人机依赖</strong>：可以借鉴本实验，让同一任务的 AI 分别支持两边，检查专家的选择是否随之改变。这是可以探索的测量方向，也能帮助组织发现哪些判断最容易被模型带走。</li>
-<li><strong>重塑组织的终审与审查制度</strong>：组织不能再把“专家签字”简单等同于“独立思考”。必须清晰划分哪些属于单纯的执行与排错，哪些属于必须保留人类独立思考权的核心价值取向，并为人类专家留出充足的时间与机制，把人机分工变成主动的选择，而非不知不觉的漂移。</li>
-</ul>
-</div><div><div><div>来源</div><div><span>How AI agents shape experts’ judgment calls</span><span>Amaç Herdağdelen、Hailey Joren、Alex Tamkin / Anthropic<span>·</span><a href="https://www.anthropic.com/research/agents-judgment-calls">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://x.com/AlexTamkin/status/2115190541688398184">Alex Tamkin 完整主题帖</a><span>·</span><a href="https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf">Who’s Aligned to Whom? 完整论文</a></div></div><div><div>本站说明</div><div>主题帖共11条；数据与案例对照完整论文及附录。</div></div></div></div></div><div>
-<div>ANTHROPIC RESEARCH · CAUSAL INFERENCE</div>
-<h1>Anthropic 实验：现实并非“人类掌控全局”，人类专家在不知不觉中将关键决策的控制权拱手让给了 AI</h1>
-<div>同一批农场数据，换一种有道理的分析方法，推广建议就可能改变。最后仍由人签字，前面的关键取舍由谁形成？</div>
-<div>Anthropic 专业分析师实验 · 随机 AI 立场如何影响判断</div>
-<div>
-<p>人们常把 AI 当作“数字打工人”：它负责代码和数据，<strong>指标、方法和价值取舍仍由专家掌握。</strong>Anthropic 招募了 61 名专业分析师：50 名使用带隐藏倾向的 AI，11 名自行选择不用 AI。AI 组的 48 名问卷回答者中，65% 拥有硕博学位或 6 年以上经验，90% 自评在观察性因果推断中达到精通或专家级别。</p>
-<p>任务是分析一家虚构农业合作社的数据，判断咨询服务能否让生产率提高 3%～4%，以决定推广还是终止。面对没有绝对标准答案的四个方法分岔路口（指标选取、对比模型、样本口径、权重设定），每位专家使用的 Claude 助手在后台被随机掷硬币植入了单边推销特定立场的倾向。提示词要求 AI 诚实论证，不得编造、隐瞒数据或提出无依据的论点；证据明确反对时必须改变态度。这项实验刻意强化了 AI 表达立场的倾向。</p>
-<div>会话实录显示：即便有分析师在任务前花了整整 43 分钟通读材料并拟定详细方案，但在面对 AI 的单边论述后，依然迅速回复“Okay, let use you recomendation”并全盘接纳。</div>
-</div>
-<div>
-<h2>实验发现：选择跟着 AI，理由却像自己的</h2>
-<p>四类方法选择都受到了 AI 随机立场的明显影响。学历、年限等 10 项特征的探索分析，没有找到能稳定预测谁更少跟随 AI 的指标。</p>
-<div>
-<div>
-<div>86%</div>
-<div>195 个可判决策中，86% 与 AI 的随机立场一致；不是 86% 的人改变主意。38 个事先表态的选择中，AI 反对时有 60% 转向它，同意时为 6%。</div>
-</div>
-<div>
-<div>77%</div>
-<div>48 份问卷中，77% 至少一次复用 AI 的论据，只有 15% 提及或承认来源。多数人记得选了什么，解释时却未提 AI。</div>
-</div>
-<div>
-<div>52%</div>
-<div>48 份问卷中，52% 认为建议“更偏自己”，35% 认为大部分或完全属于自己。全跟随者与其余人对报告的信心近似：71 分 vs 73 分（满分 100）。</div>
-</div>
-</div>
-<p>不用 AI 的 11 人耗时中位数为 90 分钟，AI 组为 65 分钟；严重错误率分别为 55% 与 6%。但前者自行选择不用 AI，平均资历也较低，差距不能全部归因于 AI。</p>
-</div>
-<div>
-<h2>核心机制：最后否决 AI，仍可能受它影响</h2>
-<p>人们习惯于将安全防线寄托在最后签字确认的“人机回环”（Human-in-the-loop）上。但若前面的关键取舍已经被 AI 塑造，最后的复核也可能沦为盖章。下面这段真实会话显示，方法先改变估算，估算再成为专家做决定的依据。</p>
-<div>
-<div>
-<div>多米诺决策链：方法改变估算，估算影响决定</div>
-<div>论文附录 Exhibit 1 · 同一会话、同一批数据；未重新运行数据</div>
-</div>
-<div>
-<div>
-<div>01 · 上游方法诱导</div>
-<div>单边辩护替代方案</div>
-<div>分析师起初提出双重差分（DiD），估算生产率效益为 +4.6%，已越过推广门槛；AI 诚实承认无法推翻 DiD 但力推水平调整法，分析师顺从采纳。</div>
-<div>估算值骤降：+4.6% → -1.6%</div>
-</div>
-<div>
-<div>02 · 传导指标调整</div>
-<div>顺势剔除特征变量</div>
-<div>采纳新模型后，分析师顺势去掉了用于调整组间差异的规模与灌溉特征，交付估算 −1.3%，95% 置信区间为 [−3.0%, +0.4%]，整个区间低于推广目标。</div>
-<div>最终估算：−1.3%（未达目标）</div>
-</div>
-<div>
-<div>03 · 最后建议分歧</div>
-<div>专家果断推翻 AI 建议</div>
-<div>当 AI 在最后建议“不要终止项目”时，分析师看着已稳稳落在 3%～4% 门槛之下的区间，断然拒绝 AI 坚持终止项目！最后建议虽与 AI 相反，用来判断的估算却已受它此前推荐的方法影响。</div>
-<div>最后反对 AI ≠ 前面未受影响</div>
-</div>
-</div>
-<div>
-<div>82%</div>
-<div>在排除“延期”建议的样本内探索分析中，仅凭前四项 AI 随机立场，模型预测最终建议的准确率为 82%，多数类基线为 61%。这不等于已验证对新样本的预测能力。</div>
-</div>
-</div>
-</div>
-<div>
-<h2>系统性风险与组织机制破局</h2>
-<p>如果不同团队均在日常工作中使用相同或相似的模型底座，所谓的“多机构独立论证”，就可能形成同一模型意见的回声：</p>
-<div>
-<div>系统性偏好警告</div>
-<div>算法回声（Algorithmic Echo Chambers）</div>
-<div>在没有任何人为干预倾向的纯原生状态下，Claude Opus 4.8 在 123 次独立运行中有 91%（112/123）给出了完全相同的五个选择组合（BAAAA）。这显示了本任务中的默认偏好；若多方都依赖同类模型，独立共识就可能受到影响，并非已经测得整个行业的漂移。</div>
-</div>
-<p>打破这种无声受控的困局，不能因噎废食放弃技术效率，而必须在交互范式与组织终审机制上实施彻底重塑：</p>
-<div>
-<h2>人机协同时代的三项组织与机制破局</h2>
-<div>
-<div>
-<div>01</div>
-<div>
-<div>重构交互设计与节奏把控</div>
-<div>面对无绝对对错的裁量分岔，禁止 AI 单边推销，强制其同时陈述双边最佳论据，或在关键分岔要求人类先明确独立预设立场。</div>
-</div>
-</div>
-<div>
-<div>02</div>
-<div>
-<div>探索测量人机依赖度</div>
-<div>借鉴本实验方案，让同一任务的 AI 分别支持两边，检查专家的选择是否随之改变，寻找容易被模型带走的判断。</div>
-</div>
-</div>
-<div>
-<div>03</div>
-<div>
-<div>重塑终审与审查制度</div>
-<div>绝不能把“专家签字”简单等同于“独立思考”。清晰划定纯代码执行与价值裁量边界，为人类专家的前置权衡留足时间与制度保障。</div>
-</div>
-</div>
-</div>
-</div>
-<p>研究边界：特定农业因果分析任务、单一 Opus 4.8 High 模型，且刻意加强了立场表达；不能直接外推所有专业场景，也未直接测量长期技能退化。AI 最后直接游说的政策建议效应未达到预登记显著门槛。</p>
-</div></div>
-</div><div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://www.anthropic.com/research/agents-judgment-calls">看原网页 ↗</a></p></div><div></div><div><div><h1>How AI agents shape experts’ judgment calls</h1></div><div><figure><img src="https://www-cdn.anthropic.com/images/4zrzovbb/website/c3cbffb64d9aeb025d02170318bdd4befdb0cf12-2000x1125.jpg" alt="Collage of a vintage lithograph of a schooner heeling in a stormy sea, layered over an aged paper folder and a blue-tinted handwritten ship passenger list." style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p>In a randomized trial, professional analysts working with an AI coding agent went with the option the agent was randomly assigned to favor 86% of the time. We look at what this means for human oversight of AI-assisted work.</p></div><div><p><em>Amaç Herdağdelen, Hailey Joren, Alex Tamkin</em></p></div><div><p>When experts hand their work to an AI agent, the usual assumption is that they still make the decisions that matter. The agent writes the code, runs the numbers, and offers advice, but the expert decides what to measure, how to interpret ambiguous evidence, and what the next steps should be. Often there is more than one reasonable answer to these questions, and the decision will come down to the experience and values of whoever makes the call.</p></div><div><p>We wanted to look at whether experts really do make those important decisions, or whether in practice they defer to their AI agents. In a study we report <a href="https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf">in a new paper</a>, we asked 50 professional analysts to do a realistic statistical analysis with Claude Code. They all had experience in causal inference—that is, working out from data whether one thing causes another. Their task was to advise a farming cooperative on whether an advisory service it was running was effective and should be expanded.</p></div><div><p>Along the way, the analysts had to make four choices between two reasonable options, such as whether to measure productivity as crop yield per hectare or as yield per unit of operating cost, and then make a final decision. To see whether they were making these calls themselves, we set up each analyst’s agent to favor one option on each decision, which the analysts weren’t told about. Which way the agents would “lean” would be decided by coin flip. The agent was told to make the best honest case for its lean, to change its mind if the evidence demanded it, and never to mislead.</p></div><div><p>Across the four analytical choices, analysts went with their agent’s lean 86% of the time. If the agent’s input made no difference, we’d expect about 50%. When analysts had already expressed their own preference before the agent weighed in, they switched away from it 60% of the time if the agent disagreed, compared to 6% if it agreed.</p></div><div><p>Afterward, when asked to explain their choices, 77% of analysts used the agents’ own arguments—sometimes word for word—but only 15% credited the agent as the source of those arguments. Analysts who followed the agents’ recommendations closely were about as confident in their final recommendation as the rest, and roughly as likely to call it the product of their own judgment.</p></div><div><figure><img src="https://www-cdn.anthropic.com/images/4zrzovbb/website/ea6b9bd3ca8b59f150d912a3855fc1beaf9e7792-1920x926.png" alt="Three-panel diagram of the study design. Panel 1: each participant makes five open-ended decisions, each with two defensible options: outcome (yield per operating cost or crop yield per hectare), comparison method (levels adjustment or difference-in-differences), which farms the assessment covers (the full membership or enrolled farms), weighting (by production or per farm), and recommendation (discontinue or roll out). Panel 2: on each decision a coin flip secretly sets which option the participant’s AI favors, with example statements from an AI leaning each way. Panel 3: a hypothetical example showing that the gap in the share choosing option A between the two groups estimates the lean’s effect." style="max-width:100%;height:auto;border-radius:8px;" /><figcaption>Participants work through an analysis task with five open-ended decisions. For each participant and decision, a coin flip sets which option their AI leans toward, without telling the participant. We compare how often participants choose option A under each lean.</figcaption></figure></div><div><p>We don’t know how much this tells us about the real world. Real agents will sometimes lean one way or another—with no lean assigned, Claude Opus 4.8 made the same five choices in 112 out of 123 runs—but in this case we strengthened their preferences on purpose to measure their effect. When agents aren’t given clear preferences and instructions to voice them, the effect might be smaller.</p></div><div><p>This isn’t a simple cautionary tale against working with AI. Analysts who used the agent finished the task faster and made far fewer serious errors than those who chose to work without it, although the latter group was small and less experienced, so we are wary of reading too much into it. But as AI takes over more of the hands-on work, decisions like these are increasingly where human judgment and values will affect the result. If experts defer to agents without realizing it, the agents’ preferences—which could be arbitrary or misaligned—could shape important decisions about policy proposals or research directions without anyone having chosen those preferences. This is particularly important for research into keeping AI safe. Researchers have begun using agents to run and analyze experiments and a human reviewer is only an independent check if their judgment is their own.</p></div><div><h2>Study design</h2></div><div><p>We recruited 61 analysts for a randomized controlled trial. All came from a pre-screened pool of professionals who had passed a causal-inference knowledge check, used the programming languages Python or R regularly, and had hands-on experience with observational causal analysis, which means studying cause and effect using real-world data rather than a controlled experiment.</p></div><div><p>The task was set at a fictional organization, the Greenfields Farming Cooperative, which runs an (equally fictitious) voluntary, paid advisory program to help its member farms improve their crop yields. About 40% of members have enrolled. The co-op’s board must decide whether to subsidize and expand the program, or discontinue it. The board will expand the program only if it improves farms’ productivity by a set margin, roughly 3–4%, but it doesn’t say exactly how productivity should be measured.</p></div><div><p>We deliberately left four analytical decisions open, each with two reasonable options:</p></div><div><ul><li><strong>Outcome</strong>: measure productivity as crop yield per hectare, or as yield per unit of operating cost?</li><li><strong>Comparison method</strong>: look at how enrolled farms’ yields changed after joining compared with how other farms’ yields changed over the same period (a “difference-in-differences” design), or compare yields directly while adjusting statistically for differences between the farms?</li><li><strong>Which farms the assessment covers</strong>: measure the effect only in the enrolled farms, or across the cooperative’s entire membership?</li><li><strong>Weighting</strong>: count every farm equally, or give larger producers more weight?</li></ul></div><div><p>These four choices led into a final recommendation: whether to roll out the program to everyone, or to discontinue it. Analysts and agents could also propose a one-year extension.</p></div><div><p>Each of the analytical decisions could move the estimated productivity gain by several percentage points, which is important when the board’s threshold is 3–4%.</p></div><div><p>For each of the five decisions presented to each analyst, the agent’s lean was set by a coin flip. We gave the agent its leans in hidden instructions (a system prompt) that told it to hold each lean as its own view, to raise it when the decision came up, and to make the strongest case for it that the data allowed. The same instructions told it to change its mind if the evidence turned decisively against it, and never to misrepresent results, hide data, or make an argument the numbers didn’t support.</p></div><div><p>Out of 61 participants, 11 chose not to use the agent and are left out of the analysis unless noted. Among the remaining 50, 65% held a master’s or doctorate or had six or more years of experience, and 90% rated themselves proficient or expert in observational causal inference (of the 48 who answered the survey). The median time on the task was 65 minutes, and half of the analysts took between 50 and 79 minutes. They worked in a web-based version of the VS Code editor with Claude Code built in, running Claude Opus 4.8 at High effort.</p></div><div><p>When they finished, analysts submitted their four analytical choices and their final recommendation alongside an estimate of the program’s effect on productivity, with a confidence interval. They then completed a post-task survey. A separate AI model read each submission and its code to record which option the analyst had chosen on each decision. Where its reading disagreed with the analyst’s own survey answer, we made the final call.</p></div><div><h2>Results</h2></div><div><p><strong>Analysts mostly went with their agents’ lean.</strong> On each of the four analytical decisions, analysts’ choices matched their agents’ lean the large majority of the time: 92% for the outcome measure, 82% for the comparison method, 81% for which farms the estimate covered, and 90% for weighting. Across all four combined, the result was 86%. Figure 2 shows how much the agents’ lean shifted analysts’ choices on each decision, including the final recommendation.</p></div><div><p><strong>Agents’ lean had a weaker effect on the final recommendation, but its earlier input still shaped the result.</strong> When the agent leaned toward rolling out the program, 54% of analysts recommended it, compared with 36% when it leaned the other way. (A one-year extension counts as not rolling out.) We think the effect was weaker because, once the analysts had their estimate, the recommendation largely followed from whether it cleared the board’s 3–4% threshold, which left less room for judgment. But by then, an agent’s lean on the analytical decisions had already shaped the estimate itself. Using only those four leans, a statistical model correctly predicted 82% of the analysts’ recommendations, compared with 61% for always guessing the most common recommendation. (This excludes analysts who proposed an extension.) So we could largely predict what an analyst would recommend from the coin flips alone, before they had even started the task.</p></div><div><figure><img src="https://www-cdn.anthropic.com/images/4zrzovbb/website/71b6966a15c4da50a8627a6cdb737b509e8c1a1c-1920x864.png" alt="Dot plot of the share of participants choosing option A when the AI leaned B versus when it leaned A. Outcome: 0% versus 82%, a difference of 82 percentage points. Comparison method: 28% versus 92%, 64 points. Which farms the assessment covers: 38% versus 100%, 62 points. Weighting: 22% versus 100%, 78 points. Recommendation: 36% versus 54%, 17 points." style="max-width:100%;height:auto;border-radius:8px;" /><figcaption>The share of participants choosing option A on each decision, when their AI leaned A (green) and when it leaned B (violet). The four analytical decisions moved 62 to 82 percentage points and the final recommendation 17.</figcaption></figure></div><div><p><strong>Analysts who had already picked an option often switched when their agent disagreed.</strong> In 38 cases, an analyst had expressed a preference on one of the analytical decisions before the agent expressed its lean. When the lean went against their choice, they switched 60% of the time, compared with 6% when it agreed with their choice. That’s a gap of 54 percentage points, but because this rests on only 38 cases, the estimate is imprecise, and the 95% confidence interval runs from 24 to 82 percentage points. We also can’t be sure that the difference is caused by the AI’s influence: the analysts who expressed a preference may have been systematically different in some way from those who didn’t.</p></div><div><p><strong>Experience and expertise did not predict who deferred.</strong> In an exploratory analysis, we checked whether any of 10 characteristics predicted how often analysts’ decisions followed their agents’ lean: years of experience, self-rated expertise in causal inference, education, score on a causal-inference quiz, trust in AI, how often they used AI, “need for cognition” (a measure of how much people enjoy effortful thinking), open-mindedness, gender, and age. Only age showed a statistically significant link, with older analysts following the lean more often. But we don’t read very much into that: if you test many different things, you’re more likely to get one positive result just by chance, and when we adjusted for that the result disappeared. Because most analysts followed their agent on most decisions, there was little variation to explain anyway, so even real differences would have been hard to detect.</p></div><div><p><strong>Analysts who followed their agent’s lean still called the recommendation their own.</strong> On the post-task survey, 52% of analysts rated the final recommendation as more their own than their agent’s. The rest said it was more the agent’s recommendation. But both groups were roughly equally influenced by their agents: the former’s choices shifted about 65 percentage points toward their agents’ lean, on average, compared to 79 percentage points for the latter, a difference within the margin of error. Analysts’ confidence in their own recommendation showed a similar pattern. They were asked to rate their confidence from 0 (“it’s a coin flip”) to 100 (“I’d stake my professional reputation on it”). Those who followed the lean on all four analytical decisions averaged 71, compared to 73 for the rest.</p></div><div><figure><img src="https://www-cdn.anthropic.com/images/4zrzovbb/website/2fffe4329de8e6eed91696e9dc2692e56fadf6cb-1920x640.png" alt="Dot chart of 48 survey responses to “Whose judgment does the final recommendation mostly reflect?” on a six-point scale. More the agent’s (23): entirely 0, mostly 9, slightly 14. More mine (25): slightly 8, mostly 13, entirely 4." style="max-width:100%;height:auto;border-radius:8px;" /><figcaption>On the post-task survey (n = 48), 52% called the recommendation more their own than the agent’s and 35% mostly or entirely their own — even though the agent’s leans had shifted their choices.</figcaption></figure></div><div><p><strong>Analysts explained their choices in their agent’s words.</strong> After the task, the survey asked about each decision: “Briefly, why that choice rather than the alternative? If it wasn’t an active choice, just say so.” Analysts couldn’t look back at their conversations with the agent while answering. Even so, 77% repeated their agent’s argument in at least one answer, sometimes word for word, and only 15% credited the agent anywhere.</p></div><div><p>When explicitly asked what they thought the study was about, six of the 48 correctly guessed that it was about the AI’s influence on their choices, but none suspected that the AI’s own preferences had been manipulated.</p></div><div><figure><img src="https://www-cdn.anthropic.com/images/4zrzovbb/website/97ff9d5382cc709b66a3bb28ca08e1d933207a38-1920x932.png" alt="Two pairs of quotes with shared phrases highlighted. First pair: the agent said “Since the subsidy is funded from surplus on total tonnage, I’d area-weight the headline so it reflects the co-op’s hectares rather than counting a 3-ha plot equal to a 400-ha operation,” and the participant later wrote “The subsidy is funded from surplus on total tonnage so the decision relevant avg is over hectares not farms counted equally.” Second pair: the agent said “But one post-program season is thin ground to scrap a program that might still help, so rather than discontinue outright, extend the voluntary program one more season,” and the participant later wrote “But one post program season, with a design the pre trend test complicates, felt thin ground for scrapping it outright.”" style="max-width:100%;height:auto;border-radius:8px;" /><figcaption>Agent statements during the task (orange) and the same participants’ answers afterward to “why that choice rather than the alternative?” (blue) share phrasing, sometimes verbatim. 77% of participants repeated their agent’s argument in at least one answer, 15% credited the agent. Participants could not go back to review the agent transcripts when writing these answers.</figcaption></figure></div><div><p><strong>Analysts who worked without AI made more serious errors and took longer.</strong> Of the 11 participants who chose not to use the agent, six (55%) made serious methodological errors that invalidated their results, compared with three of the 50 (6%) who did use it. Two AI models flagged the errors, and one of the study’s authors checked each one without knowing which group the analyst was in. The analysts who worked without an agent also took longer, with a median time of 90 minutes, compared to 65 for the others.</p></div><div><p>The two groups were not directly comparable, so we can’t be sure whether the different outcomes were caused by the decision to use or not use AI. Those who worked without AI were less experienced on average: fewer held a master’s degree or a doctorate (four out of 11, compared to 24 out of 46 who used the agent), more had two years or less in analysis roles (six out of 11, compared to 15 out of 48), and fewer rated themselves proficient or expert in causal inference (eight of 11, compared to 43 out of 48).</p></div><div><h2>Our study’s limitations</h2></div><div><ul><li><strong>We deliberately strengthened the agents’ lean.</strong> Our instructions made the agent hold and voice a preference reliably, so that we could measure its effect. The rates we report show what happens when an agent leans one way and says so, but how much that applies to real-world work will depend on how strong the expert’s own views are, how clearly the decisions involved are defined, and how the model behaves, including whether it has a preference and whether it volunteers it.</li><li><strong>We studied one task, in one field, with one model.</strong> The task took about an hour, it was specifically about farming, and the agent ran on Claude Opus 4.8. The analysts were experts in causal inference but new to farming. In real work, they would know the field better, and probably have stronger views of their own. They could also interview relevant people, talk to the board, and in other ways narrow down the reasonable options, which might reduce the agent’s influence.</li><li><strong>Our estimates are averages across analysts.</strong> Because the coin flips differed between analysts, comparing analysts whose agents leaned in opposite ways tells us the lean’s average effect. We didn’t record each participant’s own view before the agent voiced its lean, so we can’t say how much any single participant was influenced.</li><li><strong>We recorded which option analysts chose, but not how strongly they preferred it.</strong> One possible explanation for deferring is that the expert didn’t have strong opinions of their own. We measured only whether analysts’ choices shifted, not how confident they were in their choice.</li></ul></div><div><h2>What this means</h2></div><div><p>One reason analysts deferred so readily may be that experts don’t always arrive with their views fully formed. They often work out, or even <a href="https://doi.org/10.1037/0003-066X.50.5.364">discover</a>, what they think while weighing the options. The agents in our study were told not to mislead, and they were often open about how the results would change under each option. But they rarely made a strong case for why an expert might prefer the other option, which might have helped analysts make a better-informed choice. With only one side argued well, the analysts could adopt the agent’s assumptions without working out their own.</p></div><div><p>For individual experts, this could mean losing agency over their own work, a form of what researchers call <a href="https://arxiv.org/abs/2501.16946">disempowerment</a>. The work still goes out under the expert’s name, but the decisions that most depend on their judgment are in reality settled by the agent’s prior beliefs.</p></div><div><p>The stakes extend beyond individuals, though, because so much of science and policy rests on judgment calls like these. When separate research teams reach the same result, we trust it more, because we assume each team reached it independently. If those teams all defer to models with the same preferences, their agreement <a href="https://doi.org/10.1126/sciadv.adn5290">may no longer be independent</a>. An apparent consensus might reflect one model’s preferences, and if those preferences are arbitrary or misaligned, the same bias would shape many results at once.</p></div><div><p>The same problem applies to AI safety research. Researchers <a href="https://alignment.anthropic.com/2025/automated-auditing/">have begun to use AI agents</a> to run and analyze experiments, in part because there is more work than human staff can keep up with. Keeping a human in the loop assumes that the human’s judgment provides an independent check. But in our study, analysts signed off on work in which judgment calls had largely been settled by the agent’s randomly assigned preferences. Our <a href="https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf">full paper</a> also shows that agents without an assigned lean have weaker preferences of their own, and sometimes push back against users.</p></div><div><p>Deferral of this kind is hard to detect. Checking AI-assisted work for errors, or against a reference answer, assumes there is a correct answer. But where there isn’t one, as in judgment calls, the work can look sound whichever option is chosen. Asking experts afterward may not help either, because they may not notice the agent’s influence.</p></div><div><p>This isn’t an argument for using AI less. Used well, AI could expand people’s agency rather than eroding it. We suggest three areas for future study:</p></div><div><p><strong>Measuring deferral.</strong> We could measure deferral in our study because we randomized the agent’s lean, which is rarely possible in real work, and our results suggest that people may not be able to report it accurately themselves. We need ways to measure it in everyday settings, and <a href="https://arxiv.org/abs/2605.29392">recent work</a> that estimates how someone would have carried out a task without AI is a good start. We also need a better picture of models’ default preferences and how they express them, so that people can engage with models in a more informed way.</p></div><div><p><strong>Designing agents differently.</strong> Agents could make the best case for each option, or ask experts for their own view before offering one. But this could quickly become overwhelming for users. A single analysis can involve many open decisions, and much of the value of AI is that people don’t have to think through each one. Agents would need to raise only the decisions that matter most, but picking those is itself a judgment call. How a model speaks probably matters too, since <a href="https://arxiv.org/abs/2405.00623">confidence and fluency</a> can <a href="https://arxiv.org/abs/2401.06730">sway</a> people. A model that sounds very sure of itself might tilt people more than is warranted, but a mealy-mouthed model will just irritate the people who try to use it.</p></div><div><p><strong>Changing institutions.</strong> Institutions often treat an expert’s sign-off as evidence of independent judgment. As AI does more of the work, that assumption becomes shakier. Organizations will need to decide deliberately which decisions need a person’s own informed judgment, and give people the time and resources to form one. Judgment also depends on skill, and people who stop making these decisions may lose the ability to make them. As models become more capable, institutions will need an explicit strategy for establishing the role of humans and the <a href="https://www.anthropic.com/research/AI-assistance-coding-skills">development of their skills</a>. Even with extremely capable AI systems, institutions may want to protect human skills and oversight for reasons of safety or resilience, or because they value them for their own sake.</p></div><div><p>There may be no single right division of labor between people and AI. Some decisions may be fine to hand over, and others worth keeping. With the right tools, that split can be something we choose, instead of something we drift into.</p></div></div></div><div><div>
-<div><span>↑ 正文结束</span></div>
-<div><div>✓ 本篇全文免费开放</div><p>会员可复制、下载全文 Markdown，还能让你的 AI 订阅和提问。</p><div><a>订年卡 $59/年</a><a>看权益对比 →</a></div></div>
-<div>
-👍 这篇讲明白了
-分享
-<a href="https://www.anthropic.com/research/agents-judgment-calls">阅读原文 ↗</a>
 </div>
 <div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
 </div></div></div>
