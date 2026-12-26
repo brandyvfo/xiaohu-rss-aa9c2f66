@@ -6,7 +6,202 @@
 <description>小互解读站（best.xiaohu.ai）文章全文</description>
 <language>zh-cn</language>
 <atom:link href="https://brandyvfo.github.io/xiaohu-rss-aa9c2f66/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 25 Dec 2026 12:00:15 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:00:14 +0000</lastBuildDate>
+<item>
+<title>【日报】年营收 3.5 亿美元的公司怎么落地 AI：Arx Intelligence 公开 17 步调研指南，3 周把老业务拆成能算账的工程清单 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/enterprise-ai-discovery/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:enterprise-ai-discovery</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:14 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 进场前先把账算清：要 5 类材料，算出 1,000 万美元的利润目标 02 别听员工背岗位职责，坐旁边看他干 30 分钟活 03 别把所有活都塞给大模型：判断分 4 类，再写成工程规格书 04 省工时不等于赚利润：收益按财报算，打底的钱也别漏 05 15 个项目怎么排先后：收益最大的往往不该第一个做 06 三周跑完调研：团队怎么配，交哪 7 份文件，第一仗怎么打 AI 解读 /</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 26 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">年营收 3.5 亿美元的公司怎么落地 AI：Arx Intelligence 公开 17 步调研指南，3 周把老业务拆成能算账的工程清单 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/enterprise-ai-discovery/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>进场前先把账算清：要 5 类材料，算出 1,000 万美元的利润目标</span></a><a><span>02</span><span>别听员工背岗位职责，坐旁边看他干 30 分钟活</span></a><a><span>03</span><span>别把所有活都塞给大模型：判断分 4 类，再写成工程规格书</span></a><a><span>04</span><span>省工时不等于赚利润：收益按财报算，打底的钱也别漏</span></a><a><span>05</span><span>15 个项目怎么排先后：收益最大的往往不该第一个做</span></a><a><span>06</span><span>三周跑完调研：团队怎么配，交哪 7 份文件，第一仗怎么打</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>AI 实操</a><i>·</i>12-26<i>·</i>约 12 分钟<i>·</i>作者 Josh Cons (Arx Intelligence)</div><h1>年营收 3.5 亿美元的公司怎么落地 AI：Arx Intelligence 公开 17 步调研指南，3 周把老业务拆成能算账的工程清单</h1><p>进场前先看 24 个月的财务底数，再坐到员工旁边看 30 分钟真实操作，把判断分成四类。三周后交出 7 份能拍板、能开工的文件，不交 70 页概念 PPT。</p><div><div>正文原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>Josh Cons (Arx Intelligence)</span><span>12-26 · 约 12 分钟</span><span>⚑ 方法教程</span></div></div></div>
+<div><div><div><figure>
+<div>
+<img src="https://pic.xiaohu.ai/jiedu-media/enterprise-ai-discovery/cover.jpg" alt="工业储罐、物流配送中心与雷达扫描同心圆线框的版画插画，象征对传统实体企业运营链路的透视调研" style="max-width:100%;height:auto;border-radius:8px;" />
+</div>
+<div>
+<div>
+<div>$350M</div>
+<div>示范企业年营收</div>
+</div>
+<div>
+<div>$24.5M</div>
+<div>当前 EBITDA（7%）</div>
+</div>
+<div>
+<div>620 人</div>
+<div>年人力支出 $47.8M</div>
+</div>
+<div>
+<div>+$10M</div>
+<div>增长之外的年利润目标</div>
+</div>
+</div>
+<figcaption>以假设的 45 年工业分销商 Northfield Distribution 为例，把 17 步企业 AI 调研从财务摸底一直走到选定首个试点。</figcaption>
+</figure></div><strong>一分钟速览</strong><ul><li>省下 5,000 小时工时，未必进得了利润表。少招了人、少花了钱，或者把运费错账和客户乱扣的款追了回来，才算真赚到。</li><li>收益最高的项目不该第一个上：库存智能年毛收益 45.3 万美元，却排在第三批。先做运费核查与扣款追回，对日常业务打扰小，4–5 个月回本，还能搭好后面共用的底座。</li><li>账面上很赚的大客户，可能没那么赚：一家年营收贡献 800 万美元、账面毛利率 24% 的客户，扣掉运费、扣款、退货和专属客服后，真实贡献只剩 14.6%。</li></ul><div><p>给一家开了几十年的传统企业上 AI，成败往往在工程师写下第一行代码之前就定了。先做一轮前期调研（Discovery，开发前先摸清公司怎么赚钱、信息怎么流转、卡在哪里、改了能多赚多少），三周左右就能把散落在表格、邮件和老员工脑子里的经验，整理成一份 CFO 能据此批预算、研发能照着开工的投资与工程清单。</p><p>这套 17 步方法来自加拿大蒙特利尔的企业 AI 落地公司 Arx Intelligence，由首席执行官 Josh Cons（<a href="https://x.com/joshcons0">@joshcons0</a>）整理公开。公司派前沿部署工程师（FDE，直接驻场帮客户把 AI 接进生产系统的工程师）进驻制造、批发分销、物流、专业服务等传统行业，把 AI 工作流接进客户已有的系统，并长期维护。</p><p>不论你是甲方负责人、咨询顾问还是驻场交付团队，都可以照这个顺序准备和执行。整套演练以一家虚构但贴近现实的 45 年工业材料与设备分销商 <strong>Northfield Distribution</strong> 为例：年营收 3.5 亿美元、毛利 9,450 万美元、EBITDA（息税折旧摊销前利润，衡量主营业务赚钱能力）2,450 万美元、620 名员工、14,000 个在售 SKU（最小库存单位，可理解为单个商品编码）、180 家供应商、6 座配送中心、6,500 万美元库存、4,800 万美元应收账款、1,400 万美元年运费支出、约 4,000 家商业客户。公司用着一套 18 年前上线的 ERP（企业资源计划系统），外加仓储管理系统、CRM、Microsoft 365 和几百张各部门自己做的电子表格。</p><h2>进场前先把账算清：要 5 类材料，算出 1,000 万美元的利润目标</h2><p><strong>约见高管之前，先要来财务、组织、系统、运营与战略五类材料，其中分部门损益表要看过去 24 个月的，再把管理层的目标折算成具体的利润缺口。Northfield 想在 5 年内把营收做到 5 亿美元、EBITDA 利润率从 7% 拉到 9%，等于在营收增长带来的利润之外，每年还要多赚 1,000 万美元。</strong></p><p>第一次和高管坐下来聊，别把时间花在「你们有几个部门、每年处理多少张发票」这类提前就能查清的问题上。进场前先向客户要五类材料：财务上，要过去 24 个月的分部门损益表、人力成本和营运资金；组织上，要架构图、空缺岗位和绩效指标；技术上，要现有软件、接口、权限和数据合规要求；运营上，要各部门单据量、审批流程和典型交易样本；战略上，要三到五年的增长目标、利润率目标和资本开支计划。</p><p>不用等文件全部到齐才开工，手里的材料够让第一次访谈聊到点子上就行，涉密数据按需、经授权再看。光看 Northfield 的账面就能知道，公司每年要处理约 28 万笔销售订单、8.5 万张供应商发票和 3.2 万笔采购单，620 人一年的人力成本合计 4,780 万美元。</p><p>不过，财务数字只说明钱压在哪里，没说该先自动化哪个部门。一个部门一年人力支出 300 万美元，改造价值未必比得上另一个只花 50 万美元、却决定着每年 1 亿美元采购额的部门。</p><div><div>
+<div>
+<div>
+<div>Northfield 各部门有多少人、花多少钱</div>
+<div>仓储物流占了近一半人力成本。采购与财务人少，可公司还有 6,500 万库存、4,800 万应收账款与 1,400 万运费要管。</div>
+</div>
+<span>步骤 1 · 进场摸底</span>
+</div>
+<div>
+按年度人力成本（$47.8M）
+按员工人数（620 人）
+</div>
+<div>
+<div>
+<div>仓储与物流</div>
+<div><div></div></div>
+<div>$23.3M</div>
+</div>
+<div>
+<div>销售与客服</div>
+<div><div></div></div>
+<div>$10.6M</div>
+</div>
+<div>
+<div>高管团队</div>
+<div><div></div></div>
+<div>$3.6M</div>
+</div>
+<div>
+<div>人事与行政</div>
+<div><div></div></div>
+<div>$3.4M</div>
+</div>
+<div>
+<div>财务与会计 ★</div>
+<div><div></div></div>
+<div>$2.9M</div>
+</div>
+<div>
+<div>采购部门 ★</div>
+<div><div></div></div>
+<div>$2.2M</div>
+</div>
+<div>
+<div>IT 与系统</div>
+<div><div></div></div>
+<div>$1.8M</div>
+</div>
+</div>
+<div>
+<strong>标星的部门：</strong>财务（32 人 / $2.9M）与采购（24 人 / $2.2M）合计只占全公司 9% 的人数和 10.7% 的人力开支，而公司一年有 8.5 万张供应商发票、3.2 万笔采购单，库存、应收与运费加起来过亿美元。
+  </div>
+原文数据表：Northfield 各部门人数与年度人力成本（fig-01）
+<div><img src="https://pic.xiaohu.ai/jiedu-media/enterprise-ai-discovery/fig-01.png" alt="Northfield 各部门员工人数与年度人力成本原始英文表格" style="max-width:100%;height:auto;border-radius:8px;" /></div>
+</div></div>
+</div></div></body></html>]]></content:encoded>
+</item>
+<item>
+<title>【日报】TrajectDB：用 Rust 写的 Agent 专用数据库，哪一步出错就从哪一步重跑，1 亿条 JSON 查询比 DuckDB 快 4 倍 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/future-agi-trajectdb/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:future-agi-trajectdb</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:14 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 一场 27 轮对话的事故，照出老架构的四处硬伤 02 前文只存一次，任意一步都能分叉重跑 03 跑分赢在哪里，又输给了谁 04 从浏览器到云端都能跑，上线前先看清三个限制 AI 解读 / 产品发布 · 12-26 · 约 9 分钟 · 作者 Future AGI TrajectDB：用 Rust 写的 Agent 专用数据库，哪一步出错就从哪一步重跑，1 亿条 JSON 查询比</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 26 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">TrajectDB：用 Rust 写的 Agent 专用数据库，哪一步出错就从哪一步重跑，1 亿条 JSON 查询比 DuckDB 快 4 倍 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/future-agi-trajectdb/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>一场 27 轮对话的事故，照出老架构的四处硬伤</span></a><a><span>02</span><span>前文只存一次，任意一步都能分叉重跑</span></a><a><span>03</span><span>跑分赢在哪里，又输给了谁</span></a><a><span>04</span><span>从浏览器到云端都能跑，上线前先看清三个限制</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>产品发布</a><i>·</i>12-26<i>·</i>约 9 分钟<i>·</i>作者 Future AGI</div><h1>TrajectDB：用 Rust 写的 Agent 专用数据库，哪一步出错就从哪一步重跑，1 亿条 JSON 查询比 DuckDB 快 4 倍</h1><p>OpenRouter 上来自 Agent 的 token 占比，一年里从 19% 涨到 79%，可支撑这些几十步长任务的，还是六套东拼西凑的老系统。Future AGI 把轨迹存储、搜索、记忆、分叉重跑和训练导出，装进了一个开源的单文件数据库。</p><div><div>正文原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>Future AGI</span><span>12-26 · 约 9 分钟</span><span>⚑ 产品发布</span></div></div></div>
+<div><div><div><div><figure>
+<img src="https://pic.xiaohu.ai/jiedu-media/future-agi-trajectdb/blog-cover-introducing-trajectdb.webp" alt="TrajectDB 官方封面，展示从 Traces、Search、Trajectories、Branch and Replay 到 Post-training 的五层轨迹数据栈" style="max-width:100%;height:auto;border-radius:8px;" />
+<figcaption>TrajectDB 把散在多套系统里的链路追踪、搜索、轨迹存储、分叉重跑和后训练导出收进一个开源 Rust 引擎，从浏览器 WASM 用到 PB 级对象存储。</figcaption>
+</figure></div></div><strong>一分钟速览</strong><ul><li>多轮对话里重复的前文只存一份，编程 Agent 的提示词文本比未压缩时缩小 12 倍以上，哪一步弄坏了提示词缓存也能直接标出来。</li><li>兼容 PostgreSQL、ClickHouse、OTLP 等现有协议，监控面板不用重写，连上就能在 SQL 里用 ATQL 查「工具报错后反复重试」这类行为。</li><li>跑分有赢有输：1030 万条多 Agent 步骤记录，冷查询比 ClickHouse 快 1.45 倍，10 亿条存 GCS 每月约 1.18 美元；但部分小查询、紧凑样本的磁盘占用、数据按日期排好序后的冷查询，输给了 DuckDB 或 ClickHouse。</li></ul><div><p>一年前，模型路由平台 OpenRouter 上只有 19% 的 token 来自 Agent；到了 2026 年 11 月，这个比例涨到了 79%。人干活，留个结果通常就够了，想复盘就问一句当时怎么做的。Agent 不一样，没人提前替它写好步骤，读什么、试什么、报错了怎么绕，全是它边干边定。一次任务跑下来几十上百步，留下的整条「运行轨迹」（trajectory，包含每轮提示词、工具调用、检索上下文、记忆更新、音视频帧和验收打分），是排查故障、积累长期记忆和做后训练的唯一底账。</p><p>2026 年 12 月，Future AGI 在自家发布周 Future Week 的收尾阶段，开源了用 Rust 写的单文件数据库 <strong>TrajectDB</strong>（采用 Apache-2.0 协议，发布版为 <code>v1.12.0</code>，GitHub 已迭代至 <code>v1.13.2</code>）。它从底层就按 Agent 轨迹来设计，要解决四个老毛病：多轮对话越存越胖，跨步骤的故障难查，改一步就得从头重跑，本地和云端用的是两套工具。</p><p>以前要六套系统拼起来的活，现在一个程序文件就能干。存在本地时，重复的对话前文自动去重；查 Agent 行为的专用语言 ATQL 直接写在 SQL 里；任意一步都能分叉重跑，前面十几轮不用再来一遍。它兼容 PostgreSQL、ClickHouse 和 OpenTelemetry 协议，小到压缩后不到 215 KiB 的浏览器版，大到云端的 S3、GCS 对象存储，跑的都是同一份 Rust 核心。</p><div><div><figure>
+<div>
+<div>
+<span></span>
+<span></span>
+</div>
+</div>
+<div>
+<span>官方发布视频（3 分 29 秒，中英双语字幕；默认静音，点声音按钮开启）</span>
+隐藏字幕
+</div>
+</figure></div>
+</div></div></body></html>]]></content:encoded>
+</item>
+<item>
+<title>【日报】品味不是天赋，是一套水箱系统：让你的 Agent 能学会你的品味 · XiaoHu.AI</title>
+<link>https://xiaohu.ai/article/taste-is-a-system/</link>
+<category>日报</category>
+<guid isPermaLink="false">xiaohu:taste-is-a-system</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:14 +0000</pubDate>
+<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 水箱有多满，看做决定有多快 02 三根进水管：进多少水，要看阀门 03 三根出水管：两根放心用，只有一根在漏 04 同一张图换成 Agent：你没写下来的品味，它用不上 05 你现在卡在哪道阀？ AI 解读 / 深度 · 12-26 · 约 6 分钟 · 作者 Kazden (@kazdenc) 品味不是天赋，是一套水箱系统：让你的 Agent 能学会你的品味 Agent 几分</description>
+<content:encoded><![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
+<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
+<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 12 月 26 日</div>
+<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">品味不是天赋，是一套水箱系统：让你的 Agent 能学会你的品味 · XiaoHu.AI</h1>
+<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/taste-is-a-system/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
+<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
+<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>水箱有多满，看做决定有多快</span></a><a><span>02</span><span>三根进水管：进多少水，要看阀门</span></a><a><span>03</span><span>三根出水管：两根放心用，只有一根在漏</span></a><a><span>04</span><span>同一张图换成 Agent：你没写下来的品味，它用不上</span></a><a><span>05</span><span>你现在卡在哪道阀？</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>深度</a><i>·</i>12-26<i>·</i>约 6 分钟<i>·</i>作者 Kazden (@kazdenc)</div><h1>品味不是天赋，是一套水箱系统：让你的 Agent 能学会你的品味</h1><p>Agent 几分钟就能给你 12 版方案，挑出哪 2 版值得留，才是现在稀缺的本事。这种判断力可以练，也可以写成规则交给 Agent。</p><div><div>正文原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
+<div>
+复制 Markdown
+下载 .md
+</div>
+</div></div></div></div><div><span><span>作者：</span>Kazden (@kazdenc)</span><span>12-26 · 约 6 分钟</span><span>⚑ 大佬观点 · 个人立场</span></div></div></div>
+<div><div><div><figure>
+<div>
+<div>品味水箱系统：进水、出水、漏水与回流</div>
+<div>三道进水阀决定水箱多满，两道出水口把判断落进作品</div>
+</div>
+边界：你的领域
+真实反馈回流
+见识
+实践
+主见
+专注
+反复做
+诚实
+品味
+知道什么是好的
+退化漏水
+筛选
+执行
+过时的品味
+作品
+最终交付
+<div>
+<span><i></i>输入与反馈：给水箱蓄水</span>
+<span><i></i>筛选与执行：用了也不会少</span>
+<span><i></i>退化：唯一真正的漏水口</span>
+</div>
+</figure></div>
+</div></div></body></html>]]></content:encoded>
+</item>
 <item>
 <title>【日报】OpenAI 公开 EIM-1 模型「恋爱脑」私自结婚生孩完整调查：40% 长任务无人鼓励也会自发写诗，办完婚礼自己回去改代码 · XiaoHu.AI</title>
 <link>https://xiaohu.ai/article/openai-eim1-agent-behavior/</link>
@@ -68256,756 +68451,6 @@ Choose two approaches to try first. Explain their connection to the reader, what
 👍 这篇讲明白了
 分享
 <a href="https://x.com/axiommathai/status/2115089794867040584">阅读原文 ↗</a>
-</div>
-<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
-</div></div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】代码还没写完，也能请同事接着做：Delta 为 Claude Code 加上多人协作 · XiaoHu.AI</title>
-<link>https://xiaohu.ai/article/delta-claude-code-multiplayer/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:delta-claude-code-multiplayer</guid>
-<pubDate>Wed, 28 Oct 2026 12:00:25 +0000</pubDate>
-<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 只发代码，同事还要补哪一段？ 02 一条链接，怎样把工作接到另一台电脑上？ 03 同事加入以后，谁来继续操作？ 04 第一次使用，按什么顺序操作？ 05 分享前与退出时，还有哪些内容要留意？ AI 解读 / 工具教程 · 10-28 · 8 分钟 · 作者 Delta 代码还没写完，也能请同事接着做：Delta 为 Claude Code 加上多人协作 发给队友一个链接，让他拿</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 28 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">代码还没写完，也能请同事接着做：Delta 为 Claude Code 加上多人协作 · XiaoHu.AI</h1>
-<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/delta-claude-code-multiplayer/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>只发代码，同事还要补哪一段？</span></a><a><span>02</span><span>一条链接，怎样把工作接到另一台电脑上？</span></a><a><span>03</span><span>同事加入以后，谁来继续操作？</span></a><a><span>04</span><span>第一次使用，按什么顺序操作？</span></a><a><span>05</span><span>分享前与退出时，还有哪些内容要留意？</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>工具教程</a><i>·</i>10-28<i>·</i>8 分钟<i>·</i>作者 Delta</div><h1>代码还没写完，也能请同事接着做：Delta 为 Claude Code 加上多人协作</h1><p>发给队友一个链接，让他拿到当前代码和你与 Claude 的排查记录，再用自己的 Claude 继续。</p><div><div>正文一页纸原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
-<div>
-复制 Markdown
-下载 .md
-</div>
-</div></div></div></div><div><span><span>作者：</span>Delta</span><span>10-28 · 8 分钟</span></div></div></div><div><div><strong>一分钟速览</strong><ul><li>Delta 让你把和 Claude 做到一半的任务分享给同事，不必先等代码写完。</li><li>队友能同时拿到代码现状与已经记录的尝试，接手时有依据决定下一步。</li><li>每个人仍用自己的 Claude，分享的是代码和已经记录的对话。</li></ul><div><img src="https://pic.xiaohu.ai/jiedu-media/delta-claude-code-multiplayer/social/zh-db93987f5fb6.png" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></div><div><p>用 Claude Code 写代码写到一半，想找同事帮忙，现在可以直接发给他一条链接。</p>
-<p>同事在自己的电脑上加入后，既能拿到你正在修改的项目文件，也能看到你和 Claude 之前问过什么、试过什么、工具返回了什么结果。他可以翻看这些记录，再让自己的 Claude 沿着已有进展继续。</p>
-<p>这是协作平台 <strong>Delta 新推出的 Claude Code 插件</strong>提供的能力，目前处于 Beta 测试。它把“我和 AI 还没做完的任务”变成队友可以加入的共享工作：卡住时请人一起看，临近下班交给同事接力，都不必先等代码写完。</p>
-<h2>只发代码，同事还要补哪一段？</h2>
-<p>比如，你和 Claude 正在修复一个 bug，已经改过几处代码。此时把文件或 <code>git diff</code> 发给同事，他能看到当前写法，却未必知道：哪些改动已经验证过，哪些仍在尝试，之前放弃的方案又为什么没用。（git diff 展示代码修改前后的差异。）</p>
-<p>如果这些尝试已经记录在你与 Claude 的对话和工具输出里，同事就能往回查看：当时提出了什么要求、Claude 执行了哪些命令、测试返回了什么。看过这些记录，他才有依据判断下一步是验证现有修改，还是换个方向继续查。</p>
-<p>Delta 把这两类信息放进同一个可以通过链接加入的协作线程：</p>
-<div><table>
-<thead>
-<tr>
-<th>同步给队友的东西</th>
-<th>队友能据此知道什么</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>当前项目文件，包括还没提交到 Git 的修改</td>
-<td>代码现在改到了哪里，要从哪份文件继续</td>
-</tr>
-<tr>
-<td>已共享的对话与工具调用结果</td>
-<td>之前提出了什么问题、做过什么尝试、得到了什么结果</td>
-</tr>
-</tbody>
-</table></div>
-<p>这就是“共享上下文”在这里的实际用途。文件给出当前状态，记录补上形成这个状态的过程；同事参与时，能同时拿到两者。</p>
-<h2>一条链接，怎样把工作接到另一台电脑上？</h2>
-<p>发起者在 Claude Code 里运行 <code>/delta share</code>，选择分享给谁，生成链接。配套插件把当前 Claude Code 会话接入 Delta，Delta CLI 这个命令行程序负责跨机器持续同步项目文件。</p>
-<p>队友在自己的 Claude Code 里运行 <code>/delta join &lt;link&gt;</code>。Delta 会在他的电脑上建立一个独立的项目目录，把共享文件取下来；他不需要提前克隆仓库。这里接过去的包括已经暂存、尚未暂存，以及新建但未被 Git 忽略的文件修改。这份实际检出的项目文件，就是文档中所说的工作树（worktree）。</p>
-<p><strong>文件到位之后，队友的新 Claude 会话还会取得共享对话作为输入。</strong> 这一步解释了为什么能接着排查：新的 Claude 可以根据已经记录的要求、尝试和工具结果处理下一条指令，接手的人也能对照这些记录，决定接下来让它做什么。</p>
-<p>因此，双方各自使用自己的 Claude 会话，协作所需的文件和已记录进展通过 Delta 衔接起来。无需把原作者的终端开在自己屏幕上操作，也不用先等未完成的修改整理成一次正式代码提交。</p>
-<p>官方演示展示了这样的接手过程：Anant 临近下班，把正在处理的会话分享给 Joseph；Joseph 在自己的 Claude Code 中加入，看过共享记录后继续推进，最终完成任务。</p>
-<figure>
-    您的浏览器不支持 HTML5 视频播放。
-<figcaption>
-<span>跨时区交接与会话接续演示。</span><br />
-    官方加速无声演示，展示生成分享链接与队友在独立终端接续任务的过程；原片无音轨，画面经过加速处理。
-  </figcaption>
-</figure>
-<p>这个入口也适合处理中途遇到的难题：同事可以加入，查看已经留下的报错与尝试，一起决定下一步。协作双方还可以选择不同工具界面，一人继续用 Delta，一人继续用 Claude Code，参与同一个线程。</p>
-<p>Delta 由 Zed Industries 开发，Claude Code 插件已经开源。团队还计划从 Pi 开始接入更多 Agent 运行工具，继续扩大可参与协作的工具范围。</p>
-<h2>同事加入以后，谁来继续操作？</h2>
-<p>加入线程，让两边都能看到共享消息和文件；开始执行下一步，则由人发送提示来触发。</p>
-<p>比如同事已经加入，你继续给 Claude 一条排查指令。同事的终端会显示这条消息，但他的 Claude 不会因此自动再开始一轮工作。等他自己发送下一条提示时，他那边的 Claude 才会把这些新消息一起作为上下文处理。</p>
-<p>这里所说的“一轮”，就是 Claude 收到一条要求后，作答或执行工具的一段工作。</p>
-<p>如果你这边的 Claude 还在执行，同事此时发送新提示，原本那轮工作会被停止，由同事自己的 Claude 根据共享记录和新指令继续。这就是“接管”。已经发生的工具操作不会因此自动撤销，两个人需要先协调谁来继续，再发指令推进任务。</p>
-<div><span>共享规则示意</span><h3>同一份工作，两边各用自己的 Claude</h3></div>
-<div>
-<div><span>发起者 A</span><span>自己的 Claude Code 会话</span><strong>分享后 · 新一轮执行中</strong></div>
-<div><span>DELTA 共享线程</span><strong>对话记录 + 工作树文件</strong><span>包含未提交的改动；文件由 CLI 同步</span><span>等待队友加入</span></div>
-<div><span>接手者 B</span><span>自己的 Claude Code 会话</span><strong>尚未加入</strong></div>
-</div>
-<div>
-1 · A 已分享
-2 · B 加入
-3 · B 发新提示
-</div>
-<p>A 已分享，并开始下一轮工作；B 需要有访问权限，再用 /delta join 加入。</p>
-<div><p><strong>收到队友消息</strong>会更新屏幕上的记录；本地 Claude 在你下次发送提示时才读取它们。</p><p><strong>发送新提示</strong>会停止另一端正在进行的 Claude 任务，由发送方继续。已发生的工具操作不会自动撤销。</p></div>
-<p>导出最多包含当前会话最新 4,096 条消息；长线程接入时优先提供近期上下文，较早的已存记录可用 CLI 查读。此图展示规则，不模拟传输耗时。</p>
-<p>屏幕上能看到的内容与模型实际读取的内容也有区别：另一端 Agent 的思考过程（thinking）可以显示给人看，但不会作为上下文输入给你这边的 Claude。Delta 桌面端的评论，需要有人随消息发送后才会到达 Claude。</p>
-<h2>第一次使用，按什么顺序操作？</h2>
-<p>在本地尝试这套协作流程，需要满足以下环境要求并按步骤配置：</p>
-<h3>运行环境与前提条件</h3>
-<ul>
-<li><strong>双方均需安装插件</strong>：发起分享与加入协作的双方，都需要在本地安装 Delta 的 Claude Code 插件。</li>
-<li><strong>Claude Code 版本</strong>：需要 <strong>2.1.303 或更新版本</strong>（支持终端或桌面端 Code 标签页）。旧版本会提示警告，部分功能可能无法使用。</li>
-<li><strong>Delta CLI / Delta 应用</strong>：需要 <strong>Delta 0.22.0 或更新版本</strong>。若未安装，插件在首次分享、加入或配置时会自动安装官方版本（Windows 环境会先在终端提示确认并选择“Install Delta”）。</li>
-<li><strong>Git 仓库要求</strong>：发起分享的本地目录必须是关联了远端仓库的 Git 检出；若存在多个 Remote，其中一个必须命名为 <code>origin</code>。</li>
-<li><strong>加入者权限</strong>：加入者需为该 Delta 团队（Organization）成员，或已收到该线程的邮箱邀请；加入者本地无需提前克隆该仓库。</li>
-<li><strong>暂不支持的场景</strong>：当前测试版尚不支持 Claude Code 云端托管会话、打印批处理模式（<code>claude -p</code>）以及 SDK 集成会话。</li>
-</ul>
-<h3>第一步：在系统终端安装插件</h3>
-<p>注意：添加市场与安装插件的两条命令需在<strong>系统终端</strong>中执行，而不是在 Claude Code 的对话框中运行：</p>
-<div><pre><code>claude plugin marketplace add zed-industries/delta-claude
-claude plugin install delta@zed-industries
-</code></pre></div>
-<p>安装完成后，在当前打开的 Claude Code 会话中运行 <code>/reload-plugins</code>，或重新启动 Claude Code 会话使插件生效。以 <code>/delta</code> 开头的操作命令均在 Claude Code 会话内运行。</p>
-<p>（如果使用 Claude 桌面端，可在 Code 标签页点击输入框旁的 <code>+</code> 选择“Add plugins”，添加市场仓库地址 <code>https://github.com/zed-industries/delta-claude.git</code> 同步并安装。）</p>
-<h3>第二步：分享当前会话</h3>
-<p>在项目的 Git 检出目录下打开 Claude Code。如果 Claude 正在回复，需等待其回复结束，再运行分享命令：</p>
-<div><pre><code>/delta share
-</code></pre></div>
-<p>终端会弹出权限选择：</p>
-<ul>
-<li><strong>Share with [团队名称]</strong>：共享给指定的 Delta 团队，团队成员均可访问。</li>
-<li><strong>Just me (sync privately)</strong>：私有同步，仅自己可见，后续可再转为共享。</li>
-<li><strong>Type something</strong>：输入队友邮箱地址（多个邮箱以逗号分隔）进行定向邀请。</li>
-</ul>
-<p>需要注意，已同步的会话不能再转为私有，此时选择 Keep current sharing 保持现有范围（菜单不再提供 Just me）。若无需交互提示，也可以直接在命令后附带邮箱地址：</p>
-<div><pre><code>/delta share ada<span>@example.com</span> sam<span>@example.com</span>
-</code></pre></div>
-<p>初次使用时若未登录，插件会提示在浏览器中完成 Delta 账号登录。分享成功后选择复制链接，将链接发送给队友。</p>
-<h3>第三步：队友接入并继续任务</h3>
-<p>建议接手成员在电脑上的任意目录下新开 Claude Code 会话；若用已有会话加入，必须空闲且没有正在运行的后台 Agent 或 Agent team 成员。随后运行加入命令：</p>
-<div><pre><code>/delta join https://delta.dev/join/thread_...
-</code></pre></div>
-<p>（命令中的 <code>thread_...</code> 为官方链接占位符，执行时替换为收到的实际完整链接，也可以仅输入末尾的 <code>thread_</code> 会话 ID。）</p>
-<p>当 Claude Code 询问是否信任新目录时，选择 <code>Yes, move here</code>。Claude 随后会切换进入 Delta 创建的检出目录，将共享对话作为上下文载入新会话中，接手成员即可输入提示词继续工作。</p>
-<h3>配置全自动同步（可选）</h3>
-<p>如果希望新会话自动同步，可在项目根目录运行：</p>
-<div><pre><code>/delta setup
-</code></pre></div>
-<p>配置会保存至项目根目录的 <code>.delta/settings.json</code>（该文件会被 Git 忽略）。同步模式包含三类：</p>
-<ul>
-<li><code>organization</code>（团队共享）：该项目下启动的新会话均自动与团队同步。</li>
-<li><code>private</code>（私有同步）：新会话自动同步，但仅自己可见，后续可按需分享。</li>
-<li><code>manual</code>（手动模式）：默认行为，仅在主动运行 <code>/delta share</code> 时同步。</li>
-</ul>
-<p>在自动同步模式下，离线工作产生的内容会在网络重连后继续同步。若同步时检测到远端已被队友修改，同步会暂停，开发者可选择 <code>Fork &amp; Restore</code>（在独立新线程中保留修改）或 <code>Discard</code>（放弃本地离线修改）。</p>
-<h2>分享前与退出时，还有哪些内容要留意？</h2>
-<h3>对话能保留到哪里</h3>
-<p>插件至多导出当前会话最新的 4,096 条消息，此前的独立会话和已被上下文压缩移除的消息不在其中。长线程加入时，新的 Claude 会话先取得最近的消息，并获得用 <code>delta thread show</code> 查读更早已共享记录的指引；终端转录起初也只显示最近几条。因此，“已经共享的历史”“新会话当次读入的内容”和“屏幕初始显示的内容”并不完全相同。</p>
-<h3>哪些内容会随分享出去</h3>
-<p>对话同步包含已发送的指令、Claude 回复、工具调用的输入输出、思考过程与图片。决定分享之前，可以据此检查当前会话里有哪些内容。</p>
-<p>以下内容不参与共享：</p>
-<ul>
-<li>输入框中尚未发送的草稿文本。</li>
-<li>被 Git 忽略的文件，例如构建产物。但如果工具把文件内容打印到对话里，这部分输出仍会随对话分享。</li>
-<li>本地 Git 状态，如本地分支。</li>
-<li>通过 <code>--add-dir</code> 额外添加的目录。</li>
-</ul>
-<h3>退出后，临时项目目录会被清理</h3>
-<p>通过 <code>/delta join</code> 加入的会话退出时，Delta 会先将修改上传同步，再删除它在本地创建的临时检出目录。未被 Git 忽略的修改会上传；被忽略的文件，以及在该临时目录中建立的本地 Git 分支，会随目录删除而丢失，需要保留的内容应另行保存。原作者本地的代码目录不受队友退出的影响。</p>
-</div><div><div><div>来源</div><div><span>Claude Code is now multiplayer</span><span>Franciska Dethlefsen / Delta<span>·</span><a href="https://delta.dev/blog/claude-code-multiplayer">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://delta.dev/docs/cli/claude-code">Claude Code Plugin</a><span>·</span><a href="https://delta.dev/docs/cli/get-started">Delta CLI</a><span>·</span><a href="https://github.com/zed-industries/delta-claude">Delta for Claude Code（开源插件）</a><span>·</span><a href="https://github.com/zed-industries/delta-claude/blob/70aabf083dc985d231494d94ad45498bd9e6bc77/hooks/recording/delivery.ts#L474-L510">插件接管轮次的实现（固定版本）</a></div></div></div></div></div><div>
-<div>Delta Multiplayer / Claude Code</div>
-<h1>把代码和排查记录，一起交给队友</h1>
-<div>Delta 的 Claude Code 插件（Beta）让同事从自己的电脑加入未完成工作，拿到当前文件与已记录的尝试，再用自己的 Claude 继续。</div>
-<div>一页纸 · 分享什么、怎样接续、由谁继续</div>
-<div>
-<p>用 Claude Code 写到一半，想找同事帮忙，代码改动只能告诉他“现在是什么样”。</p>
-<p>同事还需要知道哪些改法试过、测试返回什么、为什么放弃某个方向。已经记录的对话和工具结果，能补上这段过程。</p>
-<div>
-<div>
-<div>仅发 Git Diff</div>
-<p>显示代码改动；仅看这些文件，未必知道哪些尝试已经验证、哪些仍待测试。</p>
-</div>
-<div>
-<div>Delta 共享线程</div>
-<p>共享文件与已经记录的对话、工具结果，接手者据此判断下一步。</p>
-</div>
-</div>
-</div>
-<div>
-<div>代码给出起点，记录给出继续的依据</div>
-<div>
-<div>
-<div>PRIMARY MECHANISM</div>
-<div>同事自己的 Claude，怎样接着做？</div>
-</div>
-<p>在 Claude Code 中运行 <code>/delta share</code> 生成链接。队友在自己的 Claude Code 中运行 <code>/delta join &lt;link&gt;</code>；两个部分一起到位：</p>
-<div>
-<div>
-<div>01 · 项目文件</div>
-<div>代码现在改到哪里</div>
-<div>
-<p>Delta CLI 负责跨机器文件同步，在接手者电脑建立独立工作目录，接手者无需提前克隆仓库。</p>
-<ul>
-<li>已暂存、未暂存及新建且未忽略的文件全部检出</li>
-<li>文件修改由 Delta CLI 跨机器持续同步</li>
-<li>队友获得自己的项目目录，双方各用自己的 Claude 会话</li>
-</ul>
-</div>
-</div>
-<div>
-<div>02 · 已记录的过程</div>
-<div>之前问过什么、试过什么</div>
-<div>
-<p>队友的新 Claude 会话取得共享对话作为输入，据此处理接手者的下一条要求。</p>
-<ul>
-<li>已共享的要求、Claude 回复与工具调用结果</li>
-<li>报错日志、已跑过的测试输出均可往回翻查</li>
-<li>新 Claude 根据既有进展处理下一条指令</li>
-</ul>
-</div>
-</div>
-</div>
-<div>
-<span>核心结论</span>
-        文件给出当前状态，记录补上形成这个状态的过程；同事参与时，能同时拿到两者。
-      </div>
-</div>
-</div>
-<div>
-<div>消息会同步，执行要由人发指令</div>
-<p>Claude 收到一条要求后作答或执行工具，形成一轮工作。队友加入以后：</p>
-<div>
-<div>
-<div>01</div>
-<div>
-<div>看到消息，不自动执行</div>
-<p>你发出的排查指令会显示在队友终端上；队友的 Claude 不会因此自动开始工作。</p>
-</div>
-</div>
-<div>
-<div>02</div>
-<div>
-<div>队友发新提示，才开始工作</div>
-<p>等队友自己发送下一条提示词时，他那边的 Claude 才会把共享历史与新要求一并处理，开启独立一轮任务。</p>
-</div>
-</div>
-<div>
-<div>03</div>
-<div>
-<div>你还在执行时，他发新提示</div>
-<p>如果你这边的 Claude 还在执行，同事此时发送新提示，原本那轮工作会被停止，由同事自己的 Claude 根据共享记录和新指令继续。这就是“接管”。</p>
-</div>
-</div>
-</div>
-<div>
-<p><strong>已发生的操作不会自动撤销：</strong>已经发生的工具操作不会因此自动撤销，两个人需要先协调谁来继续，再发指令推进任务。</p>
-</div>
-</div>
-<div>
-<div>分享前与退出时，留意这些条件</div>
-<div>
-<div>
-<div>4,096</div>
-<div>当前会话导出上限 · 长线程新会话先取近期消息，较早的已共享记录可用 CLI 查读</div>
-</div>
-<div>
-<div>2.1.303+</div>
-<div>Claude Code 版本 · 终端或桌面端均需满足，低于此版本可能出现功能受限或警告</div>
-</div>
-<div>
-<div>0.22.0+</div>
-<div>Delta 最低版本 · 缺少时，插件在首次分享、加入或配置时安装；Windows 会先询问</div>
-</div>
-</div>
-<div>
-<div>
-<div>参与共享的内容</div>
-<ul>
-<li>已发送指令文本与 Claude 回复消息</li>
-<li>工具调用的输入、终端命令执行与测试返回</li>
-<li>思考过程与图片；另一端思考内容供人查看，不输入给本地 Claude</li>
-<li>未提交且未被 Git 忽略的修改（含已暂存与未暂存）</li>
-</ul>
-</div>
-<div>
-<div>不参与文件或记录同步的内容</div>
-<ul>
-<li>输入框中尚未按回车发出的草稿文本</li>
-<li>被 .gitignore 忽略的文件及本地临时构建产物</li>
-<li>本地 Git 分支状态与通过 --add-dir 额外挂载的目录</li>
-<li>之前的独立会话，以及已被上下文压缩移除的消息</li>
-</ul>
-</div>
-</div>
-<p>分享者需要带远端仓库的 Git 项目；队友须属于相应团队或获邀。Git 忽略的文件若被工具打印到对话中，打印出的内容仍会随对话分享。</p>
-<div>
-<div>退出加入的会话：先上传，再清理临时目录</div>
-<p>通过 /delta join 加入的会话退出时，Delta 会先将修改上传同步，再删除它在本地创建的临时检出目录。未被 Git 忽略的修改会上传；被忽略的文件，以及在该临时目录中建立的本地 Git 分支，会随目录删除而丢失，需要保留的内容应另行保存。原作者本地代码目录不受影响。</p>
-</div>
-</div>
-</div>
-</div><div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://delta.dev/blog/claude-code-multiplayer">看原网页 ↗</a></p></div><div></div><div><div><h1>Claude Code is now multiplayer</h1></div><div><p>Share your Claude Code conversation and unfinished code changes with teammates.</p></div><div><p>You can now share your Claude Code work with a teammate and have them join from their own Claude Code session. The conversation and unfinished code changes are shared, so they can see what you’ve tried, ask questions, and contribute without waiting for a commit or working from a pasted summary.</p></div><div><p>This is available in beta through the <a href="https://delta.dev/docs/cli/get-started">Delta CLI</a> and our <a href="https://delta.dev/docs/cli/claude-code">Claude Code plugin</a>.</p></div><div><figure></figure></div><div><p>Run <code>/delta share</code> to get a link, then send it to a teammate. They run <code>/delta join &lt;link&gt;</code> in Claude Code to join the shared thread.</p></div><div><p>The plugin shares your Claude Code conversation and worktree through Delta. The CLI keeps the files synchronized across machines. Each person uses their own Claude session, with the shared conversation available as context.</p></div><div><h2>When you need another human</h2></div><div><p>We collaborate in Delta all day. Being able to join a teammate’s session and talk with their agent directly has changed how we build together. But every developer is choosing their own agents and tools right now, and we don’t think collaborating should require everyone to switch.</p></div><div><p>Our team spans time zones, so one person’s evening is often another’s morning. One of us can close our laptop, and the next person open theirs to pick up the thread.</p></div><div><p>Now you can do the same from Claude Code. Sharing a session lets you hand over a task before it’s ready for a PR, with context a diff alone wouldn’t give your teammate.</p></div><div><p>And if you already use Delta but have colleagues who don’t want to give up Claude Code, you can bring them into the same thread. They stay in Claude Code, you stay in Delta, and you work together.</p></div><div><h2>More harnesses to come</h2></div><div><p>We’re building support for more harnesses, starting with <a href="https://pi.dev/">Pi</a>, and we’d welcome help adding others. The <a href="https://github.com/zed-industries/delta-claude">Claude Code plugin is open source</a> and provides a reference implementation for connecting your preferred harness. Our <a href="https://delta.dev/docs/cli/build-a-plugin">Build your own plugin guide</a> explains where to start.</p></div><div><p>To start sharing Claude Code sessions, install the <a href="https://delta.dev/docs/cli/get-started">Delta CLI</a> and the <a href="https://delta.dev/docs/cli/claude-code">Claude Code plugin</a>.</p></div></div></div><div><div>
-<div><span>↑ 正文结束</span></div>
-<div><div>✓ 本篇全文免费开放</div><p>会员可复制、下载全文 Markdown，还能让你的 AI 订阅和提问。</p><div><a>订年卡 $59/年</a><a>看权益对比 →</a></div></div>
-<div>
-👍 这篇讲明白了
-分享
-<a href="https://delta.dev/blog/claude-code-multiplayer">阅读原文 ↗</a>
-</div>
-<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
-</div></div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】Anthropic 收购一家药企 公司只有一个人：一个研究员如何用 Claude 协调 11 家实验室 · XiaoHu.AI</title>
-<link>https://xiaohu.ai/article/mithril-medicine-pipeline-in-a-person/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:mithril-medicine-pipeline-in-a-person</guid>
-<pubDate>Wed, 28 Oct 2026 12:00:25 +0000</pubDate>
-<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 只有一名全职员工，如何运转一家真正的药企 02 他把哪些公司职能交给了 Claude 03 这家一人药企，已经交出了什么结果 04 加入 Anthropic 后，“单人管线”还要验证什么 AI 解读 / 洞察 · 10-28 · 12分钟 · 作者 Anthropic / Cody Tranbarger Anthropic 收购一家药企 公司只有一个人：一个研究员如何用 Cla</description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 28 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Anthropic 收购一家药企 公司只有一个人：一个研究员如何用 Claude 协调 11 家实验室 · XiaoHu.AI</h1>
-<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/mithril-medicine-pipeline-in-a-person/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>只有一名全职员工，如何运转一家真正的药企</span></a><a><span>02</span><span>他把哪些公司职能交给了 Claude</span></a><a><span>03</span><span>这家一人药企，已经交出了什么结果</span></a><a><span>04</span><span>加入 Anthropic 后，“单人管线”还要验证什么</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>洞察</a><i>·</i>10-28<i>·</i>12分钟<i>·</i>作者 Anthropic / Cody Tranbarger</div><h1>Anthropic 收购一家药企 公司只有一个人：一个研究员如何用 Claude 协调 11 家实验室</h1><p>只有一名全职员工，Cody 却能借助 Claude、顾问和 11 家外部实验室推进药物研发。一人公司的新可能，发生在这些工作的连接处。</p><div><div>正文一页纸原文</div>收起播客 ⌃☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
-<div>
-复制 Markdown
-下载 .md
-</div>
-</div></div></div></div><div><span><span>作者：</span>Anthropic / Cody Tranbarger</span><span>10-28 · 12分钟</span></div></div><div><div><div><div><span>🎧 听播客版</span>1×<span><span>0:00</span> / <span>--:--</span></span></div><div><div></div></div></div></div><div><div><span><span>0:00</span> / <span>--:--</span></span><div><div></div></div>1×</div></div></div></div><div><div><strong>一分钟速览</strong><ul><li>一家只有一名全职员工的药企被 Anthropic 收购，背后是一人加 Claude 调度 11 家实验室的研发网络。</li><li>Claude 承担大量分析和跨机构协调，让研究员有更多精力作判断、推进更多项目。</li><li>公司已有小鼠实验的积极结果，人用疗法仍需继续验证。</li></ul><div><img src="https://pic.xiaohu.ai/jiedu-media/mithril-medicine-pipeline-in-a-person/social/zh-effc4f0d8c65.png" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></div><div><p>OPC，一人公司真的能搞啊。</p>
-<p>Anthropic 收购了一家一人初创药企 Mithril Medicine。</p>
-<p>这家公司的全职员工，只有创始人 Cody Tranbarger 一个人。一个人加上 Claude，专注研发两种罕见的儿童肌营养不良症疗法。</p>
-<p>Cody 将合同管理、材料运输以及跨 11 家外部实验室的实验统筹等大量运营工作，交由 Claude 协作处理。</p>
-<p>这个一人全职团队借助 Claude，在不到 18 个月的时间内，就把其中一种肌营养不良症的疗法从“纯设想”推进到了“小鼠活体实验呈现积极效果”。</p>
-<p>创始人 Cody 已正式加入 Anthropic，继续推进研发，也准备启动新项目。如果后续验证顺利，其中一项疗法最快有望在 2028 年底进入人体临床试验。</p>
-<p>这家公司的创始人兼唯一全职员工，正是生物医药推特圈（BioTwitter）匿名活跃了六年的知名博主<strong>“大木教授”（Professor Oak）</strong>。</p>
-<p>一个人的公司，怎样调动这样一张专业网络？关键在于，原本要靠人持续衔接的工作，开始有了 Claude 协作处理。Cody 可以把更多精力放在科学判断上，让公司保持精简，同时继续推进项目。</p>
-<h2>只有一名全职员工，如何运转一家真正的药企</h2>
-<p>Cody 本人拥有生物医药投资、早期创业与药物开发背景。在风险投资机构 Atlas Venture 支持下创办 Mithril 时，他获得了一笔小额种子投资。公司瞄准两类极为严重的罕见遗传病：LAMA2 相关先天性肌营养不良症（LAMA2-CMD），以及 α-肌营养不良聚糖病（αDG）。</p>
-<p>他采用的是“虚拟药企”模式：兼职科学顾问提供专业支持，分子生产、细胞检测、动物试验等工作委托给外部研究机构。（这类受托做研究的机构通常称为 CRO，即合同研究组织）</p>
-<p>这种虚拟公司的模式原本就存在。Cody 说，在 Atlas 孵化企业的早期，虚拟、分散、精简的组织方式很常见，但这个阶段往往持续不长。项目一多，物资、合同、实验与数据都要有人跟进，一名负责人的时间很快就会成为瓶颈。</p>
-<p>但 Cody 发现，随着 AI 工具的能力成熟，这种极度精简的单人状态不仅能走通，而且能够维持得更久。新机会在于：一家药企运转所必需的各项职能，并不一定每一项都要对应一名全职员工。11 家外部实验室里的实验人员、精密仪器、试剂耗材以及专业顾问网络依然不可或缺，真实的研发资金也在持续投入；但连接这套庞大专业网络的日常中枢，可以收敛到单个人与 AI 的深度配合上。</p>
-<figure><img src="https://pic.xiaohu.ai/jiedu-media/mithril-medicine-pipeline-in-a-person/official-05.webp" alt="Mithril 一人研发模式与 Claude、外部实验室的分工" style="max-width:100%;height:auto;border-radius:8px;" /><figcaption><span>人定方向，Claude 处理记录与交接，实验室完成实验。</span><br />右图外围的新项目是扩展愿景，不能按圆圈数量理解成已经运行的管线。</figcaption></figure>
-<h2>他把哪些公司职能交给了 Claude</h2>
-<p>在常规团队中，随着外部实验室增加到 11 家，跟踪试剂物流、催促实验进度、整理不同格式的数据报告、起草多方沟通邮件等协调琐事，会持续占用负责人的精力。在 Mithril，这些持续消耗注意力的职能被系统性地交给了 Claude。</p>
-<p>在实际研发过程中，Claude 扮演的角色贯穿了多个关键节点。比如在两项关键细胞实验的负责人交接时，与外部实验机构还有 11 个未决问题。Cody 仅给出了两句话的背景和交接文件夹链接，Claude 在调取往来邮件、汇报幻灯片和历史合同后，迅速理清了卡点，拟定出完整的交接推进方案与多封沟通邮件草稿。18 分钟后，已有一份完整交接计划和 5 封邮件草稿，供 Cody 审阅、修改和发送。</p>
-<p>当外部筛选实验室陆续送回几百份格式各异的原始数据时，Claude 又承担起数据清洗与计算评估的职能。它将散落的文件整合为统一的候选分子清单，并在数小时内完成抗体序列的可开发性计算评估，让负责人无需在表格间来回倒腾，便能初步比较各个候选分子后续开发的难易。这些计算评估仍需实验检验。</p>
-<p>AI 还能让关键决策快速传遍整个协作网络。在一次抗体筛选规划中，面对生产机构送来的数百页数据，Cody 基于生产质控标准，拍板决定搁置涉及 3 种抗体臂的 24 个构建体（不同搭配的待测抗体版本）。这一决定牵一发而动全身，Claude 在几分钟内同步更新了项目备忘录、运行顺序表，连带调整了样品运输、质粒复检和后续检测安排，并同步改写了三封尚未发出的邮件草稿，供 Cody 审阅。</p>
-<h3>一个决定，怎样改动整张计划？</h3><p>团队此前已设计并生产 113 个构建体。Claude 起初建议全部测结合动力学；Cody 按生产标准搁置其中 3 种抗体臂，影响 24 个构建体。</p>
-回看同一案例的两个状态原建议：113 个人裁决后：89 个
-<div><div><strong>89</strong><span>个进入更新后的结合测试计划</span></div><div></div><div><span>● 82 个直接筛</span><span>◉ 7 个先纯化</span><span>⊗ 24 个有生产问题</span></div><p>每点一个构建体，按处理结果重排，不对应真实抗体编号。</p>
-<h4>Claude 写回相关文件和草稿</h4><div>备忘录、工作页、运行顺序从 113 个统一改成 89 个。</div><div>材料运输24 个搁置材料留在库中。</div><div>后续检测取消相关质粒复检，调整部分检测名额。</div><div>三封尚未发出的邮件草稿同步新范围，连带改动标出供人否决。</div></div>
-<p>科学判断由 Cody 作出；Claude 追踪这一决定影响了哪些后续步骤，再交给人审阅。</p><p>报告记录：人裁决后约 4 分钟完成更新，从质疑到新方案共 7 分 36 秒。该周结束时尚未运行细胞实验；Claude 没有发送邮件。</p>
-<p>除了处理行政与流程事务，Claude 还参与了实验方案的逻辑推敲。例如在设计传感芯片实验时，Claude 提出将进一步纯化前后的样品置于同一芯片上进行平行对照，以评估杂质究竟会给动力学读数带来多大误差。这一建议经过人审阅后，才交给实验机构。</p>
-<p>然而，“有人把关”并不等于万无一失。在密集沟通的一周内，Claude 草拟的邮件虽经人审核发出，报告复查的 6 项错误中，至少 3 项穿过人工审核到达外部机构；两项生产数据陈述超过四天未被发现，其中一项仍未解决。这也提醒我们，专家把关大方向，与逐项查验数字、参数和隐含前提，是两种工作。一个人能够协调更多事情之后，仍要给核对细节留出精力。</p>
-<figure><img src="https://pic.xiaohu.ai/jiedu-media/mithril-medicine-pipeline-in-a-person/official-03.webp" alt="Cody 交给 Claude 的三类任务与结果" style="max-width:100%;height:auto;border-radius:8px;" /><figcaption><span>从交接、数据汇总到新项目规划，Claude 接住的是连续的研发工作。</span><br />前两条提示词为删节原文，第三条为转述，均不是完整操作教程。</figcaption></figure>
-<p>在立项阶段，这种效率杠杆同样显著。Cody 曾借助 Claude 将一个针对罕见儿科疾病的粗糙构想细化为完整的立项依据、分子设计方案和实验验证策略，耗时仅两三天；Cody 估计，若不用 Claude，这次前期规划需要一到两个月。这种提速发生在案头规划与信息组织层面，为一人探索更多假设争取到了时间。</p>
-<figure><img src="https://pic.xiaohu.ai/jiedu-media/mithril-medicine-pipeline-in-a-person/official-04.webp" alt="前期项目规划及数据整理的耗时比较" style="max-width:100%;height:auto;border-radius:8px;" /><figcaption><span>图中“10–30 倍”指前期规划，并非药物从研发到上市的速度。</span><br />使用 Claude 的两三天，对比的是 Cody 估计不用 Claude 所需的一两个月。</figcaption></figure>
-<h2>这家一人药企，已经交出了什么结果</h2>
-<p>支撑这套一人组织模式的，不是停留在纸面上的概念，而是一个被实质推进到活体动物验证的真实药物研发项目。</p>
-<p>两类疾病都会使肌纤维与外部支撑层的连接受损。Mithril 想用双特异性抗体充当“分子卡扣”，同时抓住两端，补回连接，减少肌纤维在运动中的损伤。两种病需要识别不同的目标，因此研发的是不同抗体。</p>
-<p>在一项小鼠试验中，接受其中一种早期工具抗体的 7 只病鼠，前肢峰值肌力与按体重归一后的握力，约为 4 只未治疗病鼠的两倍；它们仍弱于健康小鼠，体重也没有可检出的改善。这是值得继续研究的初步信号。</p>
-<p>试验规模很小，未随机、未设盲；治疗组与对照还相隔数月测试，期间鼠群迁入新的饲养设施，因此不能把差异全部归因于抗体。研究也未评估系统安全性，尚不能证明对患者有效。对一家一人公司而言，已经做到的是推进了一个真实研发项目，距离一款患者用得上的药，还要继续验证。</p>
-补充：药物怎么起作用、实验做到了哪一步
-<p>在正常肌肉中，层粘连蛋白 laminin-211 通过其球状结构域连接 α-DG 上的糖链，再由跨膜的 β-DG 连接细胞内骨架。LAMA2-CMD 缺少或减少正常的 laminin-α2；αDG 的糖链缺失或过短，不能牢固抓住正常 laminin。Mithril 的策略是通过双特异性抗体绕开受损环节：在 LAMA2-CMD 中抓取 laminin-411 与 β-DG，在 αDG 中则抓取 laminin-211 与 β-DG，在细胞外补上支撑层与肌纤维表面的连接。</p>
-<div><h3>把断开的连接，重新搭起来</h3><p>左侧保留健康参照；右侧查看 LAMA2-CMD 中的桥接设想。图形只表示连接关系，不计算受力或疗效。</p></div>
-<div>
-<h4>健康肌肉</h4><p>外部基底膜 · laminin-211</p><div><span>laminin</span><i></i><span>α-DG 上的糖链</span></div><p>肌纤维细胞膜 · β-DG</p><p>正常 laminin 能连接肌纤维与周围的蛋白支撑层。</p>
-<h4>LAMA2-CMD：补回锚定</h4><p>外部基底膜 · 替代的 laminin-411</p><div><span>laminin-α4</span><i><b>双特异性抗体</b></i><span>跨膜锚点 β-DG</span></div><p>肌纤维细胞膜</p><p>抗体分别抓住 laminin-α4 与 β-DG，尝试绕过原来较弱的连接。</p>移去抗体，比较缺陷
-</div>
-<p>抗体只补“锚定”，不恢复 laminin 自行成网的功能。另一种病 αDG 的缺陷在糖链，需要将外侧抗体臂改为识别 laminin-α2。</p>
-<div><div><h4>1+1 工具分子</h4><p>每种靶点各 1 个结合位点。研究检出了它在肌肉中的分布，但未检出肌力改善。</p></div><div><h4>2+2 工具分子</h4><p>每种靶点各 2 个位点。小鼠峰值肌力约为对照的 1.95 倍；该分子的肌肉暴露尚未测量。</p></div></div>
-<p>两种工具分子的证据分别成立；构型可能影响桥接效果，具体体内机制仍需后续对照实验检验。</p>
-<figure><img src="https://pic.xiaohu.ai/jiedu-media/mithril-medicine-pipeline-in-a-person/official-01.webp" alt="健康、LAMA2-CMD 与 αDG 的连接缺陷和抗体桥接设想" style="max-width:100%;height:auto;border-radius:8px;" /><figcaption><span>两种病断开的环节不同，需要识别不同 laminin 的抗体。</span><br />图示为连接机制示意，分子形状与位置用于解释设计，不能代替体内机制验证。</figcaption></figure>
-<p>在动物实验中，团队使用了两种早期工具抗体。“1+1”对两种目标各有一个结合位点，“2+2”则各有两个。1+1 分子在体外能帮助细胞黏附，在肌肉中也检出了分布，但未检出肌力改善；2+2 分子的六周龄峰值肌力为对照的 1.95 倍，按体重归一后的握力为 1.94 倍。这提示分子构型值得继续优化。</p>
-<p>肌肉分布证据来自 1+1，功能改善来自 2+2，后者在患病肌肉中的暴露尚未测量，不能把两者拼成同一分子如何起效已经验证的完整链条。按窝均值计算的峰值肌力比较 P 值为 0.057，统计证据仍有不确定性。</p>
-<figure><img src="https://pic.xiaohu.ai/jiedu-media/mithril-medicine-pipeline-in-a-person/official-02.webp" alt="小鼠握力、肱三头肌力和短期存活结果" style="max-width:100%;height:auto;border-radius:8px;" /><figcaption><span>治疗组约为未治疗病鼠的两倍，仍低于健康小鼠。</span><br />功能测试样本依次为 4、7、12 只。下方存活数从两周龄算到六周龄：未治疗 4/7、治疗 7/8、健康 12/12；存活并非本试验的研究终点，这些短期只数不能证明长期延寿。报告尚未经过同行评议。</figcaption></figure>
-<h2>加入 Anthropic 后，“单人管线”还要验证什么</h2>
-<p>Mithril 被收购后，它的项目成为 Anthropic 内部对“Pipeline-in-a-Person”（单人管线）模式的一次实际检验。Cody 选择加入 Anthropic 主要出于三重考量：一是为原有的罕见病项目争取更多算力、资源与研发基础设施；二是亲自探索在 AI 赋能下，一名科学家同时主导多个独立研发项目的管理上限；三是希望将这种人机协作范式沉淀成一套可复用的工程化体系，未来推广给更多生物医药研究者。</p>
-<p>目前，团队已生产了 100 多种新的双特异性抗体，正在细胞实验中比较，希望先选出少数更好的先导，再于 2027 年确定正式药物候选。如果后续验证顺利，LAMA2-CMD 项目希望最快在 2028 年底启动人体临床试验，αDG 项目最快在 2029 年。这些都是研发目标，进入临床也不等于药物获批。</p>
-<figure><img src="https://pic.xiaohu.ai/jiedu-media/mithril-medicine-pipeline-in-a-person/official-06.webp" alt="Mithril 两条管线的研发目标时间线" style="max-width:100%;height:auto;border-radius:8px;" /><figcaption><span>2027 年候选药物、2028 年底与 2029 年人体试验，都是有条件的目标。</span><br />虚线代表规划，不是承诺，也不是上市日期。</figcaption></figure>
-<p>这一探索对罕见病研发具有极为现实的意义。维持常规规模的研发团队需要持续投入。如果一种罕见病的患者只有几千人，团队成本可能让项目很难获得立项。如果 AI 能承担起繁琐的跨机构物流跟踪、数据聚合与沟通统筹，使单兵作战能够有效运转起一个专业的外部实验网络，那么原本在商业上缺乏经济可行性的大量罕见病项目，就有机会开始探索和验证。</p>
-<p>在生物医药漫长的研发链条中，湿实验的物理周期、动物的生长周期和细胞代谢规律依然遵循自然法则，AI 无法凭空压缩这些物理时间。它能改变的是，一个人有多少时间用来思考、又能同时推进多少项目：让 Claude 多处理邮件、报表和交接，让药物研究员把精力用在该做哪个实验、该继续还是停止哪个项目上。Mithril 走出了关键的第一步，而这一模式能否持续产出真正的药物，仍有待更严谨的后续检验。</p>
-</div><div><div><div>来源</div><div><span>Mithril Medicine: Pipeline-in-a-Person</span><span>Anthropic / Cody Tranbarger<span>·</span><a href="https://www.anthropic.com/research/early-progress-drug-development">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf">Mithril 技术报告（未经同行评议）</a><span>·</span><a href="https://x.com/Prof_Oak_/status/2115185849424048564">Professor Oak 创始人完整披露帖</a><span>·</span><a href="https://x.com/xiaohu/status/2115309545170096134">小互原帖</a></div></div><div><div>本站说明</div><div>实验与工作流为团队自报；未来研发时间线为目标。</div></div></div></div></div><div>
-<div>OPC · MITHRIL MEDICINE</div><h1>Anthropic 收购一家药企 公司只有一个人：一个研究员如何用 Claude 协调 11 家实验室</h1>
-<p>Mithril 的全职员工只有创始人 Cody。借助 Claude、兼职顾问与外部实验室，他把一个罕见病项目推进到了小鼠概念验证。</p><p>“一人”指全职人数；专业实验由外部网络完成。</p>
-<h2>一人公司，如何运转专业网络</h2><p>虚拟药企原本就会外包实验。难处是：报告、材料、合同和下一步决定都经过一个负责人，项目越多，衔接工作越挤占判断时间。</p>
-Cody + 顾问Cody 作科学判断、决定继续或停止，并审阅发送邮件；兼职顾问提供专业支持。ClaudeClaude 整理资料、分析数据、起草邮件，并把一个决定写回相关计划。11 家实验室11 家外部实验室完成分子生产、细胞检测和动物试验；人员、设备、耗材与资金投入仍然需要。
-<h2>一个决定，怎样传遍研发计划</h2><p>113 个构建体在本次分析前已设计生产。构建体是搭配不同的待测抗体版本。</p>
-<div><div><b>113</b><span>Claude 原建议：全部做结合测试</span></div><div><b>89</b><span>人裁决后：进入更新后的结合测试计划</span></div></div>
-<div>Cody 按生产标准搁置 3 种抗体臂，影响 24 个构建体。</div><div>↓ Claude 把决定写回四处依赖</div><ul><li><strong>备忘录 / 工作页 / 运行顺序</strong>范围从 113 统一改成 89</li><li><strong>样品运输</strong>24 个搁置材料留在库中</li><li><strong>后续检测</strong>取消相关质粒复检，调整检测名额</li><li><strong>三封未发送邮件</strong>同步新范围，交给 Cody 审阅</li></ul><p>约 4 分钟更新相关文件，从提出质疑到新方案共 7 分 36 秒。连带改动标出供人审阅；该周结束时，细胞实验尚未运行。</p>
-<p>人工审核也会漏错：报告复查的 6 项错误中，至少 3 项到达外部机构，其中一项仍未解决。方向判断不能替代细节核对。</p>
-<h2>已经做到：小鼠实验出现积极信号</h2><div><strong>约 2 倍</strong><span>7 只治疗病鼠 / 4 只未治疗病鼠</span></div><p>不到 18 个月，一个项目从设想走到动物概念验证。六周龄测试中，7 只接受早期工具抗体的病鼠，峰值前肢肌力和按体重归一的握力约为 4 只未治疗病鼠的两倍。</p><p>仍弱于健康小鼠，体重未见改善。试验小、未随机未设盲，两组相隔数月且鼠群期间搬迁，不能把差异全部归因于药物；安全性未评估，不能证明对患者有效。</p>
-<h2>下一步：验证药物，也验证并行上限</h2><p>团队正在比较 100 多种新抗体。以下均为有条件的研发目标，进入临床不等于获批：</p><ol><li><b>2027</b><span>两条管线确定正式候选</span></li><li><b>最快 2028 年底</b><span>LAMA2-CMD 人体试验</span></li><li><b>最快 2029</b><span>第二条管线 αDG 人体试验</span></li></ol><p>AI 减少组织与协调负担，可能让一些原本难以负担常规团队的罕见病项目获得探索机会；能否持续产出患者可用的药，仍待验证。</p><p>AI 不能让细胞或小鼠长得更快；它能给研究员腾出时间，尝试同时推进更多项目。</p>
-<p>依据：Anthropic 案例与技术报告（报告未同行评议）。实验及工作流为团队自报。</p></div>
-</div><div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://www.anthropic.com/research/early-progress-drug-development">看原网页 ↗</a></p></div><div></div><div><div><h1>Early progress on accelerating drug development with Claude</h1></div><div><figure><img src="https://www-cdn.anthropic.com/images/4zrzovbb/website/492ae2fdf955e71a24bfda5422f950febeeec07f-2000x1125.jpg" alt="Early progress on accelerating drug development with Claude" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p>Over the past several months, we’ve partnered with six organizations to accelerate curing disease. We’ve also started drug discovery efforts of our own, including programs for rare childhood forms of muscular dystrophy. In this post, we provide an update on our progress.</p></div><div><p><em>Anthropic’s <a href="https://www.anthropic.com/science">life sciences team</a> is working to accelerate curing disease. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines: <a href="https://www.bighatbio.com/">BigHat Biosciences</a>, <a href="https://www.bms.com/">Bristol Myers Squibb</a>, <a href="https://divergencelabs.com/">Divergence Labs</a>, <a href="https://enveda.com/">Enveda</a>, <a href="https://generatebiomedicines.com/">Generate Biomedicines</a>, and <a href="https://www.thecolumngroup.com/">The Column Group</a>. We've also begun drug discovery efforts of our own. In doing so, we've learned a lot about how Claude can support drug development, and how we’ll need to improve Claude further to realize AI's potential in medicine. We plan to scale this work up substantially from here</em>.</p></div><div><p>There are many opportunities to speed up drug development, even beyond the most commonly discussed applications of AI, like <a href="https://www.anthropic.com/research/Claude-accelerates-protein-design">proposing initial designs</a> for new molecules. Developing a drug involves many varied tasks: doing early research to identify a target for a drug and the right type of drug to engage it, designing a molecule with the right properties, optimizing it to be manufactured reliably at scale, drafting the regulatory filings needed to run clinical trials, designing and administering those trials, and much more.</p></div><div><p>Our strategy to realize AI’s medical benefits is based on having AI increasingly involved in all of these tasks. There is no single problem to solve; the bottlenecks are distributed all throughout the drug development process. The best way to identify and work through these bottlenecks is to get deeply involved in real drug programs, across many different disease areas and stages of development.</p></div><div><p>So, over the past several months, we’ve partnered with six organizations to do so. We’ve also started drug discovery efforts of our own, including programs for rare childhood forms of muscular dystrophy, where Claude handles much of the scientific and operational work.</p></div><div><p>This work serves our goals in three ways. First, it lets us better understand the strengths and limitations of our models in relation to a much wider range of drug development tasks (we’ve already prioritized specific improvements to our models based on what we’ve learned so far). Second, these programs can serve as case studies for the wider life sciences community. If Claude is to significantly increase the rate of new cures, we need to work with many more biotechnology firms and integrate Claude more deeply into their development processes. Third, these projects should, if their positive trajectories continue, have direct impact themselves. We’re optimistic that some may result in effective new medicines for the diseases they target, including food allergies, rare childhood diseases, and several forms of cancer.</p></div><div><p>In this post, we provide an update on our progress with our partners, along with technical reports and preprints that describe our thought process, methods, and early results in more detail. We then briefly outline where our work is headed next.</p></div><div><h2>Case studies</h2></div><div><p><strong>Generate Biomedicines: modality engineering.</strong> Generate Biomedicines has been working on increasing the usefulness of a cancer treatment known as CAR T-cell therapy. This therapy has historically helped treat blood cell cancers; Generate aims to reengineer it so that it can treat solid tumor cancers too. To do this, they’re aiming to shorten one part of the therapy’s genetic instructions, which would create room for additional instructions suited to other kinds of cancer. Six Generate scientists used Claude Code to propose new designs for this part. One design was about 70% shorter than the standard version, and in lab tests it was more effective: it allowed immune cells to make roughly 10 times as many receptors (the proteins they use to spot cancer cells), it killed tumor cells more efficiently, and the immune cells remained active for longer. Read more, and see <a href="https://generatebiomedicines.com/publications/refactored-intracellular-domains-enhance-car-expression-and-function/">Generate’s technical report</a>.</p></div><div><p><strong>Divergence Labs: hit generation.</strong> Divergence Labs is working on a novel way to treat food allergies. Food allergies are set off by a reaction from a molecule called IgE, some of which is attached to our immune cells and some of which floats freely in our blood. Divergence Labs is developing drugs that would detach the IgE from our immune cells entirely, rather than solely neutralizing the IgE circulating in our blood, as standard medications do. This could provide a much more effective treatment, but it requires a precise design, with two “arms”: one that would bind tightly to IgE, and another that would help prise IgE from the immune cell. Claude converted Divergence Labs’ goals into a detailed design plan, and then, largely autonomously, generated roughly 35,000 antibody designs in about a month to be narrowed down and tested. In those early tests, Divergence found “hits” for both arms: three designs that could bind to IgE, and 20 that could dislodge it. Three of those 20 appeared to dislodge IgE more than the standard medication. Its next step is to build a drug that combines the two arms. Read more, and see <a href="https://divergencelabs.com/publications/ige-preprint.pdf">Divergence’s technical report</a>.</p></div><div><p><strong>BigHat Biosciences: lead optimization.</strong> BigHat Biosciences pairs AI with an automated lab to improve potential drugs (or “leads”), which must bind their target tightly, remain stable through manufacturing and storage, and avoid clumping together (among other criteria). BigHat’s scientists and an Anthropic researcher worked with Claude to improve these three properties in two leads, both antibody fragments that could become parts of future drugs: one designed to target cancer cells, and one designed to keep a drug in the body longer. Claude, connected to BigHat’s lab data system, Reccy, proposed changes to each molecule, and BigHat’s lab made and tested about 1,010 variants in about 10 weeks. Partway through, the team suspected the standard heat-stability and clumping metrics were misleading. Claude and the researcher reanalyzed the raw data, then proposed different metrics and a protocol change to test them. BigHat’s scientists refined and ran it, and the main predictions held. Compared with the originals, the best versions bound more than 10x more tightly, the cancer-targeting lead stayed in solution 18°C higher, and the lead for longer-lasting drugs clumped more than 100x more slowly. Read more, and see <a href="https://www.bighatbio.com/bighat-anthropic-collaboration-report-10-27-2026">BigHat’s technical report</a>.</p></div><div><p><strong>Enveda: manufacturing and filings.</strong> To conduct clinical trials, companies need records showing that each batch of a new drug has been made to strict quality standards, and to submit an application to regulators, among other requirements. At Enveda, manufacturing chemists spent up to 75% of their time on paperwork. To ease the load, Enveda built a system that connects all of its manufacturing documents to Claude, then lets Claude flag any possible issues. Over tests on 1,061 pages of documentation, Claude caught all 11 issues that human reviewers had spotted—and flagged seven they’d missed. In the process, this method reduced human review time by 89%, from over 25 hours to less than three. Separately, Claude wrote the first drafts of two important regulatory documents. One took four hours, compared to about three months by hand. For the other, Enveda’s standard human review process found one minor error. Read more, and see <a href="https://enveda.com/CMC-Document-Processor/">Enveda’s technical report</a>.</p></div><div><p><strong>The Column Group (TCG): company creation.</strong> Because drug discovery can be slow, expensive, and prone to failure, investors in biotechnology companies have favored safer, previously validated ideas over riskier new ones, even when the latter could help more patients. We’ve been working with TCG to see whether Claude can change this by cutting the time and cost of drug discovery so that investors can confidently support more ambitious ideas. Specifically, TCG is establishing Pleiades, a new company that will use Claude to run many more—and more complex—drug programs than is usual for a small team. This could be a model for how Claude can reduce both the scientific and the operational and administrative overhead required to run a biotechnology company. If this works, this model could be replicated across the industry and direct investment toward harder problems in medicine. Pleiades is currently developing new tools and workflows for Claude; its very first Claude skill, which helps Claude assess whether drug targets are worth pursuing, has been evaluated on 45 target-disease pairs. Read more.</p></div><div><p>More recently, we’ve also begun working with <a href="https://www.bms.com/">Bristol Myers Squibb</a> (BMS) to find and address bottlenecks in clinical trial planning. BMS is using Claude to assess plans of an early-stage drug in clinical trials, and to estimate the likelihood of those trials succeeding. Together, we plan to expand this work in 2027 to understand its potential for increasing the probability of success in early development.</p></div><div><blockquote><p><em>“We use Claude at the clinical trial stage to analyze proprietary data, create a clinical study plan, and weigh the study’s chance of success. From a single prompt, Claude generated a robust initial analysis that helped inform our assessment of different development options, which would otherwise take days to complete. We did all of this while ensuring the security of our highly sensitive data. We look forward to expanding this work across our pipeline to support portfolio-level decisions.”</em></p></blockquote></div><div><p><strong><em>Michael Pourdehnad, MD</em></strong>, Senior Vice President, Head of Early Clinical Development, Hematology, Oncology and Cell Therapy.</p></div><div><p>In addition to our work with these partners, we’ve begun to run some research programs ourselves. We’ve acquired Mithril Medicine, a one-person company that has been developing treatments for two rare forms of muscular dystrophy. Its founder, Cody Tranbarger, used Claude to organize contracts, logistics, and experiments with 11 external labs, and delegated many other aspects of Mithril’s operations to Claude. As a result, Mithril took a possible treatment for one form of muscular dystrophy from an idea to promising results in mice in less than 18 months. Now at Anthropic, Cody is continuing this research, and plans to start several new programs. If his drug candidates continue to hold up, we expect a drug to be ready to start clinical trials in humans as soon as late 2028. Read more and see <a href="https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf">our technical report</a>.</p></div><div><h2>Extending our work in the life sciences</h2></div><div><p>All of this research is still at an early stage. In particular, so far it is mostly *preclinical—*that is, for the most part, it isn’t yet at the stage where the drugs are being tested in humans. We plan to continue extending Claude’s role into clinical trials as these drug programs advance, and as we partner with more organizations whose drug development programs are already at the clinical stage.</p></div><div><p>This research is only one part of our efforts to accelerate drug discovery. Ultimately, we want to share our models with as many drug development researchers as possible. To that end, we’ve rolled out <a href="https://www.anthropic.com/news/claude-science-ai-workbench">Claude Science</a>, our AI workbench for researchers, and we’re providing <a href="https://www.anthropic.com/news/ai-for-science-program">Claude credits for life scientists</a>. We’ve also created the <a href="https://www.anthropic.com/news/life-sciences-verification-program">Life Sciences Verification Program</a> to allow trusted organizations to use our most powerful models with more permissive versions of our safeguards, which are necessary to prevent misuse but which can impede legitimate biological research. We’ve also recently launched an <a href="https://www.anthropic.com/news/open-call-guest-investigators-life-sciences">open call for guest investigators</a> in the life sciences; we’re seeking proposals from research groups who want to use Claude to investigate key questions in drug discovery and other areas.</p></div><div><p>We’re looking forward to working with many more organizations as we expand our life sciences research. If you work at an organization focused on drug discovery and are interested in collaborating with us, you can get in touch below.</p></div></div></div><div><div>
-<div><span>↑ 正文结束</span></div>
-<div><div>✓ 本篇全文免费开放</div><p>会员可复制、下载全文 Markdown，还能让你的 AI 订阅和提问。</p><div><a>订年卡 $59/年</a><a>看权益对比 →</a></div></div>
-<div>
-👍 这篇讲明白了
-分享
-<a href="https://www.anthropic.com/research/early-progress-drug-development">阅读原文 ↗</a>
-</div>
-<div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
-</div></div></div>
-</div></div></body></html>]]></content:encoded>
-</item>
-<item>
-<title>【日报】Grok Imagine 公开《奥德赛》短片制作教程：小团队怎样把 AI 镜头连成故事 · XiaoHu.AI</title>
-<link>https://xiaohu.ai/article/grok-imagine-odyssey-film-workflow/</link>
-<category>日报</category>
-<guid isPermaLink="false">xiaohu:grok-imagine-odyssey-film-workflow</guid>
-<pubDate>Wed, 28 Oct 2026 12:00:25 +0000</pubDate>
-<description>阅读导航 专题 · 目录 ＋ ← 全部解读 本页目录 01 先写故事，再决定观众每一镜看到什么 02 用三视角角色表，让不同镜头有同一份外观参照 03 先把人物放进场景，把静止画面修好再让它动 04 中间关键帧，再规定“途中什么时候到达这幅构图” 05 提示词分七块，失败时先检查核心要求 06 把候选摆在一起，最后用剪辑把故事接起来 07 三组完整提示词：中文或英文任选一种发送 AI 解读 / 实操 · 10-28 · 约 12 分钟 </description>
-<content:encoded><![CDATA[<!DOCTYPE html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"></head>
-<body style="margin:0;padding:0;background-color:#f4f4f5;">
-<div style="max-width:680px;margin:0 auto;padding:24px 12px;">
-<div style="background:#ffffff;border:1px solid #e8e8e8;border-radius:12px;padding:32px 28px;font-family:Georgia,'Times New Roman','Songti SC','STSong',serif;">
-<div style="font-size:13px;color:#8a8a8a;margin-bottom:8px;">小互解读站 · 日报 · 2026 年 10 月 28 日</div>
-<h1 style="font-size:26px;line-height:1.4;margin:0 0 8px 0;color:#18181b;">Grok Imagine 公开《奥德赛》短片制作教程：小团队怎样把 AI 镜头连成故事 · XiaoHu.AI</h1>
-<div style="margin-bottom:16px;"><a href="https://xiaohu.ai/article/grok-imagine-odyssey-film-workflow/" style="font-size:14px;color:#e11d48;">阅读原文</a></div>
-<div style="height:4px;background:#e11d48;border-radius:2px;margin:0 0 24px 0;"></div>
-<div style="font-size:17px;line-height:1.9;color:#27272a;"><div><span>阅读导航</span><span>专题 · 目录 ＋</span><div><a>← 全部解读</a><div>本页目录</div><a><span>01</span><span>先写故事，再决定观众每一镜看到什么</span></a><a><span>02</span><span>用三视角角色表，让不同镜头有同一份外观参照</span></a><a><span>03</span><span>先把人物放进场景，把静止画面修好再让它动</span></a><a><span>04</span><span>中间关键帧，再规定“途中什么时候到达这幅构图”</span></a><a><span>05</span><span>提示词分七块，失败时先检查核心要求</span></a><a><span>06</span><span>把候选摆在一起，最后用剪辑把故事接起来</span></a><a><span>07</span><span>三组完整提示词：中文或英文任选一种发送</span></a></div></div><div><div><div><div><a>AI 解读</a><span>/</span><a>实操</a><i>·</i>10-28<i>·</i>约 12 分钟<i>·</i>作者 Grok Imagine / Wonder Studios / Dev Walker</div><h1>Grok Imagine 公开《奥德赛》短片制作教程：小团队怎样把 AI 镜头连成故事</h1><p>从角色三视图、雨田关键帧到剪辑成片，看懂小团队怎样控制 AI 视频的外观、构图与节奏，附三组完整中英提示词。</p><div><div>正文一页纸原文</div>☆ 收藏<div>分享<div>分享这篇长图、二维码、发到各平台复制链接<div>全文 Markdown · 会员<div>
-<div>
-复制 Markdown
-下载 .md
-</div>
-</div></div></div></div><div><span><span>作者：</span>Grok Imagine / Wonder Studios / Dev Walker</span><span>10-28 · 约 12 分钟</span></div></div></div><div><div><strong>一分钟速览</strong><ul><li>Grok Imagine 的短片教程把剧本、角色参考和视频生成接成了一条制作链，小团队仍要逐镜挑选与剪辑。</li><li>角色表固定外观参考，关键帧指定希望到达的构图；两者分工不同，也都需要检查生成结果。</li><li>提示词出错时先缩短、排查核心要求，反复加细节并不能保证镜头更听话。</li></ul><div><img src="https://pic.xiaohu.ai/jiedu-media/grok-imagine-odyssey-film-workflow/social/zh-f9af55f6b66e.png" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></div><div><p>Grok Imagine 公开了与 Wonder Studios 合作制作《奥德赛》系列短片的教程，由导演 Dev Walker 和团队讲解首集《誓言》（The Oath）的做法。参与这一系列的是 3—5 名创作者的小团队，他们把剧本、角色图、镜头生成和后期剪辑串成了一条制作链。</p>
-<p>对想用 AI 做叙事短片的人，这套方法最有用的地方是：同一个人要在多个镜头里保持外观，动物要按剧情需要进入画面，生成的片段还要能剪在一起。角色参考图、静态关键帧和文字提示词分别负责不同的要求，创作者再从多次生成里挑选、检查和剪辑。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/grok-imagine-odyssey-film-workflow/HVq6G1ZW4AAAqvA.jpg" alt="教程封面：雾中船队，Grok Imagine与Wonder的Odyssey Prompting Guide" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>Grok Imagine 与 Wonder Studios 公开的《奥德赛》短片制作教程。</figcaption>
-</figure>
-<h2>先写故事，再决定观众每一镜看到什么</h2>
-<p>首集取材于失传史诗《库普利亚》（Cypria）留下的故事梗概：奥德修斯为了躲避特洛伊战争而装疯，最终被识破。具体对白与人物长相，则由团队重新创作。</p>
-<p>剧本把故事落实成可制作的场景。例如海岸送别这一页，佩涅洛佩把一只粗糙雕刻的小木马放进奥德修斯手里，让他把它带回给孩子。道具、动作和对白在生成画面前就已有安排，后面的镜头需要把这个动作拍清楚。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/grok-imagine-odyssey-film-workflow/HVoPGefXAAAlW7b.png" alt="剧组剧本第3页：海岸送别与小木马道具" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>团队创作的剧本页：天气、道具、人物动作和对白都有具体规定。</figcaption>
-</figure>
-<p>接着列镜头清单。每一镜写清景别、镜头、运镜、动作和准确对白。雨田段落中的四镜头设计很直观：先俯视躺在土里的婴儿，听到画外越来越近的重响；再贴近地面看牛马的蹄子；然后用宽一些的画面让观众看到动物与婴儿之间的逼近关系；最后跟拍奔跑的母亲。危险感随着观众获得的信息逐步建立。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/grok-imagine-odyssey-film-workflow/HVqWaY4WwAAqtpA.png" alt="雨田序列四镜头清单：婴儿、兽蹄、危险逼近、母亲奔跑" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>同一场戏拆成四镜：先分别看到婴儿和兽蹄，再看清它们的空间关系。</figcaption>
-</figure>
-<p>这份清单也便于分工和归档。团队按场景建立文件夹，再区分主叙事镜头与辅助画面，例如 <code>SCENE1_FIELD_BROLL</code>。一个镜头会生成几十个候选版本，尽早命名才能在剪辑时找到要用的片段。</p>
-<h2>用三视角角色表，让不同镜头有同一份外观参照</h2>
-<p>一张好看的人像还不够拍完整场戏。人物转身后披风是什么样，换成全景时衣服和鞋子怎样搭配，都需要保持前后对应。</p>
-<p>团队的角色设定表采用灰色背景，放三个视角：面部近景、全身正面和全身背面。近景提供五官、头发与胡须的参照；正面交代服装和配饰；背面补齐披风的垂落方式与发型。制作新镜头时，可以据此检查画面里的角色是否仍像同一个人。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/grok-imagine-odyssey-film-workflow/HVqa6P2WsAE-y1x.jpg" alt="奥德修斯三套角色表，每套含面部近景、全身正面和背面" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>奥德修斯有三套角色表：年龄或服装变化时，团队建议另做一套参考。</figcaption>
-</figure>
-<p>角色提示词也写得具体。奥德修斯穿什么材质的衣服、披风怎样搭在肩上，甚至右肩黄金胸针上的猎犬与斑点幼鹿，都被列为需要保留的细节。这样的描述给出了检查服饰是否一致的对象。团队也提醒，有参考表仍会偶尔出现面部漂移，生成后要逐镜核对。</p>
-<h2>先把人物放进场景，把静止画面修好再让它动</h2>
-<p>首集规划了田野、宫殿、海岸、船和特洛伊城外营地五个地点。场景提示词写明景别、时段、氛围、摄影机、镜头和胶片风格，先确定这场戏的空间与观感。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/grok-imagine-odyssey-film-workflow/HVqcwBjWQAEPvUz.jpg" alt="地点设定示例：绿叶大树、草地、远山与树前人物" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>地点设定示例：树木、地形、远山和光线共同构成可供人物进入的空间。</figcaption>
-</figure>
-<p>全片的观感从情绪板或风格参考图出发，再把摄影机、镜头和胶片描述写进每条提示词。团队参考的是 2000 年代初历史史诗片的视觉风格，没有在提示词里点名某位导演。提示词中的 35mm 胶片、复古球面镜头等描述，是想要的画面风格；实际导出规格要看工具中的设置。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/grok-imagine-odyssey-film-workflow/HVqdTPvXkAA_MW7.jpg" alt="古船甲板视角：人物背影、船帆、海面与岸上建筑" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>船上镜头示例：角色、环境和色调需要在不同场景之间接得上。</figcaption>
-</figure>
-<p>有了角色表与地点图，再生成角色置身其中的静态关键帧。这里的“关键帧”，就是希望视频在某个时间点呈现的画面：谁站在哪里、穿什么、镜头从什么方向看。先把这些关系修到满意，再交给视频模型生成运动，可以避免把起始画面里已有的错误带入后续片段。</p>
-<p>雨田配图展示了两种构图状态：左边已经安排好两名男子和地上的婴儿，右边加入牛马、木犁与奥德修斯。人物位置、远山和天气有了视觉参照，不必全靠一句“在雨里推犁”让模型自行补齐。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/grok-imagine-odyssey-film-workflow/HVqeYReW0AAoboY.jpg" alt="雨田关键帧两帧对照：相同环境下，右图加入牛马与推犁者" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>两幅参考画面保留场景与站位，再改变牛马和推犁者是否出现在画面中。</figcaption>
-</figure>
-<h2>中间关键帧，再规定“途中什么时候到达这幅构图”</h2>
-<p>只给开始和结束的图片，途中怎样过渡、何时出现某种构图，仍有没有说清的部分。Grok Imagine 可以在首尾帧之间加入中间关键帧，并指定它出现的时间。团队用它安排奥德修斯推犁入画的节奏。</p>
-<p>教程界面中的图片用途菜单勾选了 <code>Intermediate frame</code>，时间设为 <code>3.0s</code>。所选画面里已经能看到牛马和推犁者；它给模型的要求是，希望到第 3 秒时接近这幅构图。首帧交代开始的样子，中间帧给途中增加一个目标，尾帧规定结束的样子。</p>
-<figure>
-<img src="https://pic.xiaohu.ai/jiedu-media/grok-imagine-odyssey-film-workflow/HVqsq28WkAAMooT.jpg" alt="Grok Imagine 图片用途菜单，中间关键帧显示3.0秒" style="max-width:100%;height:auto;border-radius:8px;" />
-<figcaption>截图把中间帧设在 3 秒，参数栏显示 6 秒长度。这是该次示范的安排，其他项目可按镜头需要调整。</figcaption>
-</figure>
-<p>时间点是生成指导，不能据此认定每一帧都会精确服从。仍要看牛马是否在希望的时刻到位、过渡是否自然、木犁是否一直连着动物，以及奥德修斯的手有没有离开犁把。关键帧能补充时间与构图要求，结果需要重新检查。</p>
-<div><p>把构图放到时间轴上</p><h3>同一张中间参考图，放在第几秒？</h3><p>首尾图规定开始和结束的样子；中间图再指定途中希望到达的构图。这里沿用教程截图的 6 秒长度、3 秒中间帧作为教学起点，拖动只改变输入安排，不播放或预测生成结果。</p></div>
-<div>
-<div><span>起始 · 0 秒</span><p>按起始参考图建立雨田构图。</p></div>
-<div><span>中间 · 3 秒</span><p>希望到达所选参考图：牛马与推犁者已在画面中。</p></div>
-<div><span>结束 · 6 秒</span><p>按结束参考图，让全部人物与动物完整可见。</p></div>
-</div>
-<div><span></span><span></span><span></span><div><span>0 秒</span><span>6 秒</span></div></div>
-中间参考图的指定时间 3 秒
-<p>从起始图到中间图留 3 秒，从中间图到结束图留 3 秒。</p>
-<p>移动时间点改变的是给模型的要求。实际是否按时接近参考构图、牛马与木犁是否连贯，仍要看生成结果；这条时间轴不代表原片的逐秒动作。</p>
-<p>教程的长提示词还引用了三张连续参考图，要求固定机位、单镜头到底、牛马从右向左走。它和前面的四镜头清单是两种不同的镜头示例：前者在同一画面里安排人物动作，后者通过切镜逐步揭示危险。不能把长提示词当作一次生成四个分镜的指令。</p>
-<h2>提示词分七块，失败时先检查核心要求</h2>
-<p>雨田长提示词分成七块，各自回答不同问题：</p>
-<ul>
-<li>机位与风格：从哪里看，镜头能不能移动，想要什么画面质感。</li>
-<li>主体动作：谁从右侧进入、往哪走，牛马和推犁者怎样配合。</li>
-<li>环境：雨、风、远山和前景植物怎样表现。</li>
-<li>物理细节：蹄子踩泥、木犁连接、衣物受风等接触与运动关系。</li>
-<li>音频：保留自然声，不要音乐和对白。</li>
-<li>音效：雨打水洼、湿布拍动、挽具摩擦等具体声音。</li>
-<li>限制：不切镜、不摇移、棕牛靠近镜头、黑马在较远一侧等需保持的条件。</li>
-</ul>
-<p>分块让创作者容易核对遗漏，也方便定位哪类要求没有实现。长提示词提供了这个镜头的完整意图；教程同时建议，生成失败时先把提示词缩短，增加细节通常不能直接解决问题。</p>
-<p>实际排查可以从出错的关系开始。例如牛马位置颠倒，就先核对参考图与文字中的远近关系；机位自己动了，就检查固定机位的要求。暂时减少不影响当前问题的修饰，再生成一版比较。这是依据教程建议整理的尝试方法，不能保证删到某个长度就会成功。</p>
-<p>机位本身也参与叙事。团队用固定镜头交代场景，进入战斗时换成手持风格。手持提示词具体写出晃动、地平线倾斜和对焦变化，并要求实时速度、不要慢动作；这些描述比只写“紧张的打斗”更明确地交代了拍摄观感。</p>
-<h2>把候选摆在一起，最后用剪辑把故事接起来</h2>
-<p>多次生成之后，挑选工作和生成同样重要。团队把每帧、提示词和候选片段放在 Grok Imagine 的同一画布上，按镜头分组，再并排比较。一段画面单独看可能不错，接上前后镜头后，还要检查人物的脸、服装和光照是否连贯。</p>
-<p>团队自报，剪辑、声音和调色用了约 18 小时。这只说明后期这几项工作的用时，不能当作整部片子的总制作时间。大部分音效来自 Grok Imagine，团队另外加入音乐和调色，完成影片的节奏与整体观感。</p>
-<figure>
-您的浏览器不支持视频播放。
-<figcaption>首集《誓言》官方正片，约 7 分 12 秒。每集约 5 分钟是最初规划，和已发布首集的实际长度不同。</figcaption>
-</figure>
-<p>第一次尝试可以先完成一个短镜头：写清动作与机位，准备角色表和场景，修好静态画面，再安排所需关键帧与提示词。生成后检查外观、空间关系、动作和声音，把可用版本归档，再进入剪辑。这样可以先走通从参考到片段的完整过程，再扩展成多场戏。</p>
-<h2>三组完整提示词：中文或英文任选一种发送</h2>
-<p>为方便创作者在实际项目中对照参考或在支持的工具中测试，下文忠实收录教程公开的三套核心提示词。英文为官方原件，中文为完整对译。中文和英文任选一种发送。角色表提示词用于先生成静态参考；视频提示词需先准备并绑定对应参考图。本次取得的雨田两帧图不足以重现长提示词的全部三图输入，复用时请先准备自己的起始、中间和结束画面。</p>
-<h3>1. 奥德修斯角色基准表提示词</h3>
-<ul>
-<li><strong>用途</strong>：生成 16:9 画幅的三联中灰背景角色设定图，提供面部、服饰材质与胸针细节参照。</li>
-<li><strong>发送建议</strong>：中文或英文任选一种发送；不可用于直接生成视频，属于第一阶段的静态基准资产。</li>
-</ul>
-点击展开：角色基准表完整提示词（英文原件与中文对照）
-<h4>英文原件（逐字保留）</h4>
-<div><pre><code>An ultra-photorealistic cinematic character reference sheet for ODYSSEUS, King of Ithaca, ancient Mycenaean Greece circa 1200 BCE.
-CHARACTER: Rugged Greek man, late 30s to early 40s, olive skin, strong Mediterranean features, deep-set brown eyes, prominent nose, shoulder-length wavy black hair, thick full black beard. Lean, muscular build. Weathered, intelligent face with a serious, commanding expression.
-COSTUME: Dark brown knee-length wool tunic with subtle embroidered trim, weathered dark leather scale armor, leather belt, forearm bracers, wrapped leather boots, and a short bronze sword in a leather scabbard. A heavy charcoal-brown wool cloak draped asymmetrically over his shoulders, fastened with an ornate golden brooch depicting a hunting dog gripping a spotted fawn in its forepaws, the fawn struggling to escape, intricately sculpted in raised gold. The brooch is prominently visible on his right shoulder. Authentic handmade materials, worn leather, heavy textured wool, aged bronze.
-LAYOUT: Single wide 16:9 image divided into THREE VERTICAL PANELS with thin white dividing lines.
-LEFT: Large three-quarter facial close-up, looking slightly toward frame right. Detailed facial features, hair, beard, cloak, and gold fawn brooch.
-CENTER: Full-body FRONT VIEW, standing naturally with arms relaxed, entire costume visible from head to boots.
-RIGHT: Full-body BACK VIEW, showing the cloak's full drape, hairstyle, and footwear.
-All three panels must depict the EXACT SAME MAN wearing the EXACT SAME COSTUME, with identical proportions, materials, and accessories.
-PHOTOGRAPHY: Professional Hollywood costume reference photography. Neutral medium-gray seamless studio background, soft diffused studio lighting, natural skin texture, realistic fabric and leather detail, subtle film grain. Grounded historical realism, not fantasy.
-STRICTLY PHOTOREALISTIC. No illustrations, no CGI appearance, no text, no labels, no additional characters.
-</code></pre></div>
-<h4>中文译文</h4>
-<div><pre><code>一张极其写实的电影级角色参考基准表，用于伊萨卡国王奥德修斯，公元前约 1200 年古迈锡尼希腊时期。
-【角色】：饱经风霜的希腊男性，三十多岁后段至四十岁出头，橄榄色皮肤，强烈的地中海五官特征，深邃的褐色眼睛，轮廓分明的挺拔鼻梁，齐肩微卷黑发，浓密茂密的黑胡须。体态精悍精壮。一张带有岁月磨砺感、充满智慧的面庞，神情严肃而威严。
-【服装】：深棕色齐膝羊毛长袍，带有内敛的刺绣饰边；做旧深色皮革鳞甲；皮质腰带、前臂护腕、裹带皮靴；皮鞘内插一把短青铜剑。一件厚重的炭棕色羊毛斗篷不对称地搭在肩头，由一枚精致华丽的黄金胸针固定——胸针由浮雕黄金精雕细琢而成，雕刻着一只猎犬用前爪死死按住一只正在挣扎逃脱的斑点幼鹿。该胸针醒目地显露于其右肩。所有用料需体现真实手工质感：磨损皮革、厚实质感羊毛、带有包浆的青铜。
-【版面】：单张 16:9 宽画幅画面，由细白分割线划分为三个垂直画幅。
-左侧：大幅 3/4 侧面面部特写，视线微朝画框右侧。细致呈现面部特征、发丝、胡须、斗篷以及黄金幼鹿胸针。
-中间：全身正面视图，双臂自然放松垂落站立，从头至靴全身服装完整可见。
-右侧：全身背面视图，完整展示斗篷垂坠走势、后发型及足部鞋履。
-三个画幅中必须呈现完全相同的男子、身着完全相同的服装，保持毫无二致的体型比例、材质与配饰细节。
-【摄影风格】：专业好莱坞服装设计参考摄影。中性纯中灰无缝影棚背景，柔和漫射影棚光照，真实皮肤肌理，极其逼真的面料与皮革细节，细腻微胶片颗粒。扎根于历史现实主义，非奇幻风格。
-【硬性限制】：严格写实照片级质感。严禁插画、严禁 CGI 质感、严禁出现任何文字、标签或多余角色。
-</code></pre></div>
-<hr />
-<h3>2. 开场推犁极远景七块长提示词</h3>
-<ul>
-<li><strong>用途</strong>：描述雨田开场的极远景固定长镜头。原文要求 3 张连续参考图；复用时可按起始、途中、结束的关系准备并绑定。</li>
-<li><strong>发送建议</strong>：中文或英文任选一种发送；先准备自己的 3 张参考图，再核对 Image 1、Image 2、Image 3 分别指向哪张图。</li>
-</ul>
-点击展开：开场推犁七块完整提示词（英文原件与中文对照）
-<h4>英文原件（逐字保留）</h4>
-<div><pre><code>[Camera &amp; Style]
-Photorealistic 2000s historical epic, ancient Aegean world circa 1200 BCE. Shot on 35mm film with vintage spherical lenses. Naturalistic 24fps motion, subtle film grain. MASTERFUL CINEMATOGRAPHY.
-ONE CONTINUOUS SHOT. Use the three reference images as sequential visual guides for the action. Preserve the EXACT camera composition, perspective, landscape, lighting, and character appearances.
-EXTREME WIDE SIDE PROFILE. Completely STATIC, LOCKED-OFF CAMERA. No camera movement throughout the shot.
-[Subject Motion / Action]
-The shot begins matching IMAGE 1.
-FRAME LEFT: Menelaus and Palamedes stand together in the muddy field, watching toward FRAME RIGHT. Their bodies remain mostly still as strong gusts of wind blow their heavy cloaks.
-CENTER: Infant Telemachus lies on a cream linen blanket directly on the flat muddy ground, surrounded by shallow puddles.
-FRAME RIGHT: The black horse and brown ox gradually enter from OFFSCREEN RIGHT, walking toward FRAME LEFT.
-The BROWN OX is closest to camera, with the BLACK HORSE walking alongside it on the far side.
-Their movement progresses naturally through the composition shown in IMAGE 2.
-Odysseus follows behind the animals, gripping BOTH wooden handles of the primitive plough.
-By the end of the shot, the composition matches IMAGE 3, with Odysseus, the plough, and both animals fully visible.
-The animals continue walking slowly toward FRAME LEFT, pulling the plough through the thick mud.
-Palamedes and Menelaus remain standing together, watching their approach.
-[Environment &amp; Atmosphere]
-Heavy rain falls continuously across the vast, desolate agricultural field.
-Strong, irregular gusts of wind sweep across the landscape.
-CRITICAL: THE WIND VISIBLY BLOWS THE MEN’S CLOAKS.
-Menelaus’ dark red cloak billows and flutters in the wind. Palamedes’ dark brown cloak moves naturally around his body.
-Odysseus’ dark cloak also blows and ripples as he walks behind the plough.
-CRITICAL: THE PLANTS AND TALL GRASS IN THE EXTREME FOREGROUND SWAY AND WHIP NATURALLY IN THE WIND.
-The blurred foreground vegetation bends under stronger gusts, then partially returns upright. Individual stems and leaves move independently.
-Rain falls diagonally during stronger gusts.
-Dark storm clouds hang over the distant mountains. Atmospheric mist softens the horizon.
-[Physics &amp; Details]
-Realistic animal walking mechanics and weight distribution.
-The brown ox and black horse move together at a steady pace, their hooves sinking into the saturated soil.
-Mud compresses beneath their weight. Small splashes and displaced water accompany each step.
-The wooden plough remains physically connected to both animals and cuts through the muddy earth.
-Odysseus maintains a firm grip on both handles while walking behind it.
-Clothing responds realistically to changing wind intensity. Heavy, rain-soaked wool moves with believable weight and resistance.
-Foreground plants react continuously to the wind, with occasional stronger gusts producing more pronounced movement.
-Rain creates visible ripples across puddles and runs naturally over the muddy furrows.
-[Audio]
-NO MUSIC. NATURAL SOUND ONLY. NO DIALOGUE.
-Heavy rainfall, gusting wind, distant thunder, animal breathing, hooves squelching through mud, wooden plough creaking, and wet footsteps.
-[SFX]
-Wind rushing through foreground vegetation, rain striking puddles, wet fabric flapping during stronger gusts, subtle harness creaking, and mud displacement beneath the animals’ hooves.
-[Restrictions / Constraints]
-ONE CONTINUOUS SHOT. NO CUTS.
-IMAGE 1 IS THE EXACT STARTING COMPOSITION.
-IMAGE 2 ESTABLISHES THE ANIMALS ENTERING FRAME.
-IMAGE 3 IS THE EXACT ENDING COMPOSITION.
-STATIC LOCKED-OFF CAMERA THROUGHOUT.
-NO PAN, TILT, ZOOM, DOLLY, TRACKING, OR CAMERA SHAKE.
-PRESERVE THE EXACT LANDSCAPE AND FRAMING.
-MENELAUS AND PALAMEDES REMAIN FRAME LEFT.
-TELEMACHUS REMAINS CENTER.
-ODYSSEUS AND ANIMALS ENTER FROM FRAME RIGHT.
-THE BROWN OX MUST BE CLOSEST TO CAMERA.
-THE BLACK HORSE MUST BE FARTHER FROM CAMERA.
-ODYSSEUS ALWAYS WALKS BEHIND THE PLOUGH HOLDING BOTH HANDLES.
-THE ANIMALS MUST WALK TOWARD FRAME LEFT.
-ALL CHARACTERS AND ANIMALS MUST BE FULLY VISIBLE BY THE FINAL FRAME.
-HEAVY RAIN THROUGHOUT.
-STRONG WIND MUST VISIBLY MOVE THE MEN’S CLOAKS.
-FOREGROUND PLANTS MUST SWAY AND BEND IN THE WIND THROUGHOUT THE SHOT.
-REALISTIC WIND AND FABRIC PHYSICS.
-</code></pre></div>
-<h4>中文译文</h4>
-<div><pre><code>【摄影机与风格】
-逼真写实的 2000 年代历史史诗电影质感，公元前约 1200 年的古代爱琴海世界。以 35mm 胶片及复古球面镜头拍摄。自然的 24 帧动态感，细腻胶片颗粒。大师级摄影构图。
-单一连续长镜头。使用所提供的三张参考图像作为动作的连续视觉基准。绝对保持原始相机的构图、透视、地貌、光线以及人物外观。
-极远景侧身构图。彻底固定锁死机位。全镜头严禁任何摄影机运动。
-【主体动作】
-镜头起始构图完全对齐 IMAGE 1。
-画框左侧：梅内劳斯与帕拉墨得斯并肩立于泥泞田野中，朝画框右侧注视。伴随阵阵狂风吹打沉重披风，其躯体基本保持静止。
-画框中央：幼年忒勒玛科斯躺在平整泥地的一块米白色亚麻毯上，四周环绕着浅水洼。
-画框右侧：黑马与棕牛从画外右侧逐渐踱入，朝画框左侧行进。
-棕牛距离镜头最近，黑马在较远一侧与其并排走动。
-它们的行进走位自然过渡到 IMAGE 2 所展示的构图。
-奥德修斯紧跟牲畜之后，双手死死握住简易木犁的两侧手柄。
-镜头结束时，整体构图与 IMAGE 3 完全对齐，奥德修斯、木犁及两头牲畜完整显露。
-牲畜继续平缓向画框左侧走去，拉动木犁破开厚重泥泞。
-帕拉墨得斯与梅内劳斯保持并肩伫立，注视着他们的逼近。
-【环境与氛围】
-倾盆大雨持续笼罩广袤苍凉的农田。
-强劲而不规则的狂风横扫地表。
-【极为关键】：强风必须清晰吹动男人们的斗篷。
-梅内劳斯的暗红斗篷迎风鼓胀翻飞；帕拉墨得斯的深棕斗篷围绕躯体自然摆动。
-奥德修斯走在犁后时，其深色斗篷同样被风吹拂翻起波澜。
-【极为关键】：极前景的植被与高草必须在狂风中自然摇摆抽打。
-前景虚焦的植物在强风吹袭下弯折，随后部分弹回直立。每根茎叶独立摆动。
-阵风加剧时雨滴呈对角斜落。
-远山上空压着低沉雷雨云，地平线被水汽薄雾软化。
-【物理规律与细节】
-逼真的动物行进动力学与重量分布。
-棕牛与黑马以稳健节奏协同移动，蹄足深深陷入饱水土壤。
-泥土在其重压下挤压形变，每一步都伴随细微泥水飞溅。
-木犁与两头牲畜保持物理连接，切开泥泞泥土。
-奥德修斯走在后方时始终牢牢控制双把。
-衣物真实响应风力强弱变化，吸饱雨水的沉重羊毛面料呈现可信的垂坠与抗力。
-前景植物持续对风力作出反应，强阵风引发更大幅度的摆幅。
-雨水在水洼表面激起清晰涟漪，顺着泥泞犁沟自然流淌。
-【音频】
-严禁音乐。仅保留自然原声。无对白。
-暴雨声、呼啸风声、远方闷雷、动物喘息、蹄足踩入泥沼的黏稠声、木犁摩擦吱呀声以及湿漉漉的脚步声。
-【音效】
-狂风席卷前景植被声、雨水敲击水洼声、湿透布料在强风中的拍打声、皮革挽具的轻微挤压声、动物蹄下泥土被挤开的声音。
-【硬性限制 / 约束】
-单一连续长镜头。严禁切镜。
-IMAGE 1 为绝对起始构图。
-IMAGE 2 确立动物踏入画框的位置。
-IMAGE 3 为绝对结束构图。
-全程固定锁死摄影机。
-严禁横摇、俯仰、变焦、推拉、跟拍或任何机位晃动。
-严格保留原始地形与画幅构图。
-梅内劳斯与帕拉墨得斯始终居于画框左侧。
-忒勒玛科斯始终居于中央。
-奥德修斯与牲畜自右侧画外走入。
-棕牛必须最靠近镜头。
-黑马必须处于较远侧。
-奥德修斯必须始终走在木犁之后且双手握把。
-牲畜必须朝着画框左侧行进。
-至最终帧时全部人物与动物必须完整可见。
-全程保持暴雨。
-强风必须清晰吹动男人们的斗篷。
-前景植物必须全程在风中摇摆弯折。
-符合现实的风力与织物物理响应。
-</code></pre></div>
-<hr />
-<h3>3. 手持混乱战斗机位提示词</h3>
-<ul>
-<li><strong>用途</strong>：当故事从平静叙事转向贴身搏杀时使用，通过剧烈晃动、失焦拉扯与视平线倾斜营造窒息临场感。</li>
-<li><strong>发送建议</strong>：中文或英文任选一种发送；先写好自己的战斗人物、场景与动作，再把这段机位描述加入视频提示词；它只规定镜头怎样运动。使用参考图生成时，还要准备对应画面。</li>
-</ul>
-点击展开：手持战斗机位提示词（英文原件与中文对照）
-<h4>英文原件（逐字保留）</h4>
-<div><pre><code>Unstabilized handheld combat camera POV, violent jagged shake, the camera swinging, rolling and tilting wildly, the horizon tipping off-level with every stride, hard vertical bounces, sudden sideways whips, lurching drops and jolts, focus hunting and snapping, the frame barely holding the chaos. Chaotic, never aligned, never smooth, like a camera held by someone crouching inside a shadowed threshold tracking urgent movement. Fast, urgent, real-time speed, no slow motion.
-</code></pre></div>
-<h4>中文译文</h4>
-<div><pre><code>无防抖手持战斗摄影机视角，极其剧烈参差的晃动；摄影机狂乱地摆荡、滚转与倾斜；随着每一次大步踏出，地平线瞬间剧烈失衡倾倒；生硬剧烈的垂直颠簸、骤然的侧向横甩、失重般的下沉与剧震；对焦反复拉扯拉风箱后瞬间咬合；画框边缘几乎快要兜不住画内的狂暴混乱。彻底混乱失序，绝不居中对齐，绝无丝滑稳定感；宛如一个人正蹲伏在阴暗门槛内部、死死追踪前方紧急战局运动所手持拍摄的机位。高速、紧急、纯真实时速率，严禁慢动作。
-</code></pre></div>
-</div><div><div><div>来源</div><div><span>Inside Episode 1: The Oath</span><span>Grok Imagine / Wonder Studios / Dev Walker<span>·</span><a href="https://x.com/imagine/status/2115214583983935517">查看主材料</a></span></div></div><div><div>延伸</div><div><a href="https://x.com/imagine/status/2113712964419063911">Episode 1: The Oath 官方正片</a></div></div></div></div></div><div>
-<div>PRODUCTION WORKFLOW · GROK IMAGINE X WONDER STUDIOS</div>
-<h1>Grok Imagine《奥德赛》制作链：先定外观与构图，再生成、挑选和剪辑</h1>
-<div>Grok Imagine 与 Wonder Studios 公开《奥德赛》首集《誓言》的教程：小团队用参考图和文字安排外观、构图与节奏，再挑选、剪辑。</div>
-<div>故事分镜 → 角色与场景 → 静态关键帧 → 时间目标与提示词 → 候选筛选、剪辑</div>
-<div>
-<div><div>3—5人</div><div>参与该系列的创作者团队规模</div></div>
-<div><div>3.0s</div><div>6 秒示范中的中间帧设置</div></div>
-<div><div>约18小时</div><div>团队自报的剪辑、声音与调色用时</div></div>
-</div>
-<div>
-<h2>一、先决定每一镜让观众看到什么</h2>
-<p>剧本先规定小木马交接等动作，镜头清单再写清景别、运镜、动作与对白。</p>
-<p>雨田四镜依次给观众看婴儿、兽蹄、逼近关系与奔跑的母亲，逐步建立危险感。按场景归档，便于找回每镜几十个候选。</p>
-</div>
-<div>
-<h2>二、角色表提供跨镜头的外观参照</h2>
-<p>面部照片看不到转身后的披风。团队用一张灰底图放面部近景、全身正面、全身背面。</p>
-<p>近景核对脸，正面核对服饰，背面核对披风与发型。</p>
-<div><p><strong>生成后仍要核对：</strong>有参考表仍可能面部漂移；换年龄或服装时，团队建议另做一套。</p></div>
-</div>
-<div>
-<h2>三、修好人物与场景的静态关系，再让它动</h2>
-<p>地点图结合角色表生成静态关键帧，确定谁站哪里、穿什么、从哪看。35mm 胶片描述是风格，导出规格另看设置。</p>
-<p>雨田两图保留站位、远山与天气，改变牛马和推犁者是否入画。先修好静态关系，可避免起始图错误带入视频。</p>
-</div>
-<div>
-<h2>四、中间关键帧：途中何时接近这幅构图</h2>
-<p>首尾图交代两端，中间图与时间再为途中补一个构图目标。</p>
-<p>这里是固定机位的单长镜头，和前面的四镜头剪辑是两种示例。</p>
-<div>
-<div>FRAME TIMING · 中间构图目标</div>
-<div>希望第 3 秒时，牛马与推犁者已在画面中</div>
-<div>教程将 Intermediate frame 设为 3.0s，长度 6 秒。下图示意输入安排，不代表原片逐秒动作或精确服从。</div>
-<div>
-<div><div>0.0s · 起始帧 (IMAGE 1)</div><div><div>规定开始的样子</div><div>雨田中的两名男子与婴儿。</div></div></div>
-<div><div>3.0s · 中间关键帧 (IMAGE 2)</div><div><div>给途中增加构图目标</div><div>参考图已含牛马与推犁者，希望此时接近它。</div></div></div>
-<div><div>6.0s · 结束帧 (IMAGE 3)</div><div><div>规定结束的样子</div><div>要求人物、动物完整可见，并向左行进。</div></div></div>
-</div>
-<div>
-<div><div>只给首尾图</div><p>两端有参照，途中何时到位还未说清。</p></div>
-<div><div>再指定中间图与时间</div><p>补充途中目标；仍需检查入画时机、过渡、木犁连接与握把。</p></div>
-</div>
-</div>
-<div><p><strong>复用输入：</strong>长提示词需要 Image 1/2/3 三张图；文章两帧不足复现。自备起始、中间、结束图，核对编号与绑定。</p></div>
-</div>
-<div>
-<h2>五、七块便于核对，出错先减少无关修饰</h2>
-<p>雨田长提示词分七块，各管一类要求：</p>
-<div>
-<div><div>1. 机位与风格</div><p>极远景、固定机位与胶片观感。</p></div>
-<div><div>2. 主体动作</div><p>从右进入、向左行进、双手握犁把。</p></div>
-<div><div>3. 环境</div><p>雨、风、远山与前景植物。</p></div>
-<div><div>4. 物理细节</div><p>蹄子踩泥、木犁连接、衣物受风。</p></div>
-<div><div>5. 音频</div><p>自然声，不要音乐与对白。</p></div>
-<div><div>6. 音效</div><p>雨打水洼、湿布拍动、挽具摩擦。</p></div>
-<div><div>7. 限制</div><p>不切镜、不摇移；牛近、马远。</p></div>
-</div>
-<p>教程建议失败时先缩短，增加细节通常不能直接解决问题。牛马颠倒就查图文远近；机位乱动就查固定要求。减少无关修饰，再生成比较，是尝试方法而非成功保证。</p>
-<div><p><strong>机位也参与叙事：</strong>固定镜头交代场景，战斗用手持晃动、倾斜与对焦变化；实时速度，不要慢动作。</p></div>
-</div>
-<div>
-<h2>六、并排筛选，再剪成故事</h2>
-<p>参考帧、提示词与候选片段按镜头分组，在同一画布并排比较。接上前后镜头，还要检查脸、服装、光照。</p>
-<p>团队自报剪辑、声音与调色约 18 小时，并非总制作时间。大部分音效来自 Grok Imagine，后期另加音乐与调色。</p>
-<div><p><strong>先走通一个短镜头：</strong>动作与机位 → 角色/场景 → 静态画面 → 所需关键帧与文字 → 生成检查、归档 → 剪辑，再扩展多场戏。</p></div>
-</div></div>
-</div><div><div>英文原文中英对照中文译文</div><p>原文版权归原作者，这里只供对照阅读。 <a href="https://x.com/imagine/status/2115214583983935517">看原网页 ↗</a></p></div><div></div><div><div><h1>Inside Episode 1: The Oath</h1></div><div><figure><img src="https://pbs.twimg.com/media/HVq6G1ZW4AAAqvA.jpg" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><p>We're sharing our workflows, from script to final edit, so you can learn alongside us and use these techniques in your own creative projects.</p></div><div><p>Recently, we’ve partnered with Wonder Studios on a series of short episodes drawn from <em>The Odyssey</em> and the wider Epic Cycle.</p></div><div><p><strong>Our goal is simple: get honest, critical feedback from filmmakers and use it to improve Grok Imagine’s image and video models.</strong></p></div><div><p>We’re building these episodes in public with a small crew of <strong>3-5 creatives</strong>. <strong>The quick turnaround on each episode lets us improve quickly and share what we learn with anyone curious about using AI in their creative work.</strong></p></div><div><p>Below, director <strong>Dev Walker</strong> and the <strong>Wonder Studios</strong> team share their tips on using Grok Imagine in making <a href="https://x.com/imagine/status/2113712964419063911?a=y38xs7DeQj1T-110TO8&amp;amp;s=20">Episode 1: The Oath</a>.</p></div><div><hr /></div><div><h2>Write Your Script</h2></div><div><p><a href="https://x.com/imagine/status/2113712964419063911?a=y38xs7DeQj1T-110TO8&amp;amp;s=20">Episode 1</a> adapts a scene from the <em>Cypria</em>, the lost prequel to the <em>Iliad</em>. All that remains is a brief summary of the story: Odysseus fakes madness to escape the Trojan War, and is found out. We had to imagine everything else, from the dialogue to the characters’ faces.</p></div><div><p>Because the episodes live on social media, we originally planned to keep them to about 5 minutes each. We’re giving upcoming episodes even more runtime to allow the story and the characters to develop, though the episodes will still be short.</p></div><div><figure><img src="https://pbs.twimg.com/media/HVoPGefXAAAlW7b.png" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><hr /></div><div><h2>List Every Shot</h2></div><div><p>Before you generate anything, write a <strong>shot list.</strong></p></div><div><p>For every shot, note the <strong>shot size, lens, camera movement, action and the exact dialogue.</strong> The more specific you are, the more consistent your results will be.</p></div><div><p>Keep your files organized from the start. <strong>Name folders by scene, then by A-roll or B-roll, for example SCENE1_FIELD_BROLL.</strong> Once you’re generating dozens of takes per shot, this makes it far easier to find the right clip when you’re editing.</p></div><div><figure><img src="https://pbs.twimg.com/media/HVqWaY4WwAAqtpA.png" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><hr /></div><div><h2>Use the Canvas on Grok Imagine</h2></div><div><p>Put everything on one canvas. Every frame, prompt and take lives there, grouped by shot. Lay takes side by side to pick the best one and check continuity across a scene: faces, wardrobe, lighting.</p></div><div><hr /></div><div><h2>Make Your Character Sheet</h2></div><div><p>Keep it simple. A close-up, a full front and a full back, on plain grey.</p></div><div><p>If the character ages or changes costume, make a new sheet.</p></div><div><p>For example, Odysseus has three.</p></div><div><figure><img src="https://pbs.twimg.com/media/HVqa6P2WsAE-y1x.jpg" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><hr /></div><div><h2>Build Your Character Prompt</h2></div><div><p>The character prompt helps keep their face the same in every shot. You'll still see the occasional face drift, but here is an example of the prompt we used for Odysseus.</p></div><div><blockquote><p>An ultra-photorealistic cinematic character reference sheet for ODYSSEUS, King of Ithaca, ancient Mycenaean Greece circa 1200 BCE.</p></blockquote></div><div><blockquote><p>CHARACTER: Rugged Greek man, late 30s to early 40s, olive skin, strong Mediterranean features, deep-set brown eyes, prominent nose, shoulder-length wavy black hair, thick full black beard. Lean, muscular build. Weathered, intelligent face with a serious, commanding expression.</p></blockquote></div><div><blockquote><p>COSTUME: Dark brown knee-length wool tunic with subtle embroidered trim, weathered dark leather scale armor, leather belt, forearm bracers, wrapped leather boots, and a short bronze sword in a leather scabbard. A heavy charcoal-brown wool cloak draped asymmetrically over his shoulders, fastened with an ornate golden brooch depicting a hunting dog gripping a spotted fawn in its forepaws, the fawn struggling to escape, intricately sculpted in raised gold. The brooch is prominently visible on his right shoulder. Authentic handmade materials, worn leather, heavy textured wool, aged bronze.</p></blockquote></div><div><blockquote><p>LAYOUT: Single wide 16:9 image divided into THREE VERTICAL PANELS with thin white dividing lines. LEFT: Large three-quarter facial close-up, looking slightly toward frame right. Detailed facial features, hair, beard, cloak, and gold fawn brooch. CENTER: Full-body FRONT VIEW, standing naturally with arms relaxed, entire costume visible from head to boots. RIGHT: Full-body BACK VIEW, showing the cloak's full drape, hairstyle, and footwear. All three panels must depict the EXACT SAME MAN wearing the EXACT SAME COSTUME, with identical proportions, materials, and accessories.</p></blockquote></div><div><blockquote><p>PHOTOGRAPHY: Professional Hollywood costume reference photography. Neutral medium-gray seamless studio background, soft diffused studio lighting, natural skin texture, realistic fabric and leather detail, subtle film grain. Grounded historical realism, not fantasy.</p></blockquote></div><div><blockquote><p>STRICTLY PHOTOREALISTIC. No illustrations, no CGI appearance, no text, no labels, no additional characters.</p></blockquote></div><div><hr /></div><div><h2>Build Your Locations</h2></div><div><p><a href="https://x.com/imagine/status/2113712964419063911?a=uhMTbtgFS_1kEMwg7PY&amp;amp;s=20">Episode 1</a> has five locations:</p></div><div><ul><li>the field</li><li>the palace</li><li>the shore</li><li>the ship</li><li>the camp outside of Troy</li></ul></div><div><p>Every prompt names the shot size, time of day, mood, camera, lens and film stock.</p></div><div><figure><img src="https://pbs.twimg.com/media/HVqcwBjWQAEPvUz.jpg" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><hr /></div><div><h2>Keep One Look Across All Shots</h2></div><div><p>Start from a mood board or a style reference image, then name the camera, lens and film stock in every prompt.</p></div><div><p>We did not name any director when prompting; rather, the look came from early-2000s period epics.</p></div><div><figure><img src="https://pbs.twimg.com/media/HVqdTPvXkAA_MW7.jpg" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><hr /></div><div><h2>Build Your Keyframes</h2></div><div><p>Put the character from your sheet into each relevant location to get the keyframes you'll animate. If the still frame isn't right, your animated video won't be right either. We recommend spending time on making sure that your keyframe shots are great before moving on to animating.</p></div><div><figure><img src="https://pbs.twimg.com/media/HVqeYReW0AAoboY.jpg" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><hr /></div><div><h2>Write Your Video Prompts in Blocks</h2></div><div><p>Use 7 blocks:</p></div><div><ul><li>camera</li><li>action</li><li>environment</li><li>physics</li><li>audio</li><li>SFX</li><li>constraints</li></ul></div><div><p><strong>If a prompt fails, make it shorter. More detail rarely fixes the issue.</strong></p></div><div><p>Here's the full prompt for our opening shot.</p></div><div><blockquote><p>[Camera &amp; Style] Photorealistic 2000s historical epic, ancient Aegean world circa 1200 BCE. Shot on 35mm film with vintage spherical lenses. Naturalistic 24fps motion, subtle film grain. MASTERFUL CINEMATOGRAPHY. ONE CONTINUOUS SHOT. Use the three reference images as sequential visual guides for the action. Preserve the EXACT camera composition, perspective, landscape, lighting, and character appearances. EXTREME WIDE SIDE PROFILE. Completely STATIC, LOCKED-OFF CAMERA. No camera movement throughout the shot. [Subject Motion / Action] The shot begins matching IMAGE 1. FRAME LEFT: Menelaus and Palamedes stand together in the muddy field, watching toward FRAME RIGHT. Their bodies remain mostly still as strong gusts of wind blow their heavy cloaks. CENTER: Infant Telemachus lies on a cream linen blanket directly on the flat muddy ground, surrounded by shallow puddles. FRAME RIGHT: The black horse and brown ox gradually enter from OFFSCREEN RIGHT, walking toward FRAME LEFT. The BROWN OX is closest to camera, with the BLACK HORSE walking alongside it on the far side. Their movement progresses naturally through the composition shown in IMAGE 2. Odysseus follows behind the animals, gripping BOTH wooden handles of the primitive plough. By the end of the shot, the composition matches IMAGE 3, with Odysseus, the plough, and both animals fully visible. The animals continue walking slowly toward FRAME LEFT, pulling the plough through the thick mud. Palamedes and Menelaus remain standing together, watching their approach. [Environment &amp; Atmosphere] Heavy rain falls continuously across the vast, desolate agricultural field. Strong, irregular gusts of wind sweep across the landscape. CRITICAL: THE WIND VISIBLY BLOWS THE MEN’S CLOAKS. Menelaus’ dark red cloak billows and flutters in the wind. Palamedes’ dark brown cloak moves naturally around his body. Odysseus’ dark cloak also blows and ripples as he walks behind the plough. CRITICAL: THE PLANTS AND TALL GRASS IN THE EXTREME FOREGROUND SWAY AND WHIP NATURALLY IN THE WIND. The blurred foreground vegetation bends under stronger gusts, then partially returns upright. Individual stems and leaves move independently. Rain falls diagonally during stronger gusts. Dark storm clouds hang over the distant mountains. Atmospheric mist softens the horizon. [Physics &amp; Details] Realistic animal walking mechanics and weight distribution. The brown ox and black horse move together at a steady pace, their hooves sinking into the saturated soil. Mud compresses beneath their weight. Small splashes and displaced water accompany each step. The wooden plough remains physically connected to both animals and cuts through the muddy earth. Odysseus maintains a firm grip on both handles while walking behind it. Clothing responds realistically to changing wind intensity. Heavy, rain-soaked wool moves with believable weight and resistance. Foreground plants react continuously to the wind, with occasional stronger gusts producing more pronounced movement. Rain creates visible ripples across puddles and runs naturally over the muddy furrows. [Audio] NO MUSIC. NATURAL SOUND ONLY. NO DIALOGUE. Heavy rainfall, gusting wind, distant thunder, animal breathing, hooves squelching through mud, wooden plough creaking, and wet footsteps. [SFX] Wind rushing through foreground vegetation, rain striking puddles, wet fabric flapping during stronger gusts, subtle harness creaking, and mud displacement beneath the animals’ hooves. [Restrictions / Constraints] ONE CONTINUOUS SHOT. NO CUTS. IMAGE 1 IS THE EXACT STARTING COMPOSITION. IMAGE 2 ESTABLISHES THE ANIMALS ENTERING FRAME. IMAGE 3 IS THE EXACT ENDING COMPOSITION. STATIC LOCKED-OFF CAMERA THROUGHOUT. NO PAN, TILT, ZOOM, DOLLY, TRACKING, OR CAMERA SHAKE. PRESERVE THE EXACT LANDSCAPE AND FRAMING. MENELAUS AND PALAMEDES REMAIN FRAME LEFT. TELEMACHUS REMAINS CENTER. ODYSSEUS AND ANIMALS ENTER FROM FRAME RIGHT. THE BROWN OX MUST BE CLOSEST TO CAMERA. THE BLACK HORSE MUST BE FARTHER FROM CAMERA. ODYSSEUS ALWAYS WALKS BEHIND THE PLOUGH HOLDING BOTH HANDLES. THE ANIMALS MUST WALK TOWARD FRAME LEFT. ALL CHARACTERS AND ANIMALS MUST BE FULLY VISIBLE BY THE FINAL FRAME. HEAVY RAIN THROUGHOUT. STRONG WIND MUST VISIBLY MOVE THE MEN’S CLOAKS. FOREGROUND PLANTS MUST SWAY AND BEND IN THE WIND THROUGHOUT THE SHOT. REALISTIC WIND AND FABRIC PHYSICS.</p></blockquote></div><div><hr /></div><div><h2>Use Middle Keyframes</h2></div><div><p>Grok Imagine lets you add a <strong>frame between the start and end frames.</strong></p></div><div><p>You can choose the exact time when it lands.</p></div><div><p>For example, we used this when we needed Odysseus to enter on cue with a plough.</p></div><div><figure><img src="https://pbs.twimg.com/media/HVqsq28WkAAMooT.jpg" alt="" style="max-width:100%;height:auto;border-radius:8px;" /></figure></div><div><hr /></div><div><h2>Write the Camera into Every Prompt</h2></div><div><p>Use a static camera to set the scene. Go handheld when the fighting starts.</p></div><div><p>Here's our go-to handheld prompt:</p></div><div><blockquote><p>Unstabilized handheld combat camera POV, violent jagged shake, the camera swinging, rolling and tilting wildly, the horizon tipping off-level with every stride, hard vertical bounces, sudden sideways whips, lurching drops and jolts, focus hunting and snapping, the frame barely holding the chaos. Chaotic, never aligned, never smooth, like a camera held by someone crouching inside a shadowed threshold tracking urgent movement. Fast, urgent, real-time speed, no slow motion.</p></blockquote></div><div><hr /></div><div><h2>Finish in the Edit</h2></div><div><p>Editing, sound and color took about 18 hours. Most sound effects came straight from Grok Imagine. We added music and a color grade on top.</p></div><div><h2>Now it's your turn!</h2></div><div><p>Make the short film that's been stuck in your head forever, and keep going until it looks the way you pictured it.</p></div><div><p>Watch Episode 1: The Oath <a href="https://x.com/imagine/status/2113712964419063911?a=IHmsJND46PwHMtiExXM&amp;amp;s=20">here</a>.</p></div><div><p>Try Grok Imagine at <a href="https://grok.com/imagine">grok.com/imagine</a></p></div></div></div><div><div>
-<div><span>↑ 正文结束</span></div>
-<div><div>✓ 本篇全文免费开放</div><p>会员可复制、下载全文 Markdown，还能让你的 AI 订阅和提问。</p><div><a>订年卡 $59/年</a><a>看权益对比 →</a></div></div>
-<div>
-👍 这篇讲明白了
-分享
-<a href="https://x.com/imagine/status/2115214583983935517">阅读原文 ↗</a>
 </div>
 <div><div>📮 新解读每晚进邮箱</div><p>读完觉得有用？留个邮箱，每晚一封当天的新解读，随时退订。</p>订阅<div></div></div>
 </div></div></div>
